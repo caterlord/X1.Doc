@@ -69,6 +69,18 @@ Use this workflow to set or clear shop-specific prices for several items in one 
 
 The batch updates the selected prices in this group together. Clearing an override uses the item's `Set Price` for that shop when available, then its regular price. To verify the result, return to `Shop Pricing`, choose an item in `Select member item`, and check each updated shop. If HQ reports that menu data changed during review, select `Review changes` again before applying.
 
+### Restore a price batch
+
+You have 30 days from the time a batch was applied to restore the shop prices it changed in this group.
+
+1. Expand the group, open `Shop Pricing`, and select `Batch price history`.
+2. Find the batch, check `Restore until`, and select `Review restore`.
+3. Compare `Current` and `Price to restore`. Confirming the restore overwrites prices marked `Newer price`.
+
+   ![Restore preview showing the current shop price marked as newer and the price to restore](/img/hq/menu-catalog/batch-restore/en/group-review.png)
+
+4. Select `Restore prices`. If HQ reports a change during review, select `Review restore` again and check the updated prices before confirming.
+
 ### Used by Items
 
 Open `Used by Items` in the expanded group to see every menu item that currently uses the group. The table shows the item code, item name, link type, and enabled status.

@@ -120,6 +120,8 @@ Use these subfolders:
 
 ## Captured HQ walkthroughs
 
+- The Menu Items Batch Edit, Modifiers, and Meal Set guides show the restore preview and overwrite warning under `static/img/hq/menu-catalog/batch-restore/<locale>/`. The group preview is shared by both group guides.
+
 - The Modifiers and Meal Set guides use captures under `static/img/hq/menu-catalog/batch-group-prices/<locale>/` for the price selection and review dialogs. Both captures use the same demonstration items and shops within each locale.
 
 - The five online category guides use the captures under `static/img/hq/online-ordering/<locale>/add-item-by-category/` for the expanded category, item selection, and save steps. The publication-status capture in the pending checklist covers the separate shop display settings.
