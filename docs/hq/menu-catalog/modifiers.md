@@ -47,6 +47,28 @@ Key fields include:
 
 After the group is created, HQ focuses the new row and expands its detail area. Use `Add Items` to link existing modifier items, or use `Create Item` to create a new modifier item and add it to the group.
 
+### Batch edit shop prices
+
+Use this workflow to set or clear shop-specific prices for several items in one modifier group. You need brand editing access and permission to edit prices at every selected shop. Save any pending edits to the group or its individual shop prices before you start.
+
+1. Expand the group you want to update.
+2. Open `Shop Pricing`.
+3. Select `Batch edit prices`.
+4. Search for and select the items in `Member items`.
+5. Select the shops in `Target shops`. Each selected item is paired with every selected shop. A batch can cover up to 500 pairs.
+6. Choose `Set group price` or `Clear group override`.
+7. Enter the shared amount in `New price` if you chose to set a price.
+
+   ![Batch editor with two member items, two shops, and a shared price](/img/hq/menu-catalog/batch-group-prices/en/select-prices.png)
+
+8. Select `Review changes`. Check the `Current` and `Proposed` values for each item and shop.
+
+   ![Review showing current and proposed prices for each item and shop](/img/hq/menu-catalog/batch-group-prices/en/review-prices.png)
+
+9. Select the apply button, such as `Apply 3 changes`.
+
+The batch updates the selected prices in this group together. Clearing an override uses the item's `Set Price` for that shop when available, then its regular price. To verify the result, return to `Shop Pricing`, choose an item in `Select member item`, and check each updated shop. If HQ reports that menu data changed during review, select `Review changes` again before applying.
+
 ### Used by Items
 
 Open `Used by Items` in the expanded group to see every menu item that currently uses the group. The table shows the item code, item name, link type, and enabled status.
