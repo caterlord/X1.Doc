@@ -103,6 +103,18 @@ If you already created the shop and its setup is still unfinished, select the sp
 
 ![Select a source shop and settings groups](/img/hq/organization/copy-settings-en.png)
 
+For a new shop under an existing brand, choose only the settings it needs. Each option is selected separately in `Settings to copy`.
+
+| Option | What to check in `Review copy` |
+| --- | --- |
+| `Storefront appearance` and `Storefront images` | Check the language, layout, and image slots you selected. |
+| `Online ordering rules` | Choose table, counter, preorder, or shared order limits. Review the selected service and timing rules. |
+| `Online ordering hours` and `POS workday schedule and reporting periods` | Check recurring hours and periods. Confirm the new shop’s time zone and set any dated exceptions separately. |
+| `Receipt branding` | Check which brand logos, print types, and print locations will apply to the shop. |
+| `POS payment method availability` | Check the simple tenders and exchange rates. Set up provider-backed tenders and terminals for the new shop before enabling them. |
+
+Set up Online Ordering payments and provider credentials for the new shop. Verify delivery areas and integrations, and confirm the shop’s ordering channels before accepting orders. The wizard copies the selected settings once.
+
 ### Set up the first company, brand, and shop
 
 1. Open `Dashboard` in the new workspace.
