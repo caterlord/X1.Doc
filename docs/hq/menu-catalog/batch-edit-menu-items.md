@@ -82,6 +82,8 @@ For kitchen routing, select the printer or KDS slot under `Field`, then select `
 
 *Check the affected shops and compare the current and new prices before confirming the job.*
 
+Use the [Batch Edit workbook](./batch-edit-workbook.md) to export and update these settings in Excel.
+
 ### Restore an applied batch
 
 You have 30 days from the time a batch was applied to restore the values it changed, including prices, availability, printer settings, and shared item details.

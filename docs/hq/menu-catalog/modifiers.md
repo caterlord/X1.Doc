@@ -69,6 +69,8 @@ Use this workflow to set or clear shop-specific prices for several items in one 
 
 The batch updates the selected prices in this group together. Clearing an override uses the item's `Set Price` for that shop when available, then its regular price. To verify the result, return to `Shop Pricing`, choose an item in `Select member item`, and check each updated shop. If HQ reports that menu data changed during review, select `Review changes` again before applying.
 
+Use the [Batch Edit workbook](./batch-edit-workbook.md) to export and update these settings in Excel.
+
 ### Restore a price batch
 
 You have 30 days from the time a batch was applied to restore the shop prices it changed in this group.
