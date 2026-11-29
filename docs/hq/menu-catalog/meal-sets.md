@@ -58,19 +58,21 @@ From an expanded group, open `Shop Pricing` and select `Batch edit prices` to pr
 
 1. Open `Menu Management` → `Batch Edit`.
 2. Select `Meal Set Groups`.
-3. Choose the groups to edit in `Groups`.
-4. Choose shops in `Shop columns`. Each selected shop gets a price column.
+3. Open `Groups`, check the groups to edit, and select `Apply selection`.
+4. Open `Shop columns`, check the shops to edit, and select `Apply selection`. Each selected shop gets a price column.
 5. Use `Search by name or code` to narrow the visible members.
 6. Enter prices directly in the grid. Clearing a price removes the group override and uses the item’s Set Price, then its regular price.
-7. Select `Review changes` to compare the current and proposed prices for every group and shop with staged changes.
+7. Select `Review changes`. Expand a shop to compare `Current price` and `New price` for each group and item.
 8. Select `I reviewed the changes for the full scope`.
 9. Select the apply button to save all reviewed changes together. A single save supports up to 500 changes.
 
-To fill several cells, narrow the grid with the group, shop, and search filters. Select individual rows to narrow the fill further. Open `Fill prices`, choose `Set group price` or `Clear group override`, and, if setting a price, enter the amount in `New price`. Select `Stage changes`. Check the row and shop counts before staging. Any changes staged outside the current filters remain in the review.
+![Two groups and two shops in the price grid with a staged price](/img/hq/menu-catalog/batch-group-prices/en/price-grid.png)
 
-![Two groups and two shop columns with a staged price and the Fill prices controls](/img/hq/menu-catalog/batch-group-prices/en/price-grid.png)
+To fill several cells, open `Fill prices`. Choose the current page, all filtered items, or selected items in `Item scope`. To select individual rows first, use `Select items` on the grid. In `Target shops`, keep the shops you want to update. Enter a value in `New price` or select `Clear group override`. Check the affected-cell count, then select `Stage changes`. Draft changes outside the current filters still appear in review.
 
-To verify the result, return to `Shop Pricing`, choose an item in `Select member item`, and check each updated shop. If HQ reports that menu data changed during review, select `Review changes` again before applying.
+![Fill prices dialog with item scope, target shops, and a new price](/img/hq/menu-catalog/batch-group-prices/en/price-fill.png)
+
+To verify the result, return to `Shop Pricing`, choose an item in `Select a member item`, and check each updated shop. If HQ reports that menu data changed during review, select `Review changes` again before applying.
 
 Open `Batch history` and choose a group to restore its own set of prices within 30 days.
 
