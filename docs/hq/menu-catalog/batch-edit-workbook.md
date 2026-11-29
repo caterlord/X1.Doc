@@ -14,8 +14,8 @@ Owners and HQ admins who maintain prices or menu settings in a spreadsheet. Use 
 
 ## Open this page
 
-1. Open `Menu Management` → `Menu Items`.
-2. Select `Batch edit`.
+1. Open `Menu Management` → `Batch Edit`.
+2. Select `Menu Items`.
 3. Select `Excel workbook`.
 
 See [Menu & Catalog Management](./overview.md) for related setup tasks.
@@ -131,16 +131,18 @@ Find the item in `Shared item details` and enter the approved name in `POS Displ
 
 HQ applies each batch when you confirm it. The workbook dialog shows how many batches you applied and how many remain. If you close the dialog and discard the remaining work, already applied batches stay saved.
 
-For 30 days after applying a batch, you can restore the values it changed. Find Menu Item changes in `Batch history` in [Batch Edit Menu Items](./batch-edit-menu-items.md). Find group-price changes in `Batch price history` on `Shop Pricing` in the relevant [Modifier Group](./modifiers.md) or [Meal Set](./meal-sets.md). The restore preview flags newer values that confirming a restore would overwrite.
+For 30 days after applying a batch, you can restore the values it changed from `Batch history` in `Menu Management` → `Batch Edit`. The restore preview flags newer values that confirming a restore would overwrite.
 
 ### Restore one applied batch
 
-1. Open `Batch history` in [Batch Edit Menu Items](./batch-edit-menu-items.md), or open `Batch price history` on `Shop Pricing` for the [Modifier Group](./modifiers.md) or [Meal Set](./meal-sets.md).
-2. Match the batch using its scope and `Applied` time. Check `Restore until` for the 30-day deadline.
-3. Select `Review restore`.
-4. Read the warning and compare the current values with the values to restore. Confirm only after deciding that any newer values flagged by the preview can be overwritten.
-5. Select `Restore batch` for Menu Item changes or `Restore prices` for group prices.
-6. Verify the affected shop settings, prices, or shared item details again.
+1. Open `Menu Management` → `Batch Edit`.
+2. Select `Menu Items`, `Modifier Groups`, or `Meal Set Groups`. For group prices, select the group first.
+3. Open `Batch history`.
+4. Match the batch using its scope and `Applied` time. Check `Restore until` for the 30-day deadline.
+5. Select `Review restore`.
+6. Read the warning and compare the current values with the values to restore. Confirm only after deciding that any newer values flagged by the preview can be overwritten.
+7. Select `Restore batch` for Menu Item changes or `Restore prices` for group prices.
+8. Verify the affected shop settings, prices, or shared item details again.
 
 ## How to check your change
 
