@@ -61,6 +61,22 @@ title: 一般設定
 
 請只進入與本次變更相關的分區，不要在同一次操作中順手調整無關設定。
 
+### 批次列印店舖的桌號 QR Code
+
+開啟正確的店舖，並先儲存尚未儲存的設定。
+
+1. 開啟 `訂單渠道`。
+2. 選擇 `桌邊點餐`。
+3. 選擇 `固定桌號（靜態桌號）`。
+4. 在 `桌號 Token 管理` 選擇 `列印桌號 QR Code`。
+5. 核對桌號名稱及列印張數。預覽會顯示有多少張桌子因沒有有效的 QR Code 而被略過。
+6. 選擇 `列印／儲存為 PDF`。在瀏覽器的列印視窗選擇印表機，或儲存為 PDF。
+
+![列印前預覽店舖的桌號 QR Code](/img/hq/online-ordering/oo_table_qr_print_preview.jpg)
+
+每張桌貼都標示桌號名稱。列印會使用店舖目前有效的 QR Code。
+
+
 ### 地區網上付款
 
 在店舖的付款分區，選擇 `新增付款方式`，加入 `Alipay CN`、`HSBC PayMe`、`UnionPay` `Octopus` 或 `FPS`。`Octopus` 使用 QFPay。在 `Octopus App`，使用原有服務時選擇 `八達通`，使用 KPay 時選擇 `KPay`。

@@ -61,6 +61,22 @@ Inside one store, the left navigation can include:
 
 Use the section that matches the change you are making instead of editing unrelated settings on the same visit.
 
+### Print QR codes for a shop’s tables
+
+Open the correct shop and save any pending settings.
+
+1. Open `Ordering Channels`.
+2. Select `Table Service`.
+3. Select `On Table (Static Table)`.
+4. Under `Table Token Management`, select `Print table QR codes`.
+5. Check the table names and the number of tables included. The preview shows how many tables were skipped because they have no active QR code.
+6. Select `Print / Save as PDF`. Choose your printer or save a PDF in the browser’s print dialog.
+
+![Preview of a shop’s table QR codes before printing](/img/hq/online-ordering/oo_table_qr_print_preview.jpg)
+
+Each card is labeled with the table name. Printing uses the shop’s current QR codes.
+
+
 ### Regional online payments
 
 In the shop's payment section, use `Add Payment Method` to add `Alipay CN`, `HSBC PayMe`, `UnionPay`, `Octopus`, or `FPS`. `Octopus` uses QFPay. In `Octopus App`, choose `Octopus` for the native service or `KPay` for KPay.
