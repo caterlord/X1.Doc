@@ -88,7 +88,7 @@ Use the copy tool when multiple days or shops should share the same pattern.
 
 ## Special Days
 
-Use `Special Days` to choose which calendar dates use the selected shop’s Holiday schedule. Dates saved for later follow the regular weekly schedule until you activate them.
+Use `Special Days` to choose which calendar dates use the selected shop’s Holiday schedule. Dates saved for later follow the regular weekly schedule until you activate them. The list shows the current year when you open it. Use `Year` to see dates in another year.
 
 1. Select the shop.
 2. Open `Special Days`.
