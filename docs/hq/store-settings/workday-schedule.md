@@ -100,9 +100,9 @@ Use `Special Days` to choose which calendar dates use the selected shop’s Holi
 
 To reuse dates, select `Copy to other shops`. Choose the destination shops and dates. Use `Keep active dates active at the destination shops` if the copied active dates should take effect there. Each destination uses its own Holiday schedule, and dates already saved there are skipped.
 
-Screenshot pending: `special_days.png`.
+![Special Days showing which schedule each date uses](/img/hq/store-settings/special_days.jpg)
 
-Screenshot pending: `special_days_import.png`.
+![Review and select dates before importing a public holiday calendar](/img/hq/store-settings/special_days_import.jpg)
 
 ## What changes after you save
 

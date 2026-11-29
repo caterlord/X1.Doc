@@ -100,9 +100,9 @@ title: 工作日时段
 
 如需重用日期，选择 `复制到其他门店`，再选择目标门店和日期。如需保留原门店的启用设置，勾选 `在目标门店启用原门店已启用的日期`。各目标门店会使用自己的假期时间表，并跳过已保存的日期。
 
-截图待补：`special_days.png`。
+![特别日期列表显示各日期适用的时间表](/img/hq/store-settings/special_days.jpg)
 
-截图待补：`special_days_import.png`。
+![导入公共假期前先选择并检查日期](/img/hq/store-settings/special_days_import.jpg)
 
 ## 保存后的影响
 

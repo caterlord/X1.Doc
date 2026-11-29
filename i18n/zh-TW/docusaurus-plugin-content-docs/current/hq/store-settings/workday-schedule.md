@@ -100,9 +100,9 @@ title: 工作日排程
 
 如要重用日期，選擇 `複製到其他店鋪`，再選取目標店鋪及日期。如需保留原店鋪的啟用設定，勾選 `在目標店鋪啟用原店鋪已啟用的日子`。目標店鋪會使用自己的假期時間表，並略過已儲存的日期。
 
-截圖待補：`special_days.png`。
+![特別日子清單顯示每個日期適用的時間表](/img/hq/store-settings/special_days.jpg)
 
-截圖待補：`special_days_import.png`。
+![匯入公眾假期前先選取並確認日期](/img/hq/store-settings/special_days_import.jpg)
 
 ## 儲存後的影響
 

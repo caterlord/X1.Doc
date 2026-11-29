@@ -100,8 +100,6 @@ Use these subfolders:
 
 | Filename (relative to `static/img/hq/`) | Document placement | What to capture |
 |---|---|---|
-| `store-settings/special_days.png` | `docs/hq/store-settings/workday-schedule.md` and translations | Workday Schedule with the Special Days tab, selected shop, and dates using both types of schedule. |
-| `store-settings/special_days_import.png` | `docs/hq/store-settings/workday-schedule.md` and translations | Import public holidays with a 2027 calendar, selected dates, and the activation option visible. |
 | `workspace-invitation-role.png` | `docs/hq/organization.md` and all translations | After deployment, capture the full HQ Workspace Administration invitation dialog with the Role dropdown open showing Member and Admin. Component previews are for QA only. |
 | `organization/copy-settings-*.png` | `docs/hq/organization.md` and all translations | After the HQ rollout, capture the settings-copy step with a same-brand source shop selected and the Online storefront, Online ordering rules, and Shop settings groups visible. Use a demo workspace in each supported locale. |
 | `store-settings/reservations_board.png` | `docs/hq/store-settings/reservations.md` | HQ `Bookings` -> `Booking Board` with shop and date selectors, counters, and at least one row showing the quick actions |
