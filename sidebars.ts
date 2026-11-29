@@ -162,6 +162,8 @@ const sidebars: SidebarsConfig = {
         'hq/menu-catalog/menu-items',
         'hq/menu-catalog/batch-edit-menu-items',
         'hq/menu-catalog/batch-edit-workbook',
+        'hq/menu-catalog/batch-edit-workbook-fields',
+        'hq/menu-catalog/batch-edit-workbook-troubleshooting',
         'hq/menu-catalog/categories',
         'hq/menu-catalog/smart-categories',
         'hq/menu-catalog/pos-menus',

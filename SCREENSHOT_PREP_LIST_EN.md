@@ -120,7 +120,7 @@ Use these subfolders:
 
 ## Captured HQ walkthroughs
 
-- The Batch Edit workbook guide uses localized captures under `static/img/hq/menu-catalog/batch-workbook/<locale>/` for the download scope, the edited worksheet in Microsoft Excel, and the mixed-change review.
+- The Batch Edit workbook guide uses localized captures under `static/img/hq/menu-catalog/batch-workbook/<locale>/` for the download scope, the edited worksheet in Microsoft Excel, the pending batch queue, a cell-level validation error, and the mixed-change review.
 
 - The Menu Items Batch Edit, Modifiers, and Meal Set guides show the restore preview and overwrite warning under `static/img/hq/menu-catalog/batch-restore/<locale>/`. The group preview is shared by both group guides.
 
