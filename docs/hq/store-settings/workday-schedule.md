@@ -94,15 +94,17 @@ Use `Special Days` to choose which calendar dates use the selected shop’s Holi
 2. Open `Special Days`.
 3. Select `Add special day` for a single date, or select `Import public holidays` to start from a calendar.
 4. For an import, choose a calendar, then use `Holiday name language` to change the names if needed. It starts with your display language. Select the dates you want. Edit the dates and names as needed. The calendar shows its official source and skips dates already saved in this shop.
-5. Select the option to use the Holiday schedule if the dates are ready to activate. Set up the Holiday hours and at least one meal period first.
+5. For a single date, HQ selects `Use the Holiday schedule on this date` when Holiday hours and at least one meal period are set up. Clear it to keep regular weekly hours. For an import, select the option if the dates should use the Holiday schedule.
 6. Select `Save` or `Import selected`.
 7. Check the `Schedule used` column. Active dates show `Holiday` and can apply any holiday menu and pricing rules.
 
-To reuse dates, select `Copy to other shops`. Choose the destination shops and dates. Use `Keep active dates active at the destination shops` if the copied active dates should take effect there. Each destination uses its own Holiday schedule, and dates already saved there are skipped.
+To reuse dates, select `Copy to other shops`. Choose the destination shops. HQ copies all saved special days from the current shop. Use `Keep active dates active at the destination shops` if the copied active dates should take effect there. Each destination uses its own Holiday schedule, and dates already saved there are skipped.
 
 ![Special Days showing which schedule each date uses](/img/hq/store-settings/special_days.jpg)
 
 ![Review and select dates before importing a public holiday calendar](/img/hq/store-settings/special_days_import.jpg)
+
+![Copy all saved special days by choosing destination shops](/img/hq/store-settings/special_days_copy.jpg)
 
 ## What changes after you save
 
