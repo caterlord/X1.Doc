@@ -94,7 +94,7 @@ Use `Special Days` to choose which calendar dates use the selected shop’s Holi
 2. Open `Special Days`.
 3. Select `Add special day` for a single date, or select `Import public holidays` to start from a calendar.
 4. For an import, choose a calendar, then use `Holiday name language` to change the names if needed. It starts with your display language. Select the dates you want. Edit the dates and names as needed. The calendar shows its official source and skips dates already saved in this shop.
-5. For a single date, HQ selects `Use the Holiday schedule on this date` when Holiday hours and at least one meal period are set up. Clear it to keep regular weekly hours. For an import, select the option if the dates should use the Holiday schedule.
+5. Keep `Use the Holiday schedule on this date` or `Use the Holiday schedule on the selected dates` selected to apply the Holiday schedule. HQ selects it automatically when the shop has Holiday hours and at least one meal period. Clear it to use the regular weekly schedule.
 6. Select `Save` or `Import selected`.
 7. Check the `Schedule used` column. Active dates show `Holiday` and can apply any holiday menu and pricing rules.
 
