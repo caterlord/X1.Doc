@@ -49,27 +49,27 @@ After the group is created, HQ focuses the new row and expands its detail area. 
 
 ### Batch edit shop prices
 
-Use this workflow to set or clear shop-specific prices for several items in one modifier group. You need brand editing access and permission to edit prices at every selected shop. Save any pending edits to the group or its individual shop prices before you start.
+Use the grid to change shop-specific prices across multiple groups. You need brand editing access and permission to edit prices at every selected shop.
 
-From an expanded group, you can also open `Shop Pricing` and select `Batch edit prices` or `Batch price history`.
+From an expanded group, open `Shop Pricing` and select `Batch edit prices` to preselect the group. If you selected a member item in Shop Pricing, the grid also filters to that member. Select `Show all members` to clear the member filter.
 
 1. Open `Menu Management` → `Batch Edit`.
-2. Select `Modifier Groups` and choose the group in `Select a group`.
-3. Select `Batch edit prices`.
-4. Search for and select the items in `Member items`.
-5. Select the shops in `Target shops`. Each selected item is paired with every selected shop. A batch can cover up to 500 pairs.
-6. Choose `Set group price` or `Clear group override`.
-7. Enter the shared amount in `New price` if you chose to set a price.
+2. Select `Modifier Groups`.
+3. Choose the groups to edit in `Groups`.
+4. Choose shops in `Shop columns`. Each selected shop gets a price column.
+5. Use `Search by name or code` to narrow the visible members.
+6. Enter prices directly in the grid. Clearing a price removes the group override and uses the item’s Set Price, then its regular price.
+7. Select `Review changes` to compare the current and proposed prices for every group and shop with staged changes.
+8. Select `I reviewed the changes for the full scope`.
+9. Select the apply button to save all reviewed changes together. A single save supports up to 500 changes.
 
-   ![Batch editor with two member items, two shops, and a shared price](/img/hq/menu-catalog/batch-group-prices/en/select-prices.png)
+To fill several cells, narrow the grid with the group, shop, and search filters. Select individual rows to narrow the fill further. Open `Fill prices`, choose `Set group price` or `Clear group override`, and, if setting a price, enter the amount in `New price`. Select `Stage changes`. Check the row and shop counts before staging. Any changes staged outside the current filters remain in the review.
 
-8. Select `Review changes`. Check the `Current` and `Proposed` values for each item and shop.
+![Two groups and two shop columns with a staged price and the Fill prices controls](/img/hq/menu-catalog/batch-group-prices/en/price-grid.png)
 
-   ![Review showing current and proposed prices for each item and shop](/img/hq/menu-catalog/batch-group-prices/en/review-prices.png)
+To verify the result, return to `Shop Pricing`, choose an item in `Select member item`, and check each updated shop. If HQ reports that menu data changed during review, select `Review changes` again before applying.
 
-9. Select the apply button, such as `Apply 3 changes`.
-
-The batch updates the selected prices in this group together. Clearing an override uses the item's `Set Price` for that shop when available, then its regular price. To verify the result, return to `Shop Pricing`, choose an item in `Select member item`, and check each updated shop. If HQ reports that menu data changed during review, select `Review changes` again before applying.
+Open `Batch history` and choose a group to restore its own set of prices within 30 days.
 
 Use the [Batch Edit workbook](./batch-edit-workbook.md) to export and update these settings in Excel.
 
@@ -78,8 +78,8 @@ Use the [Batch Edit workbook](./batch-edit-workbook.md) to export and update the
 You have 30 days from the time a batch was applied to restore the shop prices it changed in this group.
 
 1. Open `Menu Management` → `Batch Edit`.
-2. Select `Modifier Groups` and choose the group in `Select a group`.
-3. Select `Batch history`.
+2. Select `Modifier Groups`.
+3. Select `Batch history`. If `Select a group` appears, choose the group whose changes you want to restore.
 4. Find the batch, check `Restore until`, and select `Review restore`.
 5. Compare `Current` and `Price to restore`. Confirming the restore overwrites prices marked `Newer price`.
 
