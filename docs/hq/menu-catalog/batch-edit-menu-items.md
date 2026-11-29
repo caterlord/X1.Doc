@@ -82,6 +82,18 @@ For kitchen routing, select the printer or KDS slot under `Field`, then select `
 
 *Check the affected shops and compare the current and new prices before confirming the job.*
 
+### Restore an applied batch
+
+You have 30 days from the time a batch was applied to restore the values it changed, including prices, availability, printer settings, and shared item details.
+
+1. In the batch editor, select `Batch history`.
+2. Find the batch, check `Restore until`, and select `Review restore`.
+3. Compare `Current` and `Value to restore`. Confirming the restore overwrites newer values marked `Changed since batch`.
+
+   ![Restore preview marking a newer regular price for overwrite and showing the printer setting to restore](/img/hq/menu-catalog/batch-restore/en/items-review.png)
+
+4. Select `Restore batch`. If HQ reports a change during review, select `Review restore` again and check the updated values before confirming.
+
 ## What changes after you save
 
 HQ saves the reviewed changes for the job you applied. Shop settings apply to the affected shops. Brand settings change the shared item record. The editor shows how many operations were applied and how many remain in the draft.
