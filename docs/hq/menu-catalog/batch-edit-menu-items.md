@@ -14,9 +14,10 @@ Owners and admins who need to change prices, availability, printer or KDS routin
 
 ## Open this page
 
-1. Open `Menu Management` → `Menu Items`.
-2. Filter the list by category, item type, or search term if you want a narrower starting scope.
-3. Select `Batch edit`. The editor opens with those filters.
+1. Open `Menu Management` → `Batch Edit`.
+2. Select `Menu Items`.
+
+You can also filter the `Menu Items` list and select `Batch edit` to open the editor with those filters.
 
 ## What this page controls
 

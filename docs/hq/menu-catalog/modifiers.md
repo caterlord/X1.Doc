@@ -51,8 +51,10 @@ After the group is created, HQ focuses the new row and expands its detail area. 
 
 Use this workflow to set or clear shop-specific prices for several items in one modifier group. You need brand editing access and permission to edit prices at every selected shop. Save any pending edits to the group or its individual shop prices before you start.
 
-1. Expand the group you want to update.
-2. Open `Shop Pricing`.
+From an expanded group, you can also open `Shop Pricing` and select `Batch edit prices` or `Batch price history`.
+
+1. Open `Menu Management` → `Batch Edit`.
+2. Select `Modifier Groups` and choose the group in `Select a group`.
 3. Select `Batch edit prices`.
 4. Search for and select the items in `Member items`.
 5. Select the shops in `Target shops`. Each selected item is paired with every selected shop. A batch can cover up to 500 pairs.
@@ -75,13 +77,15 @@ Use the [Batch Edit workbook](./batch-edit-workbook.md) to export and update the
 
 You have 30 days from the time a batch was applied to restore the shop prices it changed in this group.
 
-1. Expand the group, open `Shop Pricing`, and select `Batch price history`.
-2. Find the batch, check `Restore until`, and select `Review restore`.
-3. Compare `Current` and `Price to restore`. Confirming the restore overwrites prices marked `Newer price`.
+1. Open `Menu Management` → `Batch Edit`.
+2. Select `Modifier Groups` and choose the group in `Select a group`.
+3. Select `Batch history`.
+4. Find the batch, check `Restore until`, and select `Review restore`.
+5. Compare `Current` and `Price to restore`. Confirming the restore overwrites prices marked `Newer price`.
 
    ![Restore preview showing the current shop price marked as newer and the price to restore](/img/hq/menu-catalog/batch-restore/en/group-review.png)
 
-4. Select `Restore prices`. If HQ reports a change during review, select `Review restore` again and check the updated prices before confirming.
+6. Select `Restore prices`. If HQ reports a change during review, select `Review restore` again and check the updated prices before confirming.
 
 ### Used by Items
 
