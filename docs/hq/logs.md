@@ -18,7 +18,7 @@ Workspace owners and admins who need to investigate HQ changes, and staff who re
 1. Open `Logs` under `Analytics`.
 2. Select `HQ Logs`, `API Logs`, or `POS Logs` for the activity you want to investigate.
 
-Screenshot pending: `logs_overview_page.jpg` showing the three current log sections.
+![Logs overview showing the HQ Logs, API Logs, and POS Logs cards](/img/hq/logs/en/logs_overview.png)
 
 ## What this page controls
 
@@ -42,13 +42,17 @@ Workspace owners and admins with access to the selected brand can review the las
 6. Select `Apply filters` to see matching records. Use `Next` for older matches or `Refresh` to reload the applied filters.
 7. Select `View` on a record to open `Change details`. Check the `Actor` and `Operation ID`, then compare `Before` and `After` for the fields that have values. Some values may be `Masked` or show `Values unavailable`.
 
+![HQ Logs filters and results](/img/hq/logs/en/hq_logs_filters.png)
+
+*Sample results filtered to menu item 1042 and a date range.*
+
+![Change details with before and after columns](/img/hq/logs/en/hq_log_change_details.png)
+
+*Sample menu item update showing the old and new names and prices.*
+
 An `Unresolved` request may have changed the record. Open the affected record in HQ to verify its current settings before repeating the action.
 
 If you find no matching records, confirm the brand, shop, and dates. Try `All accessible shops` for a brand-level change. If `HQ Logs` is missing or unavailable for the selected brand, ask a workspace owner or admin to check access and availability.
-
-Screenshot pending: `hq_logs_filters.png` showing the filters and results.
-
-Screenshot pending: `hq_log_change_details.png` showing a sample menu item change.
 
 ## Review third-party API logs
 
