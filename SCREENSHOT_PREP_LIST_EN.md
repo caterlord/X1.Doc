@@ -100,9 +100,6 @@ Use these subfolders:
 
 | Filename (relative to `static/img/hq/`) | Document placement | What to capture |
 |---|---|---|
-| `logs/logs_overview_page.jpg` | `docs/hq/logs.md` and all translations | Replace the old overview capture with the current `HQ Logs`, `API Logs`, and `POS Logs` cards in a demo workspace. |
-| `logs/hq_logs_filters.png` | `docs/hq/logs.md` and all translations | `HQ Logs` with filters and sample menu item changes in the results. |
-| `logs/hq_log_change_details.png` | `docs/hq/logs.md` and all translations | `Change details` for a sample menu item showing the operation ID, actor, outcome, and `Before` and `After` values. |
 | `workspace-invitation-role.png` | `docs/hq/organization.md` and all translations | After deployment, capture the full HQ Workspace Administration invitation dialog with the Role dropdown open showing Member and Admin. Component previews are for QA only. |
 | `organization/copy-settings-*.png` | `docs/hq/organization.md` and all translations | After the HQ rollout, capture the settings-copy step with a same-brand source shop selected and the Online storefront, Online ordering rules, and Shop settings groups visible. Use a demo workspace in each supported locale. |
 | `store-settings/reservations_board.png` | `docs/hq/store-settings/reservations.md` | HQ `Bookings` -> `Booking Board` with shop and date selectors, counters, and at least one row showing the quick actions |
@@ -123,6 +120,7 @@ Use these subfolders:
 
 ## Captured HQ walkthroughs
 
+- The Logs guide uses localized captures under `static/img/hq/logs/<locale>/` for the Logs overview, HQ Logs filters and results, and menu item change details with sample data.
 - The Batch Edit workbook guide uses localized captures under `static/img/hq/menu-catalog/batch-workbook/<locale>/` for the download scope, the edited worksheet in Microsoft Excel, the pending batch queue, a cell-level validation error, and the mixed-change review.
 
 - The Menu Items Batch Edit, Modifiers, and Meal Set guides show the restore preview and overwrite warning under `static/img/hq/menu-catalog/batch-restore/<locale>/`. The group preview is shared by both group guides.
