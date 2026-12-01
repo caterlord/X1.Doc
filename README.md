@@ -99,3 +99,15 @@ Issue tracker:
 ## CI
 
 GitHub Actions validates the documentation build on pull requests and on updates to `main`.
+
+### Review the manual after a product release
+
+A published stable GitHub Release runs **Docs release review** in the repository that published it. The workflow builds all five manual locales and adds a review to the Actions run summary. Open the summary to find the release notes, the comparison with the preceding stable release, and manual pages that may need checking.
+
+Use the [release update checklist](./AGENTS.md#release-update-checklist-must-follow) to verify customer-facing changes and decide which pages to add, update, or remove. Keep any private release evidence in the source repository and use the normal documentation pull request process for public changes.
+
+For a release you need to review again, run **Docs release review** from the source repository’s Actions tab with the published stable release tag. An app-store or production rollout uses this hook when its release process publishes the matching stable GitHub Release.
+
+If your publishing workflow uses GitHub Actions’ built-in `GITHUB_TOKEN` to publish the release, have that workflow dispatch **Docs release review** with the same tag. GitHub suppresses new release-triggered workflow runs for events created with that token. [GitHub token behavior](https://docs.github.com/en/actions/concepts/security/github_token#when-github_token-triggers-workflow-runs)
+
+To register another X1 repository, copy an existing caller workflow or subscribe to the `published` activity of the `release` event and call `caterlord/X1.Doc/.github/workflows/docs-release-review.yml@main`. Pass the release’s `tag_name` as `release-tag` and grant `contents: read`. GitHub must be able to find the caller workflow at the release tag.

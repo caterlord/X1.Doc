@@ -12,7 +12,9 @@ on:
       - "sidebars.ts"
       - "package.json"
       - "package-lock.json"
+      - ".github/scripts/docs-release-review.py"
       - ".github/workflows/docs-ci.yml"
+      - ".github/workflows/docs-release-review.yml"
       - ".github/workflows/azure-static-web-apps-pos-x1-docs.yml"
 
 jobs:

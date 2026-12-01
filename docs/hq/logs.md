@@ -3,7 +3,7 @@ title: Logs
 ---
 
 :::info[Who this is for]
-Owners, managers, support staff, and back-office admins who need to review third-party communications and POS diagnostic files from HQ.
+Workspace owners and admins who need to investigate HQ changes, and staff who review third-party communications or POS diagnostic files from HQ.
 :::
 
 ## Before you start
@@ -15,20 +15,40 @@ Owners, managers, support staff, and back-office admins who need to review third
 
 ## Open this page
 
-1. Open `Logs` from the Analytics area.
-2. Select `API Logs` for third-party communications, or `POS Logs` for terminal files.
+1. Open `Logs` under `Analytics`.
+2. Select `HQ Logs`, `API Logs`, or `POS Logs` for the activity you want to investigate.
 
-![Logs overview](/img/hq/logs/logs_overview_page.jpg)
+Screenshot pending: `logs_overview_page.jpg` showing the three current log sections.
 
 ## What this page controls
 
 `Logs` is the overview for log-related tools in HQ.
 
-- `HQ Audit Trails`: coming soon. This will be used for administrative and user-action history.
+- `HQ Logs` shows who made recorded changes in HQ for the selected brand.
 - `API Logs`: review existing third-party requests, responses and errors by brand or shop.
 - `POS Logs`: available now. Use this to review log files uploaded by POS terminals.
 
 `POS Logs` does not change POS behavior. It helps you inspect files that were already uploaded from POS.
+
+## Review changes in HQ Logs
+
+Workspace owners and admins with access to the selected brand can review the last 90 days of recorded HQ activity. For example, you can check who created, duplicated, updated, disabled, or restored a menu item.
+
+1. Open `Logs` → `HQ Logs`. The newest records appear first.
+2. Enter a number in `Item ID or operation ID` to find a menu item, or paste an `Operation ID` to find one request. Use `Actor ID` if you know the person's exact ID.
+3. Select a `Shop` to narrow the results to changes recorded for that shop. If you have full brand access, keep `All accessible shops` to include brand-level entries.
+4. Set `From date` and `To date` to narrow the results by date. Both dates are inclusive and use your browser's time zone.
+5. Select an `Outcome`, such as `Completed`, `Rejected`, or `Unresolved`, if you want to narrow the list by request status.
+6. Select `Apply filters` to see matching records. Use `Next` for older matches or `Refresh` to reload the applied filters.
+7. Select `View` on a record to open `Change details`. Check the `Actor` and `Operation ID`, then compare `Before` and `After` for the fields that have values. Some values may be `Masked` or show `Values unavailable`.
+
+An `Unresolved` request may have changed the record. Open the affected record in HQ to verify its current settings before repeating the action.
+
+If you find no matching records, confirm the brand, shop, and dates. Try `All accessible shops` for a brand-level change. If `HQ Logs` is missing or unavailable for the selected brand, ask a workspace owner or admin to check access and availability.
+
+Screenshot pending: `hq_logs_filters.png` showing the filters and results.
+
+Screenshot pending: `hq_log_change_details.png` showing a sample menu item change.
 
 ## Review third-party API logs
 
