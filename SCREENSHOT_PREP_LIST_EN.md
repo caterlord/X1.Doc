@@ -92,7 +92,7 @@ Use these subfolders:
 | `functions/fn-payment-linkly-terminal-dialog.png` | `docs/functions/configure-payment-devices.md` | Linkly EFTPOS terminal settings dialog (`Environment`, `Username`, `Password`, `Pair Code`, `Pair`) |
 | `functions/fn-payment-generic-device-dialog.png` | `docs/functions/configure-payment-devices.md` | Generic payment device edit dialog (`Connection`, `IP Address`, `Port`) |
 | `functions/fn-input-barcode-scanner-dialog.png` | `docs/functions/configure-input-devices.md` | Barcode/QR scanner edit dialog showing `Scanner Input Sources`, `Camera`, `USB / Bluetooth`, `Scanner Preview`, `Test USB/Bluetooth scanner`, and `Enable camera fallback` |
-| `functions/fn-x1-customer-display-host-dialog.png` | `docs/functions/configure-x1-products.md` | `Customer Display Host` dialog (host details + pairing QR) |
+| `functions/fn-x1-customer-display-host-dialog.png` | `docs/functions/configure-x1-products.md` | Staff POS `Customer Display` dialog showing `Enable customer display host` and `Name on customer display`. Use a demo shop and hide pairing credentials. |
 | `functions/fn-x1-pickup-display-dialog.png` | `docs/functions/configure-x1-products.md` | `Pickup Display` device dialog (controller mode + pairing) |
 | `functions/fn-x1-express-checkout-kiosk-dialog.png` | `docs/functions/configure-x1-products.md` | `Express Checkout Kiosks` pairing dialog |
 
@@ -110,7 +110,7 @@ Use these subfolders:
 | `menu-catalog/meal-sets-used-by-items.png` | `docs/hq/menu-catalog/meal-sets.md` | Expanded meal-set group with `Used by Items` selected and linked parent items visible |
 | `menu-catalog/promotions-rule-editor-save-actions.png` | `docs/hq/menu-catalog/promotions.md` | Promotion rule editor with `Choose save action` open, showing `Save and continue` and `Save and close` |
 | `online-ordering/meituan-webhook-settings.png` | `docs/hq/online-ordering/third-party-platforms.md` | `MeiTuan` card showing `API URL`, `Shop ID`, the separate `Shared Keeta brand credentials` form with masked tokens, UTC expiry, `Save shared brand credentials`, and webhook/menu-sync switches |
-| `menu-catalog/menu-items-shop-takeaway-surcharge.png` | `docs/hq/menu-catalog/menu-items.md` | Menu item `Shop Settings`/availability area showing per-shop `Price`, `Takeaway Surcharge`, and expandable `Additional Settings` |
+| `menu-catalog/menu-items-shop-takeaway-surcharge.png` | `docs/hq/menu-catalog/menu-items.md` | Menu item `Shop Settings`/availability area showing per-shop `Price`, `Takeaway Surcharge`, and expanded `Additional Settings` with `Set Price` and its default/override help text |
 | `menu-catalog/smart-categories-odo-public-display.png` | `docs/hq/menu-catalog/smart-categories.md` | Smart category shop display details showing `Published`, `Public Display`, and the `Publish` switch |
 | `menu-catalog/discount-percent-multiplier.png` | `docs/hq/menu-catalog/discounts.md` | Discount rule editor showing `Discount: Percent`, `Discount Percent`, the retained-price multiplier example/help, and `Applied On Item Level` |
 | `online-ordering/online-categories-publication-status.png` | `docs/hq/online-ordering/categories-and-items.md` | `Online Categories` list showing `Published` and `Show unpublished`, plus the selected category's shop publication state |

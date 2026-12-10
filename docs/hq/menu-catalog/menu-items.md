@@ -93,6 +93,8 @@ Use the item's pricing, availability, and shop settings areas to control branch-
 
 In the shop settings area, `Takeaway Surcharge` is a per-shop amount added when the item is sold as takeaway. Enter a non-negative amount within the field limit, then save the item. Use `Additional Settings` to expand less frequently changed controls such as `Out of Stock`, `Limited`, `Group Print`, and additional printer assignments.
 
+In `Shop Settings`, expand `Additional Settings` and enter `Set Price` to give this item the same default price in all meal set groups at that shop. A group-specific price takes priority. Leave `Set Price` blank to use the regular price, or enter `0` for no charge. Save the item, then reopen it to confirm the value. Test a meal set at the target shop and check any group-specific overrides if the price differs.
+
 ### Foodpanda and Keeta prices
 
 On an existing menu item, open `Channel Prices` and find the shop you want to update. Enter delivery and pickup prices for Foodpanda or Keeta, then select `Update`. Each price applies to that shop and platform.
@@ -152,7 +154,7 @@ Use the restore icon in the list toolbar when an item was removed by mistake. Th
 6. Apply any required special behavior switches.
 7. Review pricing and availability for the target shops.
 8. In each target shop, set `Takeaway Surcharge` if takeaway pricing needs an item-specific amount.
-9. Expand `Additional Settings` when you need `Out of Stock`, `Limited`, `Group Print`, or additional printer controls.
+9. Expand `Additional Settings` to set `Set Price` for all meal set groups at this shop, or adjust `Out of Stock`, `Limited`, `Group Print`, or additional printer controls.
 10. In `Item Relationships`, turn `Auto-show modifier groups on POS` on or off for the item.
 11. Turn `Available in meal set groups` on only if the item should be selectable inside meal-set groups.
 12. Save the item.
