@@ -32,8 +32,25 @@ import TabItem from '@theme/TabItem';
 ## 產品相關對話框
 
 <Tabs>
-  <TabItem value="customer-display" label="客戶顯示器">
-會開啟主機管理對話框（`Customer Display Host`），內容包含主機啟用／狀態、token、配對連結、QR code 與 `Regenerate token`。
+  <TabItem value="customer-display" label="顧客顯示">
+
+在員工 POS 的裝置頁面開啟`顧客顯示`。將兩台裝置註冊到同一間門店，並連接到同一區域網路。
+
+在員工 POS 上開啟`啟用顧客顯示主機`。
+
+如果顧客顯示上有`附近的 POS 終端`，請依下列步驟操作。
+
+1. 查看`顧客顯示上的名稱`。
+2. 在顧客顯示上點按該名稱旁的`配對`。
+3. 在員工 POS 上核對要求配對的裝置名稱，點按`允許`。
+4. 在兩分鐘內，將 POS 上顯示的 8 碼配對碼輸入顧客顯示。
+5. 點按`確認`。
+
+在 POS 的測試訂單中加入一個商品，確認顧客顯示上出現該商品。透過附近終端完成配對後，即使任一裝置在同一網路上取得新的網路位址，顧客顯示也能重新連接原來的 POS。
+
+如果要求過期，請再次點按`配對`。如果找不到 POS，或應用程式沒有顯示附近的終端，可點按`掃描 QR`（如果可用），也可將 POS 上的連結貼到`配對連結`，再點按`使用連結`。
+
+![點按附近終端清單中對應收銀機旁的配對按鈕（英文介面）。](/img/manual/en/client/customer-display-nearby-pos.png)
 
 > 截圖待補：`functions/fn-x1-customer-display-host-dialog.png`
   </TabItem>
