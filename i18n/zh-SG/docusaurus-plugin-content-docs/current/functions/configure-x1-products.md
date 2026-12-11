@@ -16,16 +16,14 @@ import TabItem from '@theme/TabItem';
 
 ## 步骤
 
-1. 打开 `Devices`。
-2. 打开 `X1 Products` 页签。
-3. 需要时点按 `Info` 查看状态细节。
-4. 点按目标产品设备的编辑图示。
-5. 保存配置并确认连接状态。
+1. 打开`设备`。
+2. 选择`X1 产品`。
+3. 点按产品旁的`设置`或`管理`。
+4. 保存配置。
 
-## 你应该会看到
+## 你应该看到什么
 
-- X1 产品列表与状态指示
-- 每一列都有 `Info` 与编辑动作
+每种产品都会显示连接摘要。已配对设备列在对应产品下方，名称旁会显示连接状态。
 
 > 待补截图：`client/cl-36-devices-x1-products-tab-list.png`
 
@@ -55,7 +53,16 @@ import TabItem from '@theme/TabItem';
 > 待补截图：`functions/fn-x1-customer-display-host-dialog.png`
   </TabItem>
   <TabItem value="pickup-display" label="Pickup Display">
-会打开取餐屏设定对话框，里面有 `Enable pickup display`、`Controller mode`，以及 `Use link`、`Pair`、`Scan QR`、`Retry`、`Re-pair` 等配对选项。
+
+在员工 POS 上打开取餐显示设置，检查`启用取餐显示`和`控制模式`。将取餐显示和控制端注册到同一家门店，并连接到同一局域网。
+
+1. 在取餐显示的`附近的控制端`列表中找到控制端。
+2. 点按控制端名称旁的`配对`。
+3. 在控制端核对请求配对的设备名称，然后点按`允许`。
+4. 在两分钟内，将控制端显示的 8 位配对码输入取餐显示。
+5. 点按`确认`。
+
+确认取餐显示上出现控制端的取餐队列。如果找不到控制端，可点按`扫描二维码`（如果可用），也可将控制端的链接粘贴到`配对链接`，再点按`使用链接`。
 
 > 待补截图：`functions/fn-x1-pickup-display-dialog.png`
   </TabItem>
@@ -65,6 +72,27 @@ import TabItem from '@theme/TabItem';
 > 待补截图：`functions/fn-x1-express-checkout-kiosk-dialog.png`
   </TabItem>
 </Tabs>
+
+## 更改显示设备名称或重新连接
+
+1. 在顾客显示或取餐显示的配对或重新连接画面中，点按`设备名称`旁的`编辑`。
+2. 输入员工容易识别的名称，例如“前台显示”。
+3. 点按`确认`。
+
+确认新设备名称显示在屏幕底部的版本号旁。更改名称后，原有配对仍可使用。
+
+重新连接时，请查看连接状态下方的终端或控制端名称。如果没有名称，显示设备会显示网络地址和端口。确认两台设备连接到同一局域网，再点按`重试`。需要再次配对或换一台终端时，点按`重新配对`。
+
+![顾客显示正在重新连接，屏幕底部的版本号旁显示本机名称（英文界面）。](/img/manual/en/client/customer-display-reconnect.png)
+
+### 更改员工 POS 的收银机代码
+
+1. 在员工 POS 上打开`设置`。
+2. 选择`常规`。
+3. 输入此收银机专用的`收银机代码`。
+4. 点按`保存`。
+
+在附近设备列表中确认新代码。新的日志和部分交易记录也会使用此代码。
 
 ## 如果出现问题
 

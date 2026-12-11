@@ -28,6 +28,13 @@ Store manager or setup owner preparing a terminal for first use.
 6. On `Review your Settings`, verify details and tap `Activate`.
 7. On `Downloading your settings`, wait until all setup items finish.
 
+### Review the terminal or device name
+
+- For a staff register, check `POS Code`. A new register can use the suggested code or a unique code of your choice. You can change the code later in `Settings` → `General`. The code appears in nearby discovery and is used in new logs and applicable transaction records.
+- For a display or another companion device, check `Device name`. Keep the suggested name or enter one that helps staff identify the device during nearby pairing.
+
+See [Configure X1 Products](../functions/configure-x1-products) for instructions on pairing and renaming a display.
+
 :::note[Step list shown in the wizard]
 `Select language` -> `Login with HQ` -> `Select Brand and Shop` -> `Select Product Type` -> `Select Mode` -> `Review your Settings` -> `Downloading your settings`
 :::
@@ -43,7 +50,9 @@ Your selected setup language is applied immediately during the wizard, including
 ![Step 3 - Select Brand and Shop](/img/manual/en/getting-started/gs-02-initialize-step2-brand-shop.png)
 ![Step 4 - Select Product Type](/img/manual/en/getting-started/gs-03-initialize-step3-product-type.png)
 ![Step 5 - Select Mode](/img/manual/en/getting-started/gs-step5-select-mode.png)
-![Step 6 - Review your Settings](/img/manual/en/getting-started/gs-04-initialize-step5-review-settings.png)
+![Staff register setup showing the suggested POS Code.](/img/manual/en/getting-started/initialize-staff-pos-code.png)
+
+![Display setup showing the suggested device name.](/img/manual/en/getting-started/initialize-device-name.png)
 ![Step 7 - Downloading your settings](/img/manual/en/getting-started/gs-05-initialize-step6-downloading.png)
 
 ## After setup
