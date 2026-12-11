@@ -25,11 +25,18 @@ import TabItem from '@theme/TabItem';
 3. 在 `Select Brand and Shop` 选择品牌与店铺，然后点按 `Next`。
 4. 在 `Select Product Type` 选择终端产品类型，然后点按 `Next`。
 5. 在 `Select Mode` 选择终端模式，然后点按 `Next`。
-6. 在 `Review your Settings` 核对资料，然后点按 `Activate`。
+6. 在 `检查你的设置` 核对资料，然后点按 `Activate`。
 7. 在 `Downloading your settings` 等待所有设定下载完成。
 
+### 检查终端或设备名称
+
+- 员工 POS 需检查`收银机代码`。新收银机可使用建议的代码，也可输入专用代码。之后可在`设置` → `常规`中更改。代码会显示在附近设备列表，并用于新的日志和部分交易记录。
+- 显示设备或其他配套设备需检查`设备名称`。可保留建议名称，也可输入员工在配对时容易识别的名称。
+
+需要配对或更改显示设备名称时，请参阅[配置 X1 产品](../functions/configure-x1-products)。
+
 :::note[向导中的步骤顺序]
-`Select language` -> `Login with HQ` -> `Select Brand and Shop` -> `Select Product Type` -> `Select Mode` -> `Review your Settings` -> `Downloading your settings`
+`Select language` -> `Login with HQ` -> `Select Brand and Shop` -> `Select Product Type` -> `Select Mode` -> `检查你的设置` -> `Downloading your settings`
 :::
 
 :::tip[设置期间的语言行为]
@@ -43,7 +50,9 @@ import TabItem from '@theme/TabItem';
 ![Step 3 - Select Brand and Shop](/img/manual/en/getting-started/gs-02-initialize-step2-brand-shop.png)
 ![Step 4 - Select Product Type](/img/manual/en/getting-started/gs-03-initialize-step3-product-type.png)
 ![Step 5 - Select Mode](/img/manual/en/getting-started/gs-step5-select-mode.png)
-![Step 6 - Review your Settings](/img/manual/en/getting-started/gs-04-initialize-step5-review-settings.png)
+![员工 POS 设置画面显示建议的收银机代码（英文界面）。](/img/manual/en/getting-started/initialize-staff-pos-code.png)
+
+![显示设备设置画面显示建议的设备名称（英文界面）。](/img/manual/en/getting-started/initialize-device-name.png)
 ![Step 7 - Downloading your settings](/img/manual/en/getting-started/gs-05-initialize-step6-downloading.png)
 
 ## 设置完成后

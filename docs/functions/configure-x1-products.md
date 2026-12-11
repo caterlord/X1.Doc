@@ -17,15 +17,13 @@ Manager or authorized staff configuring X1 product devices.
 ## Steps
 
 1. Open `Devices`.
-2. Open `X1 Products` tab.
-3. Tap `Info` for status details when needed.
-4. Tap edit icon on target product device.
-5. Save configuration and verify connectivity status.
+2. Select `X1 Products`.
+3. Tap `Set up` or `Manage` beside the product.
+4. Save the configuration.
 
 ## What you should see
 
-- X1 product list with status indicator
-- `Info` and edit actions per row
+Each product shows its connection summary. Paired devices appear under their product, with a status next to each name.
 
 > Screenshot pending: `client/cl-36-devices-x1-products-tab-list.png`
 
@@ -55,7 +53,16 @@ If the request expires, tap `Pair` again. If the terminal is missing or your app
 > Screenshot pending: `functions/fn-x1-customer-display-host-dialog.png`
   </TabItem>
   <TabItem value="pickup-display" label="Pickup Display">
-Opens pickup display configuration dialog with `Enable pickup display`, `Controller mode`, and pairing options (`Use link`, `Pair`, `Scan QR`, `Retry`, `Re-pair`).
+
+Use the `Pickup Display` dialog on the POS to set `Enable pickup display` and `Controller mode`. To pair a display with a controller, register both devices to the same shop and connect them to the same local network.
+
+1. On the display, find your controller under `Nearby controllers`.
+2. Tap `Pair` beside the controller name.
+3. On the controller, check the requesting display name and tap `Allow`.
+4. Enter the eight-character code on the display within two minutes.
+5. Tap `Confirm`.
+
+Check that the display shows the controller's pickup queue. If the controller does not appear, use `Scan QR` when available or paste the controller's link into `Pairing link` and tap `Use link`.
 
 > Screenshot pending: `functions/fn-x1-pickup-display-dialog.png`
   </TabItem>
@@ -65,6 +72,27 @@ Opens kiosk pairing dialog (`Express Checkout Kiosks`) to pair/remove kiosks and
 > Screenshot pending: `functions/fn-x1-express-checkout-kiosk-dialog.png`
   </TabItem>
 </Tabs>
+
+## Rename or reconnect a display
+
+1. On the Customer Display or Pickup Display pairing or reconnect screen, tap `Edit` beside `Device name`.
+2. Enter a name that staff can recognize, such as `Front display`.
+3. Tap `Confirm`.
+
+Check that the new device name appears next to the version at the bottom of the display. Existing pairings continue after a rename.
+
+On the reconnect screen, look below the connection status for the paired terminal or controller name. When a name is unavailable, the display shows the network address and port. Confirm both devices are on the same local network, then tap `Retry`. Use `Re-pair` when you need to pair the display again or choose a different terminal.
+
+![Customer Display reconnecting to Front counter, with its own device name beside the version.](/img/manual/en/client/customer-display-reconnect.png)
+
+### Change a staff register's POS Code
+
+1. Open `Settings` on the staff POS.
+2. Select `General`.
+3. Enter a unique `POS Code` for the register.
+4. Tap `Save`.
+
+Check that the new code appears in nearby discovery. The code is also used in new logs and applicable transaction records.
 
 ## If something goes wrong
 

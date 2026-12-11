@@ -67,9 +67,9 @@ Use these subfolders:
 | `client/cl-48-settings-print-auto-print-receipt.png` | `docs/client/settings.md` | `Settings` -> `Printing` -> `Setting` showing `Auto Print Receipt` in the `Receipt` section |
 | `client/cl-49-settings-report-day-end-sections.png` | `docs/client/settings.md` | `Settings` -> `Report` showing `Print Qty`, `Daily Report Sections`, and `Show advanced sections` |
 | `client/cl-50-settings-general-clearing-local-transaction-retention.png` | `docs/client/settings.md` | `Settings` -> `General` -> `Clearing` showing `Local Transaction Retention (Days)` and its warning text |
-| `client/cl-34-devices-payments-tab-list.png` | `docs/client/devices.md`, `docs/functions/configure-payment-devices.md` | `Devices` `Payments` tab list with status + info/edit actions |
-| `client/cl-35-devices-input-devices-tab-list.png` | `docs/client/devices.md`, `docs/functions/configure-input-devices.md` | `Devices` `Input Devices` tab list with status + info/edit actions |
-| `client/cl-36-devices-x1-products-tab-list.png` | `docs/client/devices.md`, `docs/functions/configure-x1-products.md` | `Devices` `X1 Products` tab list with status + info/edit actions |
+| `client/cl-34-devices-payments-tab-list.png` | `docs/client/devices.md`, `docs/functions/configure-payment-devices.md` | `Devices` `Payments` tab with product and device status plus Set up and Manage actions |
+| `client/cl-35-devices-input-devices-tab-list.png` | `docs/client/devices.md`, `docs/functions/configure-input-devices.md` | `Devices` `Input Devices` tab with product and device status plus Set up and Manage actions |
+| `client/cl-36-devices-x1-products-tab-list.png` | `docs/client/devices.md`, `docs/functions/configure-x1-products.md` | `Devices` `X1 Products` tab with product and device status plus Set up and Manage actions |
 | `client/cl-52-devices-alert-badges.png` | `docs/client/devices.md` | Left menu `Devices` badge and `Devices` tab badges when at least one printer or device needs attention |
 | `client/cl-53-reservations-board.png` | `docs/client/reservations.md` | POS `Reservations` board opened from `More Tools`, with counters, the `Refresh` button, and at least one booking row showing the `Arrived`, `Seat`, `No-show`, and `Cancel` buttons |
 | `functions/fn-printer-hq-managed-not-configured.png` | `docs/functions/manage-printers.md` | `Devices` -> `Printer` row showing `HQ` and `Not configured` badges for an HQ-managed printer that still needs local POS setup |
