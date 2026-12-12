@@ -2,6 +2,8 @@
 title: Reports
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[Who this is for]
 Managers and owners reviewing store performance and audit records.
 :::
@@ -35,6 +37,8 @@ Its charts include `Hourly Sales Trend`, `Payment Mix`, `Sales by Category`, and
 
 The `DETAILS` tables below a dashboard provide the row-level values. Depending on the report, they can include `Period`, `Tx Count`, `Sales`, `Category`, `Department`, `Cashier`, `Discount`, `Amount`, `Hour`, or `Sales Amount`.
 
+<PosScreen file="client/cl-55-reports-sales-dashboard-charts.png" width={1200} height={1450} caption="Compare hourly sales and payment mix with the totals above the charts." />
+
 ## Steps
 
 1. Tap `Reports`.
@@ -54,19 +58,14 @@ The `DETAILS` tables below a dashboard provide the row-level values. Depending o
 
 Use this report when you need to confirm who voided a complete order, why it was voided, and which items and original value were involved.
 
+<PosScreen file="client/cl-32-reports-selector-and-print.png" width={1200} height={465} caption="Check the date, operator and reason on report 14 before printing." />
+
 ## What you should see
 
 - Report selector, date controls, and `Print` button
 - Report content panel updates based on selected report
 - Dashboard cards, charts, and a `DETAILS` table when the selected report provides dashboard data
 - `Voided Order Report` shows the operator, reason, original item total, and item details for each fully voided order
-
-:::note[Screenshot pending]
-Needed files:
-
-- `client/cl-32-reports-selector-and-print.png`
-- `client/cl-55-reports-sales-dashboard-charts.png`
-:::
 
 ## If something goes wrong
 

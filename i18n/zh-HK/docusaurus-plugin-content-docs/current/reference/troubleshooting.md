@@ -3,6 +3,8 @@ sidebar_position: 2
 title: 疑難排解
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[如何使用本頁]
 先查看症狀索引，然後只展開下方對應的問題卡片。
 :::
@@ -80,7 +82,9 @@ title: 疑難排解
 3. 點選 `Save`。
 4. 返回 `Devices` 後再重試。
 
-![設定一般與 POS 代碼](/img/manual/en/client/cl-05-settings-general-language-poscode.png)
+<PosScreen file="client/cl-04-devices-pos-code-required.png" width={1056} height={420} caption="如果印表機清單提示需要收銀機代碼，先檢查本機設定。" />
+
+<PosScreen file="client/cl-47-settings-general-order-mode-toggles.png" width={1240} height={690} caption="輸入分配給本機的收銀機代碼，再儲存設定。" />
 
 何時要交由經理／管理員處理：
 

@@ -3,6 +3,8 @@ sidebar_position: 2
 title: Access and Navigation
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -52,12 +54,9 @@ You will see:
 
 ## What you should see
 
-![Login PIN screen](/img/manual/en/getting-started/gs-06-login-passcode-screen.png)
-![Login with roster flyout](/img/manual/en/getting-started/gs-07-login-roster-flyout.png)
+<PosScreen file="getting-started/gs-10-login-quick-language-switch.png" width={1050} height={745} caption="Use the language button at the upper right before entering your PIN." />
 
-:::note[Screenshot pending]
-Needed file: `getting-started/gs-10-login-quick-language-switch.png`
-:::
+![Login with roster flyout](/img/manual/en/getting-started/gs-07-login-roster-flyout.png)
 
 ## If something goes wrong
 

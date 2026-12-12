@@ -2,6 +2,8 @@
 title: Online Orders
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -24,9 +26,15 @@ Staff handling marketplace/online channels and pickup order states.
 <Tabs>
   <TabItem value="server" label="Server">
 Shows server connection and order processing counters/status (`Pending`, `Processing`, `Completed`, `Error`, `Info`).
+
+<PosScreen file="client/cl-28-online-orders-server-tab.png" width={1350} height={735} caption="Check the status and time of the latest incoming order." />
+
   </TabItem>
   <TabItem value="pickup" label="Pickup">
 Shows pickup orders and action buttons such as `View`, `Reject`, `Accept`, `Prepare`, `Pick up`, and `Create`.
+
+<PosScreen file="client/cl-29-online-orders-pickup-actions.png" width={1350} height={735} caption="Match the order number to the action buttons on the same row." />
+
   </TabItem>
 </Tabs>
 
@@ -44,10 +52,6 @@ Shows pickup orders and action buttons such as `View`, `Reject`, `Accept`, `Prep
 
 - `Server` and `Pickup` tabs at top
 - Status and list refresh behavior based on current tab
-
-:::note[Screenshot pending]
-Needed files: `client/cl-28-online-orders-server-tab.png`, `client/cl-29-online-orders-pickup-actions.png`
-:::
 
 ## If something goes wrong
 

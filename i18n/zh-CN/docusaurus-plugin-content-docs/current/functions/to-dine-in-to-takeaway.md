@@ -2,6 +2,8 @@
 title: 转为堂食或外卖
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[适用对象]
 收银员和轮班经理在堂食与外卖之间切换订单类型时使用。
 :::
@@ -17,6 +19,9 @@ title: 转为堂食或外卖
 
 1. 点按功能菜单（三个点）。
 2. 在 `选择功能` 中，根据当前订单类型点按 `转为堂食` 或 `转为外卖`。
+
+   <PosScreen file="client/cl-42-select-function-dialog-pagination.png" width={1000} height={600} caption="找不到所需功能时，点按右下角的箭头查看下一页。" />
+
 3. 如果切换选项在另一页，点按 `上一页` 或 `下一页`。
 4. 检查屏幕上的订单类型是否已更改。
 5. 点按 `发送` 保存更新后的订单。
@@ -28,8 +33,7 @@ title: 转为堂食或外卖
   - 如果你切换到外卖，下一次会看到 `转为堂食`。
 - 订单会保持打开状态，你可以继续服务。
 
-> 截图待补充：`fn-switch-order-type-function-menu.png`
-> 截图待补充：`fn-switch-order-type-result.png`
+<PosScreen file="functions/fn-switch-order-type-result.png" width={440} height={525} caption="发送订单前，确认右上角的红色外卖标记。" />
 
 ## 如果出现问题
 

@@ -3,6 +3,8 @@ sidebar_position: 3
 title: Sales Flow
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -41,18 +43,14 @@ If you need the customer name or phone number on takeaway printouts, use `Order 
 
 ## What you should see
 
-![Order page item selector](/img/manual/en/client/cl-06-order-page-item-selector.png)
-![Order list with items](/img/manual/en/client/cl-07-order-list-with-items.png)
+<PosScreen file="client/cl-41-order-item-name-language-mapping.png" width={1120} height={655} caption="Check that the item buttons and the order list show the expected names." />
+
 - Quantity and line totals update after each item selection
 - `Send` and `Checkout` actions are available
 - Item names follow your current language and item-name mapping (`Main` / `Alt`) from `Settings`
 - If the item has linked modifier groups and HQ has `Auto-show modifier groups on POS` on for that item, the modifier selection opens immediately after you add the item
 - If the item has linked meal-set groups, the meal-set selection opens so staff can choose the required combo items
 - On takeaway orders, saved customer contact details appear under the order header
-
-:::note[Screenshot pending]
-Needed file: `client/cl-41-order-item-name-language-mapping.png`
-:::
 
 ## Table screen view toggle
 
@@ -63,11 +61,11 @@ When `Floor Plan Mode` is enabled in `Settings`, Dine-In table screen now has a 
 
 This lets staff switch layout quickly without leaving the ordering flow.
 
-:::note[Screenshot pending]
-Needed file: `client/cl-37-ordering-table-view-toggle-floorplan-tablelist.png`
-:::
+<PosScreen file="client/cl-37-ordering-table-view-toggle-floorplan-tablelist.png" width={1080} height={580} caption="Use the round map button at the lower right to switch table views." />
 
 ## Function menu (when needed)
+
+<PosScreen file="client/cl-42-select-function-dialog-pagination.png" width={1000} height={600} caption="Use Next to see more functions when the one you need is missing." />
 
 Tap the three-dot function button to open `Select Function`.
 
@@ -101,7 +99,6 @@ Use these detailed guides:
 - `Pay In / Pay Out`: [Function guide](../functions/pay-in-pay-out)
 - `Octopus Settlement`: [Function guide](../functions/octopus-settlement)
 
-![Order function menu](/img/manual/en/client/cl-08-order-function-menu.png)
 ![Apply Discount dialog](/img/manual/en/client/cl-09-apply-discount-dialog.png)
 ![Apply Service Charge dialog](/img/manual/en/client/cl-10-apply-service-charge-dialog.png)
 ![Order action buttons: Send / Link ODO / Checkout](/img/manual/en/client/cl-11-order-send-close-checkout.png)
@@ -111,17 +108,14 @@ Use these detailed guides:
 1. Tap the three-dot function button.
 2. In `Select Function`, tap `Order Remark`.
 3. If `Order Remark` is on another page, tap `Previous` or `Next`.
+
+   <PosScreen file="client/cl-42-select-function-second-page.png" width={999} height={600} caption="On the next page, choose the function you need or go back with the left arrow." />
+
 4. Enter the remark, then confirm.
 5. Check the remark appears under the order header.
 6. Tap the pencil icon beside the remark if you need to edit it again.
 
-:::note[Screenshot pending]
-Needed file: `client/cl-42-select-function-dialog-pagination.png`
-:::
-
-:::note[Screenshot pending]
-Needed file: `client/cl-43-order-remark-display-edit.png`
-:::
+<PosScreen file="client/cl-43-order-remark-display-edit.png" width={440} height={590} caption="The saved remark appears above the total. Use the pencil to edit it." />
 
 ## If something goes wrong
 

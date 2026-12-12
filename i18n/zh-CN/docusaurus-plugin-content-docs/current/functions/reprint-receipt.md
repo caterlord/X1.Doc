@@ -3,6 +3,8 @@ sidebar_position: 9
 title: 重打收据
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[适用对象]
 收银员及轮班经理处理顾客索取额外收据副本的需求。
 :::
@@ -16,6 +18,9 @@ title: 重打收据
 
 1. 点按 `订单总览`。
 2. 选择已完成的交易。
+
+   <PosScreen file="functions/fn-reprint-receipt-select-completed-transaction.png" width={1190} height={370} caption="选择订单前，先核对交易编号和结账时间。" />
+
 3. 在 `已完成订单` 面板中，点按 `重打收据`。
 4. 等待收据打印完成。
 
@@ -25,8 +30,6 @@ title: 重打收据
 - `已完成订单` 面板中的操作按钮包含 `重打收据`。
 
 ![已完成订单操作](/img/manual/en/client/cl-19-completed-order-actions.png)
-
-> 截图待补充：`fn-reprint-receipt-select-completed-transaction.png`
 
 ## 如果出现问题
 

@@ -2,6 +2,8 @@
 title: Configure Input Devices
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[Who this is for]
 Manager or authorized staff configuring scanner/input hardware.
 :::
@@ -15,16 +17,20 @@ Manager or authorized staff configuring scanner/input hardware.
 
 1. Open `Devices`.
 2. Open `Input Devices` tab.
+
+   <PosScreen file="client/cl-35-devices-input-devices-tab-list.png" width={1056} height={360} caption="Use the pencil on the scanner row to change the input source." />
+
 3. Tap `Info` to check status if needed.
 4. Tap edit icon on target device.
+
+   <PosScreen file="functions/fn-input-barcode-scanner-dialog.png" width={1030} height={650} caption="Test the USB or Bluetooth scanner in the field on the right." />
+
 5. Update required fields and tap `Save`.
 
 ## What you should see
 
 - Input device list with status indicator
 - `Info` and edit actions on each row
-
-> Screenshot pending: `client/cl-35-devices-input-devices-tab-list.png`
 
 For barcode/QR scanner, edit dialog may include:
 
@@ -35,8 +41,6 @@ For barcode/QR scanner, edit dialog may include:
 - `Camera` (camera-facing selection)
 - `Test USB/Bluetooth scanner`
 - `Enable camera fallback`
-
-> Screenshot pending: `functions/fn-input-barcode-scanner-dialog.png`
 
 When you use a USB or Bluetooth scanner, select `USB / Bluetooth` as the primary scan method. Scan into `Test USB/Bluetooth scanner` and check that the scanned value appears before you tap `Save`.
 

@@ -3,6 +3,8 @@ sidebar_position: 7
 title: Pay In / Pay Out
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[Who this is for]
 Cashiers and shift managers who record cash drawer movements during service.
 `Manager only`: some stores restrict `Pay In / Pay Out` by role and permission settings.
@@ -18,9 +20,15 @@ Cashiers and shift managers who record cash drawer movements during service.
 
 1. Tap `More Tools`.
 2. Tap `Pay In / Pay Out`.
+
+   <PosScreen file="functions/fn-pay-in-out-dialog.png" width={990} height={710} caption="Review the drawer history before recording cash in or out." />
+
 3. Tap `Pay In` or tap `Pay Out`.
 4. Select a reason from `Select Pay In reason` or `Select Pay Out reason`.
 5. Enter an amount when prompted with `Please enter amount`.
+
+   <PosScreen file="functions/fn-pay-in-out-confirm-record.png" width={920} height={345} caption="Verify the direction and amount before confirming this cash entry." />
+
 6. Review `Confirm this record?` and tap `OK`.
 
 ## What you should see
@@ -29,9 +37,6 @@ Cashiers and shift managers who record cash drawer movements during service.
 - A pay-in/pay-out slip prints if slip printing is enabled in your store.
 
 ![More Tools page](/img/manual/en/client/cl-23-manager-tools-page.png)
-
-> Screenshot pending: `fn-pay-in-out-dialog.png`
-> Screenshot pending: `fn-pay-in-out-confirm-record.png`
 
 ## If something goes wrong
 

@@ -2,6 +2,8 @@
 title: 管理印表機
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -24,6 +26,8 @@ import TabItem from '@theme/TabItem';
 4. 選擇印表機那一列，或點選 `Add Printer`。
 5. 執行需要的動作，例如 `Info`、`Test Print`、編輯、移除或佇列管理。
 6. 返回營運前，先確認狀態正常。
+
+<PosScreen file="functions/fn-printer-status-badges.png" width={1040} height={425} caption="Kitchen 01 尚未在本機設定，Receipt 01 有一項列印工作失敗。" />
 
 ## 任務
 
@@ -86,10 +90,18 @@ import TabItem from '@theme/TabItem';
 2. 需要調整輸出效果時，開啟 `顯示進階設定`。
 3. 對收據印表機，只有測試輸出需要調整時，才設定 `列印縮放 (%)`、`頁首額外走紙行數` 或 `頁尾額外走紙行數`。新印表機的 `頁尾額外走紙行數` 預設為 0。
 4. 對 `TSPL 標籤（203 dpi）`，如列印位置偏移，調整 `標籤 X 位移（點）` 或 `標籤 Y 位移（點）`。正數向右或向下，負數向左或向上。標籤印表機不顯示走紙行數設定。
+
+   <PosScreen file="functions/fn-printer-label-offset-settings.png" width={940} height={760} caption="核對 TSPL 驅動程式，按需要調整水平或垂直偏移。" />
+
 5. 如果 `印表機類型` 是 `針式`，設定 `針式列印密度` 和 `針式列印顏色`。
+
+   <PosScreen file="functions/fn-printer-dot-matrix-advanced-settings.png" width={940} height={760} caption="選擇針式印表機後，可調整列印密度和顏色。" />
+
 6. 點選 `儲存`，再執行 `測試列印` 檢查位置。超出標籤邊緣的內容會被裁切。
 7. 如果要移除，點選刪除圖示。
 8. 確認移除提示。
+
+   <PosScreen file="functions/fn-printer-remove-confirm-dialog.png" width={930} height={350} caption="移除前先核對印表機名稱。" />
 
 要確認的內容：
 
@@ -98,13 +110,13 @@ import TabItem from '@theme/TabItem';
 - `彩色（紅 / 黑）` 會將紅色內容列印到紅色色帶；`純黑` 會將所有內容列印為黑色
 - 移除後，印表機會從清單中消失
 
-> 截圖待補：`functions/fn-printer-remove-confirm-dialog.png`
-> 截圖待補：`functions/fn-printer-dot-matrix-advanced-settings.png`
-> 截圖待補：`functions/fn-printer-label-offset-settings.png`
-  </TabItem>
+</TabItem>
   <TabItem value="spooler" label="管理印表機佇列">
 1. 點選目標印表機那一列的 `Manage Spooler`。
 2. 檢查分頁：`佇列`、`歷史`、`需要處理`。
+
+   <PosScreen file="functions/fn-printer-spooler-manager-dialog.png" width={1080} height={720} caption="查看佇列前，先核對上方的印表機名稱。" />
+
 3. 如需檢查列印結果，選擇工作的縮圖並按 `開啟列印預覽`。在預覽中使用雙指撥動或捲動以縮放，拖曳以平移，完成後按 `關閉`。
 4. 如需檢查工作，請選擇該列的資訊按鈕。詳情可顯示 `狀態`、`驅動程式`、`傳送狀態`、`重試來源`、`嘗試次數`、`廠商工作 ID`、`下次重試` 和 `打印機訊息`。
 5. 使用需要的動作：`重新整理`、`清除選取`、`刪除已選`、`全部刪除`。
@@ -121,9 +133,10 @@ import TabItem from '@theme/TabItem';
 - 從 `需要處理` 移除工作會取消工作，並將工作保留在 `歷史`
 - `需要處理` 佇列清空後，印表機列上的錯誤數量標記會消失
 
-> 截圖待補：`functions/fn-printer-spooler-manager-dialog.png`
-> 截圖待補：`functions/fn-printer-spooler-preview-dialog.png`
-> 截圖待補：`functions/fn-printer-spooler-needs-attention-actions.png`
+<PosScreen file="functions/fn-printer-spooler-preview-dialog.png" width={950} height={760} caption="再次列印前，先在預覽中檢查單據內容。" />
+
+<PosScreen file="functions/fn-printer-spooler-needs-attention-actions.png" width={1080} height={730} caption="如無法確定列印結果，先檢查印表機，避免重複列印。" />
+
   </TabItem>
 </Tabs>
 

@@ -3,6 +3,8 @@ sidebar_position: 9
 title: Octopus Settlement
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::danger[Manager only]
 Run `Octopus Settlement` only when your store is ready to reconcile Octopus V3 totals.
 :::
@@ -19,6 +21,9 @@ Run `Octopus Settlement` only when your store is ready to reconcile Octopus V3 t
 1. Open an order in `Ordering`.
 2. Tap the three-dot function button.
 3. In `Select Function`, tap `Octopus Settlement`.
+
+   <PosScreen file="client/cl-42-select-function-second-page.png" width={999} height={600} caption="On the next page, choose the function you need or go back with the left arrow." />
+
 4. Wait for POS to send the settlement request to the Octopus V3 reader.
 5. Review the `Octopus Settle Success` message.
 6. Confirm the settlement totals before continuing normal service.
@@ -28,8 +33,7 @@ Run `Octopus Settlement` only when your store is ready to reconcile Octopus V3 t
 - `Octopus Settlement` appears only when Octopus V3 payment is enabled and the reader is available.
 - After a successful settlement, POS shows `Deduct Count`, `Deduct Total`, `Add Value Count`, `Add Value Total`, and the settlement file name.
 
-> Screenshot pending: `functions/fn-octopus-settlement-function-menu.png`
-> Screenshot pending: `functions/fn-octopus-settlement-success.png`
+<PosScreen file="functions/fn-octopus-settlement-success.png" width={920} height={490} caption="Compare the deduction and top-up counts and totals before closing the result." />
 
 ## If something goes wrong
 

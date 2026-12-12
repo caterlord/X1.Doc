@@ -2,6 +2,8 @@
 title: 库存
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -24,9 +26,15 @@ import TabItem from '@theme/TabItem';
 <Tabs>
   <TabItem value="sold-out" label="售罄">
 管理完全不可用的项目。
+
+<PosScreen file="client/cl-30-inventory-sold-out-tab.png" width={460} height={410} caption="恢复供应前，先核对售罄列表。" />
+
   </TabItem>
   <TabItem value="limited-item" label="限量商品">
 管理带有配额/剩余数量控制的项目。
+
+<PosScreen file="client/cl-31-inventory-limited-item-tab.png" width={460} height={410} caption="第一项的配额是 10，剩余 6。" />
+
   </TabItem>
 </Tabs>
 
@@ -42,10 +50,6 @@ import TabItem from '@theme/TabItem';
 
 - 项目列表中有 `名称`、`配额` 和 `剩余` 等列
 - 批量操作可用时会出现 `全部取消` / `全部重设`
-
-:::note[Screenshot pending]
-Needed files: `client/cl-30-inventory-sold-out-tab.png`, `client/cl-31-inventory-limited-item-tab.png`
-:::
 
 ## 出现问题时
 

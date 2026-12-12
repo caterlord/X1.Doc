@@ -2,6 +2,8 @@
 title: 堂食 / 外賣切換
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[適用對象]
 需要在堂食與外賣之間切換訂單類型的收銀員和更班經理。
 :::
@@ -16,25 +18,28 @@ title: 堂食 / 外賣切換
 ## 步驟
 
 1. 按功能選單（三點按鈕）。
-2. 在 `Select Function` 中，按 `To Dine-In` 或 `To Takeaway`。
-3. 如果切換選項在其他頁，按 `Previous` 或 `Next`。
+2. 在 `選擇功能` 中，按 `轉為堂食` 或 `轉為外賣`。
+
+   <PosScreen file="client/cl-42-select-function-dialog-pagination.png" width={1000} height={600} caption="找不到所需功能時，點按右下角的箭頭查看下一頁。" />
+
+3. 如果切換選項在其他頁，按 `上一頁` 或 `下一頁`。
 4. 確認畫面上的訂單類型已改變。
-5. 按 `Send` 儲存更新後的訂單。
+5. 按 `傳送` 儲存更新後的訂單。
 
 ## 您會看到
 
 - 切換後，功能標籤會變更：
-  如果切換為堂食，下一步會看到 `To Takeaway`；
-  如果切換為外賣，下一步會看到 `To Dine-In`。
+  如果切換為堂食，下一步會看到 `轉為外賣`；
+  如果切換為外賣，下一步會看到 `轉為堂食`。
 - 訂單會保持開啟，您可以繼續服務。
-- Screenshot pending: `fn-switch-order-type-function-menu.png`
-- Screenshot pending: `fn-switch-order-type-result.png`
+
+<PosScreen file="functions/fn-switch-order-type-result.png" width={440} height={525} caption="送出訂單前，確認右上角的紅色外賣標記。" />
 
 ## 如果出現問題
 
-- 如果找不到 `To Dine-In` 或 `To Takeaway`，請先重新整理，再在同一張訂單上重試。
+- 如果找不到 `轉為堂食` 或 `轉為外賣`，請先重新整理，再在同一張訂單上重試。
 - 如果切換後訂單總額出現異常，請先停止，確認無誤後才繼續結賬。
-- 如果訂單類型沒有成功保留，請先按 `Send`，再重試一次。
+- 如果訂單類型沒有成功保留，請先按 `傳送`，再重試一次。
 
 ## 何時需要找經理／管理員
 

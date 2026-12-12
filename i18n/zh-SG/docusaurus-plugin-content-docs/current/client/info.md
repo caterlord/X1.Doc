@@ -2,6 +2,8 @@
 title: 信息
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -23,35 +25,39 @@ import TabItem from '@theme/TabItem';
 ## 你可以做什么
 
 - 查看应用版本与更新状态
-- 切换调试模式（`Enabled` / `Disabled`）
-- 查看离线模式状态，并在可用时点按 `Reactivate now`
+- 切换调试模式（`已启用` / `已禁用`）
+- 查看离线模式状态，并在可用时点按 `立即恢复在线`
 - 打开日志文件选取器以取得支援资料
-- 将选取的日志 `Export` 到本机资料夹／下载区（可包括 Octopus 日志）
-- 将选取的日志 `Upload` 到云端支援路径
-- 将选取的日志从设备中 `Remove`
+- 将选取的日志 `导出` 到本机资料夹／下载区（可包括 Octopus 日志）
+- 将选取的日志 `上传` 到云端支援路径
+- 将选取的日志从设备中 `移除`
+
+<PosScreen file="client/cl-33-info-page-version-debug-offline-export.png" width={850} height={780} caption="导出日志前，先查看应用版本及离线状态。" />
 
 ## 导出或上传日志
 
+<PosScreen file="client/cl-38-info-log-file-selection-export-upload-remove.png" width={520} height={470} caption="先核对已选中的文件和日期，再选择操作。" />
+
 <Tabs>
   <TabItem value="export" label="导出日志（本机档案）">
-1. 点按 `Info` > `Export Logs`。
-2. 在 `Select Log Files` 选择一个或多个日志档。
-3. 点按 `Export`。
+1. 点按 `Info` > `导出日志`。
+2. 在 `选择日志文件` 选择一个或多个日志档。
+3. 点按 `导出`。
 4. 系统提示时选择导出资料夹（或使用预设下载路径）。
 5. 等待完成讯息：`Logs exported to ...`。
   </TabItem>
   <TabItem value="upload" label="上传日志（支援）">
-1. 点按 `Info` > `Export Logs`。
+1. 点按 `Info` > `导出日志`。
 2. 选择支援要求的档案。
-3. 点按 `Upload`。
+3. 点按 `上传`。
 4. 等待完成讯息：`Logs uploaded to ...`。
 
 当支援要求你直接把日志送到云端时，请使用这条路径。
   </TabItem>
   <TabItem value="remove" label="移除旧日志">
-1. 点按 `Info` > `Export Logs`。
+1. 点按 `Info` > `导出日志`。
 2. 选择旧的或不需要的日志档。
-3. 点按 `Remove`。
+3. 点按 `移除`。
 4. 确认移除。
 
 只移除支援已经不再需要的档案。
@@ -66,17 +72,7 @@ import TabItem from '@theme/TabItem';
 
 ## 你应该会看到
 
-:::note[待补截图]
-需要文件：`client/cl-33-info-page-version-debug-offline-export.png`
-:::
-
-:::note[待补截图]
-需要文件：`client/cl-38-info-log-file-selection-export-upload-remove.png`
-:::
-
-:::note[待补截图]
-需要文件：`client/cl-39-info-log-upload-success-message.png`
-:::
+<PosScreen file="client/cl-39-info-log-upload-success-message.png" width={930} height={350} caption="上传成功后，记下画面显示的路径，方便支持人员查找。" />
 
 ## 如果出现问题
 

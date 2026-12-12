@@ -1,0 +1,65 @@
+.figure {
+  margin: 1rem 0 1.75rem;
+  text-align: center;
+}
+.figure a {
+  background: var(--ifm-color-emphasis-100);
+  display: inline-block;
+  max-width: 100%;
+  cursor: zoom-in;
+  border-radius: 0.6rem;
+  overflow: hidden;
+  vertical-align: middle;
+}
+.figure a img {
+  display: block;
+  height: auto;
+  max-height: 36rem;
+  width: auto;
+}
+.figure a span {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.35rem;
+}
+.figure a:focus-visible, .viewer button:focus-visible, .viewer div:focus-visible {
+  outline: 3px solid var(--ifm-color-primary);
+  outline-offset: -3px;
+}
+.figure figcaption {
+  margin: 0.5rem auto 0;
+  max-width: 62ch;
+  color: var(--ifm-color-emphasis-800);
+  font-size: 0.93rem;
+}
+.viewer {
+  padding: 0;
+  border: none;
+  border-radius: 0.6rem;
+  background: #1c2129;
+  max-width: 96vw;
+  max-height: 96dvh;
+}
+.viewer::backdrop {
+  background: rgb(0 0 0 / 78%);
+}
+.viewer button {
+  display: block;
+  margin-left: auto;
+  padding: 0 1rem;
+  height: 3rem;
+  background: transparent;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+.viewer div {
+  max-height: calc(96dvh - 3rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.viewer img {
+  display: block;
+  max-width: none;
+}

@@ -3,6 +3,8 @@ sidebar_position: 4
 title: Checkout and Payments
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -64,13 +66,10 @@ When `Round For Cash Only` is enabled, rounding is applied only when cash is par
 4. For `Deposit`, tap `Deposit Remark` before `Pay`.
 5. Confirm the remark is saved before you complete checkout.
 
-:::note[Screenshot pending]
-Needed file: `client/cl-44-checkout-payment-remark-edit-button.png`
-:::
+<PosScreen file="client/cl-13-checkout-payment-methods-more.png" width={940} height={710} caption="More opens additional payment methods. The pencil beside Paid opens the payment remark." />
 
 ## What you should see
 
-![Checkout Amount tab](/img/manual/en/client/cl-12-checkout-amount-tab.png)
 ![Checkout Split By Amount](/img/manual/en/client/cl-14-checkout-split-by-amount.png)
 ![Checkout Deposit tab](/img/manual/en/client/cl-15-checkout-deposit-tab.png)
 ![Checkout Split By Item](/img/manual/en/client/cl-16-checkout-split-by-item.png)

@@ -3,6 +3,8 @@ sidebar_position: 9
 title: 重印收據
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[適用對象]
 處理顧客要求額外收據副本的收銀員和更班經理。
 :::
@@ -16,6 +18,9 @@ title: 重印收據
 
 1. 按 `Orders Overview`。
 2. 選擇已完成交易。
+
+   <PosScreen file="functions/fn-reprint-receipt-select-completed-transaction.png" width={1190} height={370} caption="選擇訂單前，先核對交易編號和結帳時間。" />
+
 3. 在 `Completed order` 面板上按 `Reprint Receipt`。
 4. 等待收據列印。
 
@@ -25,8 +30,6 @@ title: 重印收據
 - `Completed order` 面板的操作按鈕中會有 `Reprint Receipt`。
 
 ![Completed order actions](/img/manual/en/client/cl-19-completed-order-actions.png)
-
-> Screenshot pending: `fn-reprint-receipt-select-completed-transaction.png`
 
 ## 如果出現問題
 

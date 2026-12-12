@@ -3,6 +3,8 @@ sidebar_position: 2
 title: 开班
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -48,13 +50,16 @@ import TabItem from '@theme/TabItem';
 ![打印机添加成功](/img/manual/en/client/miss_4_device_printer_add_completed.png)
 ![打印机信息状态对话框](/img/manual/en/client/cl-02-devices-printer-info-status.png)
 ![测试打印结果](/img/manual/en/client/cl-03-devices-test-print-result.png)
-![设置常规中的语言与收银机代码](/img/manual/en/client/cl-05-settings-general-language-poscode.png)
 
 ## 出现问题时
 
 :::warning[`需要收银机代码`]
 打开 `设置` -> `常规`，填写 `收银机代码`，然后点击 `保存`。
 :::
+
+<PosScreen file="client/cl-04-devices-pos-code-required.png" width={1056} height={420} caption="如果打印机列表提示需要收银机代码，先检查本机设置。" />
+
+<PosScreen file="client/cl-47-settings-general-order-mode-toggles.png" width={1240} height={690} caption="输入分配给本机的收银机代码，再保存设置。" />
 
 :::note[打印机未就绪]
 先检查纸张、机盖和网络，然后再执行一次 `测试打印`。

@@ -3,6 +3,8 @@ sidebar_position: 3
 title: 销售流程
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -41,18 +43,14 @@ import TabItem from '@theme/TabItem';
 
 ## 你应该会看到
 
-![订单页面项目选择器](/img/manual/en/client/cl-06-order-page-item-selector.png)
-![带有项目的订单列表](/img/manual/en/client/cl-07-order-list-with-items.png)
+<PosScreen file="client/cl-41-order-item-name-language-mapping.png" width={1120} height={655} caption="核对商品按钮和订单列表上的名称是否正确。" />
+
 - 每次选择项目后，数量和行总额都会更新
 - 可以使用 `发送` 和 `结账`
 - 项目名称会按照你当前语言以及 `设置` 中的项目名称映射（`主语言` / `备用语言`）显示
 - 如果商品已连结口味组别，并且 HQ 中该商品的 `POS 自动显示口味组别` 已开启，加入商品后会立即打开口味选择
 - 如果商品已连结套餐组别，会打开套餐选择，让员工选择需要的套餐项目
 - 在外卖订单上，已保存的顾客联络资料会显示在订单标题下方
-
-:::note[Screenshot pending]
-Needed file: `client/cl-41-order-item-name-language-mapping.png`
-:::
 
 ## 餐台画面切换
 
@@ -63,11 +61,11 @@ Needed file: `client/cl-41-order-item-name-language-mapping.png`
 
 这样员工可以在不离开点餐流程的情况下快速切换画面。
 
-:::note[Screenshot pending]
-Needed file: `client/cl-37-ordering-table-view-toggle-floorplan-tablelist.png`
-:::
+<PosScreen file="client/cl-37-ordering-table-view-toggle-floorplan-tablelist.png" width={1080} height={580} caption="点按右下角的圆形地图按钮，切换餐台视图。" />
 
 ## 功能菜单（需要时使用）
+
+<PosScreen file="client/cl-42-select-function-dialog-pagination.png" width={1000} height={600} caption="找不到所需功能时，点按右下角的箭头查看下一页。" />
 
 点击三个点的功能按钮，打开 `选择功能`。
 
@@ -101,7 +99,6 @@ Needed file: `client/cl-37-ordering-table-view-toggle-floorplan-tablelist.png`
 - `代收 / 代支`：[功能指南](../functions/pay-in-pay-out)
 - `八达通结算`：[功能指南](../functions/octopus-settlement)
 
-![订单功能菜单](/img/manual/en/client/cl-08-order-function-menu.png)
 ![应用折扣对话框](/img/manual/en/client/cl-09-apply-discount-dialog.png)
 ![应用服务费对话框](/img/manual/en/client/cl-10-apply-service-charge-dialog.png)
 ![订单操作按钮：发送 / Link ODO / 结账](/img/manual/en/client/cl-11-order-send-close-checkout.png)
@@ -111,17 +108,14 @@ Needed file: `client/cl-37-ordering-table-view-toggle-floorplan-tablelist.png`
 1. 点击三个点的功能按钮。
 2. 在 `选择功能` 中点击 `订单备注`。
 3. 如果 `订单备注` 在另一页，点击 `上一页` 或 `下一页`。
+
+   <PosScreen file="client/cl-42-select-function-second-page.png" width={999} height={600} caption="在下一页选择所需功能，或点按向左箭头返回。" />
+
 4. 输入备注，然后确认。
 5. 检查备注是否出现在订单标题下方。
 6. 如果还需要编辑，点击备注旁边的铅笔图标。
 
-:::note[Screenshot pending]
-Needed file: `client/cl-42-select-function-dialog-pagination.png`
-:::
-
-:::note[Screenshot pending]
-Needed file: `client/cl-43-order-remark-display-edit.png`
-:::
+<PosScreen file="client/cl-43-order-remark-display-edit.png" width={440} height={590} caption="已保存的备注显示在总额上方，点按铅笔即可修改。" />
 
 ## 出现问题时
 

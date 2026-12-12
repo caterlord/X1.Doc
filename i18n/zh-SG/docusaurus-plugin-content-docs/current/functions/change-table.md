@@ -2,6 +2,8 @@
 title: 更换桌台
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[适用对象]
 需要把进行中的订单移到其他桌台的收银员与班次经理。
 :::
@@ -17,10 +19,16 @@ title: 更换桌台
 ## 步骤
 
 1. 点按功能菜单（三点）。
-2. 在 `Select Function` 点按 `Change Table`。
-3. 如果 `Change Table` 在另一页，点按 `Previous` 或 `Next`。
-4. 如果你需要切换桌台列表与楼面图，点按 `Change Table` 右下角的切换按钮。
-5. 如果你需要分桌，点按 `Show Split`。
+2. 在 `选择功能` 点按 `转台`。
+
+   <PosScreen file="client/cl-42-select-function-dialog-pagination.png" width={1000} height={600} caption="找不到所需功能时，点按右下角的箭头查看下一页。" />
+
+3. 如果 `转台` 在另一页，点按 `上一页` 或 `下一页`。
+4. 如果你需要切换桌台列表与楼面图，点按 `转台` 右下角的切换按钮。
+5. 如果你需要分桌，点按 `显示分台`。
+
+   <PosScreen file="functions/fn-change-table-select-table.png" width={930} height={770} caption="选择目标餐台。取消按钮旁的圆形按钮可切换视图。" />
+
 6. 点按目标桌台。
 7. 等待桌台选择器关闭。
 8. 如果应用回到桌台列表，请从目标桌台重新打开已移动的订单。
@@ -30,21 +38,19 @@ title: 更换桌台
 - 订单会从原桌台移走
 - 订单会出现在目标桌台
 - 你可以在目标桌台继续点餐
-- 右下角切换按钮会在 `Table List` 与 `Floor Plan` 之间切换（如果楼面图模式已启用）
-- 显示分桌后，`Show Split` 会变成 `Hide Split`
-- 待补截图：`fn-change-table-function-menu.png`
-- 待补截图：`fn-change-table-select-table.png`
-- 待补截图：`fn-change-table-result-on-destination.png`
-- 待补截图：`fn-change-table-view-toggle-floorplan-tablelist.png`
+- 右下角切换按钮会在 `台号列表` 与 `平面图` 之间切换（如果楼面图模式已启用）
+- 显示分桌后，`显示分台` 会变成 `隐藏分台`
+
+<PosScreen file="functions/fn-change-table-result-on-destination.png" width={440} height={525} caption="确认商品和总额已显示在 A02。" />
 
 ## 如果出现问题
 
-- 如果看到 `No item to change table`，请先加至少一个品项。
-- 如果看到 `Cannot change table` 与 `Please save all operations before changing table`，先点按 `Send` 再重试。
-- 如果在 `Floor Plan` 找不到目标桌台，请切换到 `Table List`。
-- 如果目标分桌不见了，请点按 `Show Split`。
-- 如果看到 `Please select an empty table`，请改选其他桌台。
-- 如果看到 `Unable to change table`，请在刷新订单后只重试一次。
+- 如果看到 `没有项目可以换桌`，请先加至少一个品项。
+- 如果看到 `无法换桌` 与 `换桌前请先保存所有操作`，先点按 `发送` 再重试。
+- 如果在 `平面图` 找不到目标桌台，请切换到 `台号列表`。
+- 如果目标分桌不见了，请点按 `显示分台`。
+- 如果看到 `请选择空桌`，请改选其他桌台。
+- 如果看到 `无法换桌`，请在刷新订单后只重试一次。
 
 ## 什么时候要找经理／管理员
 

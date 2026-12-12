@@ -3,6 +3,8 @@ sidebar_position: 10
 title: Reopen Order
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[Who this is for]
 Authorized staff correcting a checked/completed transaction.
 `Manager only`: many stores restrict reopen actions by policy.
@@ -20,6 +22,9 @@ Authorized staff correcting a checked/completed transaction.
 2. Select the target checked/completed transaction.
 3. On the `Completed order` panel, tap `Reopen`.
 4. When `Confirm to reopen the Txn?` appears, tap `OK`.
+
+   <PosScreen file="functions/fn-reopen-order-confirm-dialog.png" width={930} height={350} caption="Confirm only if you intend to reopen the selected transaction." />
+
 5. If an extra table prompt appears, follow your store policy (store-configuration dependent).
 6. Continue editing the reopened order in `Ordering`.
 
@@ -29,8 +34,6 @@ Authorized staff correcting a checked/completed transaction.
 - You are taken back to the order screen to continue changes.
 
 ![Completed order actions](/img/manual/en/client/cl-19-completed-order-actions.png)
-
-> Screenshot pending: `fn-reopen-order-confirm-dialog.png`
 
 ## If something goes wrong
 

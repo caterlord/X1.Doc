@@ -2,6 +2,8 @@
 title: 管理打印机
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -24,6 +26,8 @@ import TabItem from '@theme/TabItem';
 4. 选择打印机所在行，或者点按 `添加打印机`。
 5. 执行所需操作（`信息`、`测试打印`、编辑、移除或打印队列）。
 6. 返回营运前，先确认状态。
+
+<PosScreen file="functions/fn-printer-status-badges.png" width={1040} height={425} caption="Kitchen 01 尚未在本机设置，Receipt 01 有一项打印任务失败。" />
 
 ## 任务
 
@@ -86,10 +90,18 @@ import TabItem from '@theme/TabItem';
 2. 需要调整输出效果时，打开 `显示高级设置`。
 3. 对收据打印机，只有测试输出需要调整时，才设置 `打印缩放 (%)`、`页首额外走纸行数` 或 `页尾额外走纸行数`。新打印机的 `页尾额外走纸行数` 默认为 0。
 4. 对 `TSPL 标签（203 dpi）`，若打印位置偏移，调整 `标签 X 偏移（点）` 或 `标签 Y 偏移（点）`。正数向右或向下，负数向左或向上。标签打印机不显示走纸行数设置。
+
+   <PosScreen file="functions/fn-printer-label-offset-settings.png" width={940} height={760} caption="核对 TSPL 驱动程序，按需调整水平或垂直偏移。" />
+
 5. 如果 `打印机类型` 是 `针式`，设置 `针式打印密度` 和 `针式打印颜色`。
+
+   <PosScreen file="functions/fn-printer-dot-matrix-advanced-settings.png" width={940} height={760} caption="选择针式打印机后，可调整打印密度和颜色。" />
+
 6. 点按 `保存`，再运行 `测试打印` 检查位置。超出标签边缘的内容会被裁切。
 7. 如需移除，点按删除图标。
 8. 确认移除提示。
+
+   <PosScreen file="functions/fn-printer-remove-confirm-dialog.png" width={930} height={350} caption="移除前先核对打印机名称。" />
 
 需要确认：
 
@@ -98,13 +110,13 @@ import TabItem from '@theme/TabItem';
 - `彩色（红 / 黑）` 会将红色内容打印到红色色带；`纯黑` 会将所有内容打印为黑色
 - 已移除的打印机会从列表中消失
 
-> 截图待补充：`functions/fn-printer-remove-confirm-dialog.png`
-> 截图待补充：`functions/fn-printer-dot-matrix-advanced-settings.png`
-> 截图待补充：`functions/fn-printer-label-offset-settings.png`
-  </TabItem>
+</TabItem>
   <TabItem value="spooler" label="管理打印队列">
 1. 点按目标打印机所在行的 `管理打印队列`。
 2. 查看页签：`队列`、`历史`、`需要处理`。
+
+   <PosScreen file="functions/fn-printer-spooler-manager-dialog.png" width={1080} height={720} caption="查看队列前，先核对上方的打印机名称。" />
+
 3. 如需检查打印结果，请选择任务缩略图并按 `打开打印预览`。在预览中双指捏合或滚动以缩放，拖动以平移，完成后点击 `关闭`。
 4. 如需检查任务，请选择该行的信息按钮。详情可显示 `状态`、`驱动`、`发送状态`、`重试来源`、`尝试次数`、`厂商任务 ID`、`下次重试` 和 `打印机消息`。
 5. 使用所需操作：`刷新`、`清除选择`、`删除已选`、`全部删除`。
@@ -121,9 +133,10 @@ import TabItem from '@theme/TabItem';
 - 从 `需要处理` 移除任务会取消任务，并将任务保留在 `历史`
 - `需要处理` 队列清空后，打印机行上的错误数量标记会消失
 
-> 截图待补充：`functions/fn-printer-spooler-manager-dialog.png`
-> 截图待补充：`functions/fn-printer-spooler-preview-dialog.png`
-> 截图待补充：`functions/fn-printer-spooler-needs-attention-actions.png`
+<PosScreen file="functions/fn-printer-spooler-preview-dialog.png" width={950} height={760} caption="再次打印前，先在预览中检查单据内容。" />
+
+<PosScreen file="functions/fn-printer-spooler-needs-attention-actions.png" width={1080} height={730} caption="如无法确定打印结果，先检查打印机，避免重复打印。" />
+
   </TabItem>
 </Tabs>
 

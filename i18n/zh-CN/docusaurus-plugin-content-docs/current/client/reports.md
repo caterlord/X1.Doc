@@ -2,6 +2,8 @@
 title: 报表
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[适用对象]
 查看门店绩效和审计记录的经理与店主。
 :::
@@ -25,6 +27,8 @@ v1.8.0 仪表板将摘要卡、图表和详细资料表放在一起，让你不�
 
 仪表板下方的 `DETAILS` 表格提供逐行数值，可能包括 `Period`、`Tx Count`、`Sales`、`Category`、`Department`、`Cashier`、`Discount`、`Amount`、`Hour` 或 `Sales Amount`。
 
+<PosScreen file="client/cl-55-reports-sales-dashboard-charts.png" width={1200} height={1450} caption="对照图表上方的总额，查看每小时销售额和付款方式分布。" />
+
 ## 步骤
 
 1. 点击 `报表`。
@@ -44,19 +48,14 @@ v1.8.0 仪表板将摘要卡、图表和详细资料表放在一起，让你不�
 
 当你需要确认整张订单由谁取消、取消原因，以及涉及哪些项目和原始金额时，请使用此报表。
 
+<PosScreen file="client/cl-32-reports-selector-and-print.png" width={1200} height={465} caption="打印第 14 号报表前，核对日期、操作员和取消原因。" />
+
 ## 你应该会看到
 
 - 报表选择器、日期控制和 `打印` 按钮
 - 报表内容区域会根据所选报表更新
 - 如果所选报表提供仪表板，会显示摘要卡、图表和 `DETAILS` 表格
 - `整单取消报表` 会显示每张整单取消订单的操作人员、原因、原项目总额和项目明细
-
-:::note[Screenshot pending]
-Needed files:
-
-- `client/cl-32-reports-selector-and-print.png`
-- `client/cl-55-reports-sales-dashboard-charts.png`
-:::
 
 ## 出现问题时
 

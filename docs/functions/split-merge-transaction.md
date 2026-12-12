@@ -2,6 +2,8 @@
 title: Split or Merge Transaction
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[Who this is for]
 Cashiers and shift managers who need to move items between transactions before payment.
 :::
@@ -19,10 +21,16 @@ Cashiers and shift managers who need to move items between transactions before p
 
 1. Tap function menu (three dots).
 2. In `Select Function`, tap `Split / Merge Txn`.
+
+   <PosScreen file="client/cl-42-select-function-dialog-pagination.png" width={1000} height={600} caption="Use Next to see more functions when the one you need is missing." />
+
 3. If `Split / Merge Txn` is on another page, tap `Previous` or `Next`.
 4. Tap the target table in `Select Table`.
 5. Tap an item on the source side to select it.
 6. Tap `>` to move one selected item, or tap `All` to move all items.
+
+   <PosScreen file="functions/fn-split-merge-dialog-transfer.png" width={1140} height={800} caption="Check the source on the left and the destination on the right before moving items." />
+
 7. Tap `Confirm`.
 8. Open the target transaction and verify moved items.
 
@@ -31,9 +39,8 @@ Cashiers and shift managers who need to move items between transactions before p
 - The `Split / Merge Txn` dialog opens with source and target panels.
 - Moved items appear on the target side before you confirm.
 - After `Confirm`, the new transaction state is saved.
-- Screenshot pending: `fn-split-merge-function-menu.png`
-- Screenshot pending: `fn-split-merge-dialog-transfer.png`
-- Screenshot pending: `fn-split-merge-result.png`
+
+<PosScreen file="functions/fn-change-table-result-on-destination.png" width={440} height={525} caption="Check that the item and total now appear on A02." />
 
 ## If something goes wrong
 

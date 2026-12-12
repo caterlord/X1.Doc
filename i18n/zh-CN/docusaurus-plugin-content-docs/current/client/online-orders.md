@@ -2,6 +2,8 @@
 title: 在线订单
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -24,9 +26,15 @@ import TabItem from '@theme/TabItem';
 <Tabs>
   <TabItem value="server" label="服务器">
 查看服务器连接以及订单处理状态统计（`待处理`、`处理中`、`已完成`、`已拒绝`、`已接受`、`已备餐`）。
+
+<PosScreen file="client/cl-28-online-orders-server-tab.png" width={1350} height={735} caption="查看最新收到的订单状态和时间。" />
+
   </TabItem>
   <TabItem value="pickup" label="取餐">
 查看取餐订单，以及 `查看`、`拒绝`、`接受`、`备餐`、`取餐` 和 `创建` 等操作按钮。
+
+<PosScreen file="client/cl-29-online-orders-pickup-actions.png" width={1350} height={735} caption="核对订单编号，再用同一行右侧的按钮处理订单。" />
+
   </TabItem>
 </Tabs>
 
@@ -38,16 +46,12 @@ import TabItem from '@theme/TabItem';
 4. 打开目标订单，并执行需要的操作（`接受`、`备餐`、`取餐` 等）。
 5. 操作后确认列表状态已更新。
 
-`Accept`、`Reject`、`Prepare` 和 `Pick up` 使用 `网上订单操作` 权限。`Create` 使用 `ODO 取餐订单` 权限。
+`接受`、`拒绝`、`备餐` 和 `取餐` 使用 `网上订单操作` 权限。`创建` 使用 `ODO 取餐订单` 权限。
 
 ## 你应该会看到
 
 - 顶部有 `服务器` 和 `取餐` 选项卡
 - 状态和列表会根据当前选项卡刷新
-
-:::note[Screenshot pending]
-Needed files: `client/cl-28-online-orders-server-tab.png`, `client/cl-29-online-orders-pickup-actions.png`
-:::
 
 ## 出现问题时
 

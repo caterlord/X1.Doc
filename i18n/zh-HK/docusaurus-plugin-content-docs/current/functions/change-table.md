@@ -2,6 +2,8 @@
 title: 變更桌台
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[適用對象]
 需要把未完成訂單移到另一張桌台的收銀員和更班經理。
 :::
@@ -11,16 +13,22 @@ title: 變更桌台
 - 您已登入並位於訂單畫面。
 - 您已開啟正確的訂單。
 - 您可以打開功能選單（三點按鈕）。
-- 您已按 `Send` 送出尚未提交的品項修改。
+- 您已按 `傳送` 送出尚未提交的品項修改。
 - 您已確認目標桌台是空桌。
 
 ## 步驟
 
 1. 按功能選單（三點按鈕）。
-2. 在 `Select Function` 中按 `Change Table`。
-3. 如果 `Change Table` 在其他頁，按 `Previous` 或 `Next`。
-4. 在 `Change Table` 畫面，如需切換 `Table List` 和 `Floor Plan`，可按右下角切換按鈕。
-5. 如需顯示分桌，按 `Show Split`。
+2. 在 `選擇功能` 中按 `轉枱`。
+
+   <PosScreen file="client/cl-42-select-function-dialog-pagination.png" width={1000} height={600} caption="找不到所需功能時，點按右下角的箭頭查看下一頁。" />
+
+3. 如果 `轉枱` 在其他頁，按 `上一頁` 或 `下一頁`。
+4. 在 `轉枱` 畫面，如需切換 `檯號列表` 和 `平面圖`，可按右下角切換按鈕。
+5. 如需顯示分桌，按 `顯示分檯`。
+
+   <PosScreen file="functions/fn-change-table-select-table.png" width={930} height={770} caption="選擇目標餐檯。取消按鈕旁的圓形按鈕可切換檢視。" />
+
 6. 按目標桌台。
 7. 等待桌台選擇器關閉。
 8. 如果應用程式返回桌台清單，請從目標桌台重新開啟已移動的訂單。
@@ -30,24 +38,22 @@ title: 變更桌台
 - 訂單不再顯示在原本桌台。
 - 訂單會出現在目標桌台。
 - 您可以在目標桌台繼續點餐。
-- 啟用平面圖模式時，右下角切換按鈕可在 `Table List` 和 `Floor Plan` 之間切換。
-- 顯示分桌後，`Show Split` 會變成 `Hide Split`。
-- Screenshot pending: `fn-change-table-function-menu.png`
-- Screenshot pending: `fn-change-table-select-table.png`
-- Screenshot pending: `fn-change-table-result-on-destination.png`
-- Screenshot pending: `fn-change-table-view-toggle-floorplan-tablelist.png`
+- 啟用平面圖模式時，右下角切換按鈕可在 `檯號列表` 和 `平面圖` 之間切換。
+- 顯示分桌後，`顯示分檯` 會變成 `隱藏分檯`。
+
+<PosScreen file="functions/fn-change-table-result-on-destination.png" width={440} height={525} caption="確認商品和總額已顯示在 A02。" />
 
 ## 如果出現問題
 
-- 如果看到 `No item to change table`，請先加入至少一個品項。
-- 如果看到 `Cannot change table` 並顯示 `Please save all operations before changing table`，先按 `Send`，再重試。
-- 如果在 `Floor Plan` 找不到目標桌台，請切換到 `Table List`。
-- 如果目標分桌未出現，請按 `Show Split`。
-- 如果看到 `Please select an empty table`，請改選其他空桌。
-- 如果看到 `Unable to change table`，先重新整理訂單，再重試一次。
+- 如果看到 `沒有項目可以換桌`，請先加入至少一個品項。
+- 如果看到 `無法換桌` 並顯示 `換桌前請先儲存所有操作`，先按 `傳送`，再重試。
+- 如果在 `平面圖` 找不到目標桌台，請切換到 `檯號列表`。
+- 如果目標分桌未出現，請按 `顯示分檯`。
+- 如果看到 `請選擇空桌`，請改選其他空桌。
+- 如果看到 `無法換桌`，先重新整理訂單，再重試一次。
 
 ## 何時需要找經理／管理員
 
 - `Manager only`：如屬特別處理或爭議訂單才可移桌。收銀員可先維持原桌並繼續服務。
 - 如無可用的目標桌台，請找經理。
-- 如果 `Change Table` 重試一次後仍失敗，請找管理員。
+- 如果 `轉枱` 重試一次後仍失敗，請找管理員。

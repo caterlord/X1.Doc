@@ -3,6 +3,8 @@ sidebar_position: 2
 title: Troubleshooting
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[How to use this page]
 Use the symptom index first, then open only the matching issue card below.
 :::
@@ -80,7 +82,9 @@ Escalate to manager/admin when:
 3. Tap `Save`.
 4. Return to `Devices` and retry.
 
-![Settings General with POS Code](/img/manual/en/client/cl-05-settings-general-language-poscode.png)
+<PosScreen file="client/cl-04-devices-pos-code-required.png" width={1056} height={420} caption="If the printer list asks for a POS code, check this terminal’s settings first." />
+
+<PosScreen file="client/cl-47-settings-general-order-mode-toggles.png" width={1240} height={690} caption="Enter the POS code assigned to this terminal, then save." />
 
 Escalate to manager/admin when:
 

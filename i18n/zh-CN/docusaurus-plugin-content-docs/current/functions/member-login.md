@@ -3,6 +3,8 @@ sidebar_position: 8
 title: 会员登录
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[适用对象]
 收银员在当前订单中关联顾客会员时使用。
 :::
@@ -18,8 +20,14 @@ title: 会员登录
 1. 在 `点餐` 中打开目标订单。
 2. 点按功能菜单（三个点）。
 3. 在 `选择功能` 中点按 `会员登录`。
+
+   <PosScreen file="client/cl-42-select-function-dialog-pagination.png" width={1000} height={600} caption="找不到所需功能时，点按右下角的箭头查看下一页。" />
+
 4. 如果 `会员登录` 在另一页，点按 `上一页` 或 `下一页`。
 5. 如果出现 `选择会员平台`，请选择顾客对应的平台。
+
+   <PosScreen file="functions/fn-member-login-select-provider.png" width={780} height={520} caption="如有多个会员平台，请选择顾客所用的平台。" />
+
 6. 扫描会员二维码/条码，或在输入对话框中输入会员编号。
 7. 如果你是手动输入编号，请点按 `确认`。
 8. 检查屏幕上显示的 `会员详情`。
@@ -30,10 +38,7 @@ title: 会员登录
 - 会员资料会关联到该订单。
 - 订单页面可能会显示会员标签（具体取决于门店设置）。
 
-![订单功能菜单](/img/manual/en/client/cl-08-order-function-menu.png)
-
-> 截图待补充：`fn-member-login-select-provider.png`
-> 截图待补充：`fn-member-login-member-details.png`
+<PosScreen file="functions/fn-member-login-member-details.png" width={700} height={320} caption="返回订单前，核对会员编号和姓名。" />
 
 ## 如果出现问题
 

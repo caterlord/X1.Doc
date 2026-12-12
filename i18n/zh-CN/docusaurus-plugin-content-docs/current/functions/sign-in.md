@@ -3,6 +3,8 @@ sidebar_position: 2
 title: 登录
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[适用对象]
 所有一线员工。
 :::
@@ -23,7 +25,7 @@ title: 登录
 
 - 成功登录后，你会进入 `点餐` 页面。
 
-![登录 PIN 页面](/img/manual/en/getting-started/gs-06-login-passcode-screen.png)
+<PosScreen file="getting-started/gs-10-login-quick-language-switch.png" width={1050} height={745} caption="输入 PIN 前，可用右上角的语言按钮切换语言。" />
 
 ## 如果出现问题
 

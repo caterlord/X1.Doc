@@ -2,6 +2,8 @@
 title: 分单与并单
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[适用对象]
 收银员和轮班经理在结账前，需要在不同交易之间移动项目时使用。
 :::
@@ -19,10 +21,16 @@ title: 分单与并单
 
 1. 点按功能菜单（三个点）。
 2. 在 `选择功能` 中点按 `分拆 / 合并交易`。
+
+   <PosScreen file="client/cl-42-select-function-dialog-pagination.png" width={1000} height={600} caption="找不到所需功能时，点按右下角的箭头查看下一页。" />
+
 3. 如果 `分拆 / 合并交易` 在另一页，点按 `上一页` 或 `下一页`。
 4. 在 `选择餐台` 中点按目标餐台。
 5. 点按源交易中的项目，将其选中。
 6. 点按 `>` 移动单个已选项目，或点按 `全部` 移动全部项目。
+
+   <PosScreen file="functions/fn-split-merge-dialog-transfer.png" width={1140} height={800} caption="移动商品前，核对左边的原订单和右边的目标订单。" />
+
 7. 点按 `确认`。
 8. 打开目标交易，确认项目已经移动。
 
@@ -32,16 +40,14 @@ title: 分单与并单
 - 在你确认前，已移动的项目会先显示在目标侧。
 - 点按 `确认` 后，会保存新的交易状态。
 
-> 截图待补充：`fn-split-merge-function-menu.png`
-> 截图待补充：`fn-split-merge-dialog-transfer.png`
-> 截图待补充：`fn-split-merge-result.png`
+<PosScreen file="functions/fn-change-table-result-on-destination.png" width={440} height={525} caption="确认商品和总额已显示在 A02。" />
 
 ## 如果出现问题
 
-- 如果看到 `Have unsend item(s), cannot split Txn`，先点按 `发送`，再重试。
-- 如果看到 `Please transfer the item`，请至少移动一个项目后再点按 `确认`。
-- 如果看到 `Table is placing order`，请改选其他目标餐台。
-- 如果看到 `Unable to split order`，请重试一次。
+- 如果看到 `有未送出的品项，无法分单`，先点按 `发送`，再重试。
+- 如果看到 `请先转移品项`，请至少移动一个项目后再点按 `确认`。
+- 如果看到 `桌位正在点餐中`，请改选其他目标餐台。
+- 如果看到 `无法分单`，请重试一次。
 
 ## 何时需要找经理／管理员
 

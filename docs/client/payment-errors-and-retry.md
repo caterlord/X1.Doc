@@ -3,12 +3,13 @@ sidebar_position: 5
 title: Payment Errors and Retry
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 ## Objective
 
 Resolve payment failures safely and avoid duplicate charges.
 
-> Screenshot placeholders `cl-17-payment-failed-dialog.png` and
-> `cl-18-payment-retry-state.png` are still pending.
+<PosScreen file="client/cl-17-payment-failed-dialog.png" width={910} height={410} caption="This Octopus payment failed. Check whether the customer was charged before continuing." />
 
 ## Built-In Rules to Know
 
@@ -25,6 +26,8 @@ Resolve payment failures safely and avoid duplicate charges.
 3. Retry once with the same method only if status is failed/cancelled.
 4. If retry fails again, switch to another method.
 5. Complete transaction and verify receipt generation.
+
+<PosScreen file="client/cl-18-payment-retry-state.png" width={910} height={410} caption="Use Retry only after you verify that no payment went through." />
 
 ## If You Need to Back Out
 

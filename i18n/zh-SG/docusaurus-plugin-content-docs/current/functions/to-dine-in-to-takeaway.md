@@ -2,6 +2,8 @@
 title: 转为堂食或外带
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[适用对象]
 需要在堂食与外带之间切换订单类型的收银员与班次经理。
 :::
@@ -16,25 +18,28 @@ title: 转为堂食或外带
 ## 步骤
 
 1. 点按功能菜单（三点）。
-2. 在 `Select Function` 根据当前订单类型，点按 `To Dine-In` 或 `To Takeaway`。
-3. 如果切换选项在另一页，点按 `Previous` 或 `Next`。
+2. 在 `选择功能` 根据当前订单类型，点按 `转为堂食` 或 `转为外卖`。
+
+   <PosScreen file="client/cl-42-select-function-dialog-pagination.png" width={1000} height={600} caption="找不到所需功能时，点按右下角的箭头查看下一页。" />
+
+3. 如果切换选项在另一页，点按 `上一页` 或 `下一页`。
 4. 检查画面上的订单类型是否已经改变。
-5. 点按 `Send` 保存更新后的订单。
+5. 点按 `发送` 保存更新后的订单。
 
 ## 你应该会看到
 
 - 切换后，功能标签会变成相反选项：
-如果你切换到堂食，下一个会看到 `To Takeaway`；
-如果你切换到外带，下一个会看到 `To Dine-In`。
+如果你切换到堂食，下一个会看到 `转为外卖`；
+如果你切换到外带，下一个会看到 `转为堂食`。
 - 订单会保持开启状态，你可以继续服务。
-- 待补截图：`fn-switch-order-type-function-menu.png`
-- 待补截图：`fn-switch-order-type-result.png`
+
+<PosScreen file="functions/fn-switch-order-type-result.png" width={440} height={525} caption="发送订单前，确认右上角的红色外卖标记。" />
 
 ## 如果出现问题
 
-- 如果没有看到 `To Dine-In` 或 `To Takeaway`，请刷新后在同一张订单再试一次。
+- 如果没有看到 `转为堂食` 或 `转为外卖`，请刷新后在同一张订单再试一次。
 - 如果切换后总额出现异常，请先停下来确认，再继续结账。
-- 如果订单类型没有保留下来，请点按 `Send`，然后只重试一次。
+- 如果订单类型没有保留下来，请点按 `发送`，然后只重试一次。
 
 ## 什么时候要找经理／管理员
 

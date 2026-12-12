@@ -2,6 +2,8 @@
 title: Configure X1 Products
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -25,7 +27,7 @@ Manager or authorized staff configuring X1 product devices.
 
 Each product shows its connection summary. Paired devices appear under their product, with a status next to each name.
 
-> Screenshot pending: `client/cl-36-devices-x1-products-tab-list.png`
+<PosScreen file="client/cl-36-devices-x1-products-tab-list.png" width={1056} height={740} caption="Check which displays and kiosks are connected before pairing another device." />
 
 ## Product-specific dialogs
 
@@ -50,7 +52,8 @@ If the request expires, tap `Pair` again. If the terminal is missing or your app
 
 ![Pair with the correct register in the Nearby POS terminals list.](/img/manual/en/client/customer-display-nearby-pos.png)
 
-> Screenshot pending: `functions/fn-x1-customer-display-host-dialog.png`
+<PosScreen file="functions/fn-x1-customer-display-host-dialog.png" width={1056} height={840} caption="Match the POS name on the customer display. Pairing details are hidden here." />
+
   </TabItem>
   <TabItem value="pickup-display" label="Pickup Display">
 
@@ -64,12 +67,14 @@ Use the `Pickup Display` dialog on the POS to set `Enable pickup display` and `C
 
 Check that the display shows the controller's pickup queue. If the controller does not appear, use `Scan QR` when available or paste the controller's link into `Pairing link` and tap `Use link`.
 
-> Screenshot pending: `functions/fn-x1-pickup-display-dialog.png`
+<PosScreen file="functions/fn-x1-pickup-display-dialog.png" width={1056} height={840} caption="Choose whether this POS controls the display or pairs with another controller." />
+
   </TabItem>
   <TabItem value="express-checkout" label="Express Checkout Kiosk">
 Opens kiosk pairing dialog (`Express Checkout Kiosks`) to pair/remove kiosks and review connected/disconnected status.
 
-> Screenshot pending: `functions/fn-x1-express-checkout-kiosk-dialog.png`
+<PosScreen file="functions/fn-x1-express-checkout-kiosk-dialog.png" width={1056} height={840} caption="Check the kiosk list on the right before pairing a new kiosk." />
+
   </TabItem>
 </Tabs>
 

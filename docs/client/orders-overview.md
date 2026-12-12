@@ -2,6 +2,8 @@
 title: Orders Overview
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -23,15 +25,24 @@ Use `Orders Overview` to find open, completed, deposit, or searched transactions
 <Tabs>
   <TabItem value="open" label="Open">
 Shows in-progress transactions that are not completed.
+
+<PosScreen file="client/cl-26-orders-overview-tabs-list.png" width={1150} height={540} caption="Match the table, transaction number and total before opening an order." />
+
   </TabItem>
   <TabItem value="closed" label="Closed">
 Shows completed transactions for return/reprint/reopen workflows.
+
+<PosScreen file="functions/fn-reprint-receipt-select-completed-transaction.png" width={1190} height={370} caption="Match the transaction number and closing time before selecting the order." />
+
   </TabItem>
   <TabItem value="deposit" label="Deposit">
 Shows deposit-related transactions.
   </TabItem>
   <TabItem value="search" label="Search">
 Lets you search by supported fields from the search dialog.
+
+<PosScreen file="client/cl-27-orders-overview-search-dialog.png" width={760} height={860} caption="Set the date range first, then narrow the search by time or transaction status." />
+
   </TabItem>
 </Tabs>
 
@@ -47,10 +58,6 @@ Lets you search by supported fields from the search dialog.
 
 - List updates based on selected tab/filter
 - Tapping an entry opens order detail context for next action
-
-:::note[Screenshot pending]
-Needed files: `client/cl-26-orders-overview-tabs-list.png`, `client/cl-27-orders-overview-search-dialog.png`
-:::
 
 ## If something goes wrong
 

@@ -2,6 +2,8 @@
 title: 配置 X1 产品
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -25,7 +27,7 @@ import TabItem from '@theme/TabItem';
 
 每种产品都会显示连接摘要。已配对设备列在对应产品下方，名称旁会显示连接状态。
 
-> 截图待补充：`client/cl-36-devices-x1-products-tab-list.png`
+<PosScreen file="client/cl-36-devices-x1-products-tab-list.png" width={1056} height={740} caption="配对新设备前，先核对已连接的显示器和自助机。" />
 
 ## 产品专属对话框
 
@@ -50,7 +52,8 @@ import TabItem from '@theme/TabItem';
 
 ![点按附近终端名单中对应收银机旁的配对按钮（英文界面）。](/img/manual/en/client/customer-display-nearby-pos.png)
 
-> 截图待补充：`functions/fn-x1-customer-display-host-dialog.png`
+<PosScreen file="functions/fn-x1-customer-display-host-dialog.png" width={1056} height={840} caption="核对顾客显示器上的收银机名称。图中已隐藏配对资料。" />
+
   </TabItem>
   <TabItem value="pickup-display" label="取餐显示">
 
@@ -64,12 +67,14 @@ import TabItem from '@theme/TabItem';
 
 确认取餐显示上出现控制端的取餐队列。如果找不到控制端，可点按`扫描二维码`（如果可用），也可将控制端的链接粘贴到`配对链接`，再点按`使用链接`。
 
-> 截图待补充：`functions/fn-x1-pickup-display-dialog.png`
+<PosScreen file="functions/fn-x1-pickup-display-dialog.png" width={1056} height={840} caption="选择由本机控制显示器，或与其他控制器配对。" />
+
   </TabItem>
   <TabItem value="express-checkout" label="快速结账自助机">
 会打开自助机配对对话框（`快速结账自助机`），用于配对/移除自助机，并查看已连接/未连接状态。
 
-> 截图待补充：`functions/fn-x1-express-checkout-kiosk-dialog.png`
+<PosScreen file="functions/fn-x1-express-checkout-kiosk-dialog.png" width={1056} height={840} caption="新增配对前，先查看右侧的自助机列表。" />
+
   </TabItem>
 </Tabs>
 

@@ -3,6 +3,8 @@ sidebar_position: 10
 title: 重开订单
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[适用对象]
 有权限修正已结账／已完成交易的员工。
 `Manager only`：很多门市会按政策限制重开。
@@ -20,6 +22,9 @@ title: 重开订单
 2. 选择目标已结账／已完成交易。
 3. 在 `Completed order` 面板点按 `Reopen`。
 4. 当出现 `Confirm to reopen the Txn?` 时，点按 `OK`。
+
+   <PosScreen file="functions/fn-reopen-order-confirm-dialog.png" width={930} height={350} caption="确定要重新打开这笔交易再确认。" />
+
 5. 如果出现额外桌台提示，请依门市政策处理（依门市设定而定）。
 6. 返回 `Ordering` 继续编辑重开的订单。
 
@@ -29,8 +34,6 @@ title: 重开订单
 - 你会回到订单画面，可以继续修改
 
 ![Completed order actions](/img/manual/en/client/cl-19-completed-order-actions.png)
-
-> 待补截图：`fn-reopen-order-confirm-dialog.png`
 
 ## 如果出现问题
 
