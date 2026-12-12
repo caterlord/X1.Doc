@@ -20,6 +20,9 @@ Authorized staff correcting a checked/completed transaction.
 
 1. Tap `Orders Overview`.
 2. Select the target checked/completed transaction.
+
+   <PosScreen file="client/cl-19-completed-order-actions.png" width={1100} height={580} caption="Check the sale and use the reopen action in the right column." />
+
 3. On the `Completed order` panel, tap `Reopen`.
 4. When `Confirm to reopen the Txn?` appears, tap `OK`.
 
@@ -32,8 +35,6 @@ Authorized staff correcting a checked/completed transaction.
 
 - The transaction returns to an editable order state.
 - You are taken back to the order screen to continue changes.
-
-![Completed order actions](/img/manual/en/client/cl-19-completed-order-actions.png)
 
 ## If something goes wrong
 

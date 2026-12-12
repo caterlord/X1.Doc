@@ -3,6 +3,8 @@ sidebar_position: 3
 title: 導覽與模組
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 ## 左側欄模組
 
 店員終端機使用以下側欄模組：
@@ -17,7 +19,7 @@ title: 導覽與模組
 - `Settings`
 - `Info`
 
-![左側欄模組](/img/manual/en/getting-started/gs-08-left-sidebar-modules.png)
+<PosScreen file="getting-started/gs-12-register-navigation.png" width={1190} height={940} caption="左側可切換功能，右上角的紅色按鈕可登出。" />
 
 ## 主要操作區域
 
@@ -41,4 +43,4 @@ title: 導覽與模組
 - `Available`
 - `Occupied`
 
-![桌台頁面總覽](/img/manual/en/getting-started/gs-09-table-page-overview.png)
+<PosScreen file="client/cl-37-ordering-table-view-toggle-floorplan-tablelist.png" width={1080} height={580} caption="點選右下方圓形地圖按鈕切換餐檯檢視。" />

@@ -38,7 +38,7 @@ import TabItem from '@theme/TabItem';
 </Tabs>
 
 :::note[外卖联络资料]
-如果你需要把顾客姓名或电话打印在外卖单上，请在功能菜单里使用 `订单联络资料`。参见 [功能指南](../functions/order-contact)。
+如果你需要把顾客姓名或电话打印在外卖单上，请在功能菜单里使用 `订单联络资料`。参见 [功能指南](../functions/order-contact.md)。
 :::
 
 ## 你应该会看到
@@ -51,6 +51,8 @@ import TabItem from '@theme/TabItem';
 - 如果商品已连结口味组别，并且 HQ 中该商品的 `POS 自动显示口味组别` 已开启，加入商品后会立即打开口味选择
 - 如果商品已连结套餐组别，会打开套餐选择，让员工选择需要的套餐项目
 - 在外卖订单上，已保存的顾客联络资料会显示在订单标题下方
+
+![订单操作按钮：发送 / Link ODO / 结账](/img/manual/en/client/cl-11-order-send-close-checkout.png)
 
 ## 餐台画面切换
 
@@ -89,19 +91,15 @@ import TabItem from '@theme/TabItem';
 
 可参考这些详细指南：
 
-- `应用折扣`：[功能指南](../functions/apply-discount)
-- `应用服务费`：[功能指南](../functions/apply-service-charge)
-- `转台`：[功能指南](../functions/change-table)
-- `订单联络资料`：[功能指南](../functions/order-contact)
-- `转为堂食` / `转为外卖`：[功能指南](../functions/to-dine-in-to-takeaway)
-- `分拆 / 合并交易`：[功能指南](../functions/split-merge-transaction)
-- `会员登录`：[功能指南](../functions/member-login)
-- `代收 / 代支`：[功能指南](../functions/pay-in-pay-out)
-- `八达通结算`：[功能指南](../functions/octopus-settlement)
-
-![应用折扣对话框](/img/manual/en/client/cl-09-apply-discount-dialog.png)
-![应用服务费对话框](/img/manual/en/client/cl-10-apply-service-charge-dialog.png)
-![订单操作按钮：发送 / Link ODO / 结账](/img/manual/en/client/cl-11-order-send-close-checkout.png)
+- `应用折扣`：[功能指南](../functions/apply-discount.md)
+- `应用服务费`：[功能指南](../functions/apply-service-charge.md)
+- `转台`：[功能指南](../functions/change-table.md)
+- `订单联络资料`：[功能指南](../functions/order-contact.md)
+- `转为堂食` / `转为外卖`：[功能指南](../functions/to-dine-in-to-takeaway.md)
+- `分拆 / 合并交易`：[功能指南](../functions/split-merge-transaction.md)
+- `会员登录`：[功能指南](../functions/member-login.md)
+- `代收 / 代支`：[功能指南](../functions/pay-in-pay-out.md)
+- `八达通结算`：[功能指南](../functions/octopus-settlement.md)
 
 ## 添加订单备注
 
@@ -136,3 +134,5 @@ import TabItem from '@theme/TabItem';
 - 作废 / 退回需要经理审批
 - 折扣 / 服务费选项缺失，但本应可用
 - 订单行为与门店规则不一致
+
+接下来可[查找现有订单](./orders-overview.md)或[收款](./checkout-and-payments.md)。

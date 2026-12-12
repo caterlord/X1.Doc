@@ -3,35 +3,31 @@ sidebar_position: 1
 title: 客户端总览
 ---
 
-## 客户端负责什么
+请按目前的工作选择指南。如遇到问题，可[按症状查找解决方法](../reference/troubleshooting.md)。
 
-客户端负责门店端从登录到日结的日常操作。
+## 当班流程
 
-## 核心工作流
+- [日常运营 SOP](./daily-operations.md)
+- [开班](./start-shift.md)
+- [销售流程](./sales-flow.md)
+- [结账与付款](./checkout-and-payments.md)
+- [付款错误与重试](./payment-errors-and-retry.md)
+- [退款与作废](./refunds-and-voids.md)
+- [日结](./end-of-day.md)
 
-1. `开班`：登录、考勤、设备检查
-2. `销售流程`：堂食/外卖、项目、加料、发送与结账
-3. `结账与付款`：金额、分单、订金和按项目付款
-4. `退款与作废`：处理中订单作废和已完成订单退回
-5. `日结`：经理执行日结和结算控制
+## 查单和店内服务
 
-## 主要画面
+- [订单总览](./orders-overview.md)
+- [在线订单](./online-orders.md)
+- [订位](./reservations.md)
+- [库存](./inventory.md)
 
-- `登录`
-- `点餐`
-- `在线订单`
-- `订单总览`
-- `库存`
-- `订单`
-- `结账`
-- `设备`
-- `报表`
-- `更多工具`
-- `设置`
-- `信息`
+## 设备和店铺管理
 
-## 如何使用本手册
+- [设备](./devices.md)
+- [报表](./reports.md)
+- [更多工具](./more-tools.md)
+- [设置](./settings.md)
+- [信息](./info.md)
 
-- 按班次查找：**当班作业**
-- 按画面理解：**画面指南**
-- 只找一个功能：**功能指南**
+[查找操作步骤](../functions/overview.md) · [功能对照表](../reference/function-feature-map.md)

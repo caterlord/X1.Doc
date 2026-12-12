@@ -3,15 +3,37 @@ sidebar_position: 1
 title: Function Guides Overview
 ---
 
-:::info[Why this section exists]
-Use-case pages are best for training. Function pages are best when you need one exact operation quickly.
-:::
+Choose a guide for the task in front of you. If something is blocking service, [find the symptom](../reference/troubleshooting.md).
 
-Use this section when you want one task per page, such as:
+## Start an order and make changes
 
-- Ordering functions (discount, service charge, change table, takeaway order contact, order-type switch, split/merge, member login, Octopus settlement)
-- Checkout and completed-order functions (take payment, void/return, reopen, reprint)
-- Devices functions (printer management, payments/input/X1 configuration)
-- More Tools functions (pay in/out, day-end)
+- [Sign In](./sign-in.md)
+- [Member Login](./member-login.md)
+- [Change Table](./change-table.md)
+- [Order Contact](./order-contact.md)
+- [To Dine-In or To Takeaway](./to-dine-in-to-takeaway.md)
+- [Apply Discount](./apply-discount.md)
+- [Apply Service Charge](./apply-service-charge.md)
+- [Split or Merge Transaction](./split-merge-transaction.md)
 
-For full coverage index, use [Function and Feature Map](../reference/function-feature-map).
+## Take payment or correct a sale
+
+- [Take Payment](./take-payment.md)
+- [Reprint Receipt](./reprint-receipt.md)
+- [Void vs Return](./void-vs-return.md)
+- [Reopen Order](./reopen-order.md)
+
+## Manage equipment
+
+- [Manage Printers](./manage-printers.md)
+- [Configure Payment Devices](./configure-payment-devices.md)
+- [Configure Input Devices](./configure-input-devices.md)
+- [Configure X1 Products](./configure-x1-products.md)
+
+## Reconcile and close
+
+- [Pay In / Pay Out](./pay-in-pay-out.md)
+- [Octopus Settlement](./octopus-settlement.md)
+- [Day-end](./day-end.md)
+
+[Browse POS screens](../client/overview.md) · [Feature map](../reference/function-feature-map.md)

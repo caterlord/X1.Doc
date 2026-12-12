@@ -3,6 +3,8 @@ sidebar_position: 5
 title: 作廢與退回
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -19,20 +21,24 @@ import TabItem from '@theme/TabItem';
 3. 在 `選擇功能` 中點選 `取消交易`。
 4. 如果 `取消交易` 在其他頁面，請點選 `上一頁` 或 `下一頁`。
 5. 確認提示。
+
+<PosScreen file="client/cl-42-select-function-dialog-pagination.png" width={1000} height={600} caption="在未結訂單選擇作廢操作。確認前先核對訂單編號。" />
+
+<PosScreen file="client/cl-20-void-confirm-dialog.png" width={910} height={350} caption="如開啟的交易有誤，請取消。" />
+
   </TabItem>
   <TabItem value="return" label="退回">
 1. 開啟已完成交易。
 2. 點選 `退回`。
 3. 確認提示。
 4. 完成退款付款流程。
+
+<PosScreen file="client/cl-19-completed-order-actions.png" width={1100} height={580} caption="先核對中間的付款記錄和左側訂單，再選擇右側操作。" />
+
+<PosScreen file="client/cl-21-return-confirm-dialog.png" width={910} height={350} caption="核對原本已完成的交易，確認要辦理退貨。" />
+
   </TabItem>
 </Tabs>
-
-## 你應該看到什麼
-
-![已完成 訂單 actions](/img/manual/en/client/cl-19-completed-order-actions.png)
-![Void confirmation dialog](/img/manual/en/client/cl-20-void-confirm-dialog.png)
-![Return confirmation dialog](/img/manual/en/client/cl-21-return-confirm-dialog.png)
 
 ## 如發生問題
 

@@ -28,20 +28,24 @@ import TabItem from '@theme/TabItem';
 4. 如果 `取消交易` 在另一页，点击 `上一页` 或 `下一页`。
 5. 确认 `确定要取消此交易吗？`。
 6. 完成所需的原因选择。
+
+<PosScreen file="client/cl-42-select-function-dialog-pagination.png" width={1000} height={600} caption="在未结订单选择作废操作。确认前先核对订单编号。" />
+
+<PosScreen file="client/cl-20-void-confirm-dialog.png" width={910} height={350} caption="如开启的交易有误，请取消。" />
+
   </TabItem>
   <TabItem value="return" label="退回已完成交易">
 1. 打开 `订单总览`，然后选择已完成交易。
 2. 点击 `退回`。
 3. 确认 `确定要退货此交易吗？`。
 4. 完成退款付款步骤。
+
+<PosScreen file="client/cl-19-completed-order-actions.png" width={1100} height={580} caption="先核对中间的付款记录和左侧订单，再选择右侧操作。" />
+
+<PosScreen file="client/cl-21-return-confirm-dialog.png" width={910} height={350} caption="核对原本已完成的交易，确认要办理退货。" />
+
   </TabItem>
 </Tabs>
-
-## 你应该会看到
-
-![已完成订单操作](/img/manual/en/client/cl-19-completed-order-actions.png)
-![作废确认对话框](/img/manual/en/client/cl-20-void-confirm-dialog.png)
-![退回确认对话框](/img/manual/en/client/cl-21-return-confirm-dialog.png)
 
 ## 出现问题时
 

@@ -3,55 +3,53 @@ sidebar_position: 1
 title: 快速開始（15 分鐘）
 ---
 
-使用本頁可以在單一終端機上快速完成新收銀員的入門培訓。
+import PosScreen from '@site/src/components/PosScreen';
 
-## 0 到 3 分鐘: 終端機準備完成
+適用於使用已啟用收銀機的收銀員。請備妥自己的 PIN，並確認需要授權時有經理在場。[首次設定](./first-time-initialization.md)需另預留時間。
 
-1. 開啟裝置並確認網路連線穩定。
-2. 如果出現設定精靈，請完成初始化。
-3. 如果出現提示，請完成第一次訂單資料同步。
+**請在紙上或培訓環境練習。** 正式營業的收銀機只可輸入真實訂單。送單可能通知廚房備餐，收款可能會向顧客扣款。
 
-參考: `getting-started/first-time-initialization`
+## 1. 檢查收銀機
 
-## 3 到 6 分鐘: 登入與裝置檢查
+1. 核對登入畫面上的店名。如不正確，先停止操作。
 
-1. 輸入 PIN，然後點選 `SIGN IN`。
-2. 如有需要，請點選出勤按鈕和 `Clock In`。
-3. 開啟 `Devices` 並確認印表機狀態正常。
-4. 執行一次 `Test Print`。
+   <PosScreen file="getting-started/gs-10-login-quick-language-switch.png" width={1050} height={745} caption="輸入 PIN 前，先核對右上方的店舖名稱。" />
 
-參考: `getting-started/access-and-navigation`, `client/start-shift`
+2. 如需打卡，開啟考勤選單，點按 `上班打卡`。按提示取得授權後輸入員工代碼，核對姓名和時間。
+3. 輸入自己的 PIN，點按 `登入`。
+4. 開啟 `裝置` → `印表機`，在準備使用的印表機上執行 `測試列印`。
 
-## 6 到 10 分鐘: 處理第一張訂單
+**準備就緒的標準**是指定印表機印出清晰的單據。沒有出紙時，[檢查列印佇列和連線](../functions/manage-printers.md)。無法登入時，[檢查登入方式](./access-and-navigation.md)。
 
-1. 開啟 `Ordering`。
-2. 選擇 `Dine-In` 或 `Takeaway`，然後選擇桌台／訂單。
-3. 加入品項，必要時調整數量。
-4. 只有在需要時才使用功能選單。
-5. 點選 `Send`，或直接前往 `Checkout`。
+## 2. 接受訂單
 
-參考: `client/sales-flow`
+假設 A02 的顧客點了一杯單價 42 的飲品，要求去冰。
 
-## 10 到 13 分鐘: 收款
+1. 開啟 `點餐`，選擇 `堂食` 和 A02。外賣訂單則選 `外賣`。若收銀機自動開單，加入商品前先核對訂單類型和編號。
+2. 選擇飲品。如有冰量選項，選擇去冰，並完成其他必選項目。
+3. 與顧客核對商品、數量、特別要求和總額。如價格有差異，先檢查商品和加配項目，再請經理協助。
+4. 如需廚房立即備餐，點按 `傳送`。即時收款可開啟 `結帳`。稍後才收款時，請先[找回原訂單](../client/orders-overview.md)。
 
-1. 在結帳時，一般付款請停留在 `Amount`。
-2. 選擇付款方式。
-3. 輸入金額，然後點選 `Pay`。
-4. 確認交易已完成。
+[查看點餐畫面](../client/sales-flow.md) · [更正餐檯](../functions/change-table.md)
 
-參考: `client/checkout-and-payments`
+<PosScreen file="client/cl-41-order-item-name-language-mapping.png" width={1120} height={655} caption="在 A02 餐檯結帳前，核對左側飲品及去冰備註。" />
 
-## 13 到 15 分鐘: 基本恢復與交由經理處理
+## 3. 收取款項
 
-1. 如果付款失敗，請先確認狀態，然後只重試一次。
-2. 在閘道處理期間不要強制關閉應用程式。
-3. 如需作廢、退回、日結或設定變更，請交由經理處理。
+1. 核對畫面上調整後的應付總額。此例的總額為 42。
+2. 一人付款時使用 `金額`，選擇顧客指定的付款方式。如未顯示，點按 `更多`。
+3. 輸入實收金額。此例若剛好收足，輸入 42。
+4. 點按一次 `付款`。按照付款終端的提示操作，等待 POS 完成處理。
+5. 確認訂單已完成且沒有未付餘額，再核對收據編號和金額。
 
-參考: `client/payment-errors-and-retry`, `getting-started/roles-and-permissions`
+**沒有收據？** 如交易已完成，可[重印收據](../functions/reprint-receipt.md)。若結果不明，請先[核對付款](../client/payment-errors-and-retry.md)，切勿再次收款。
 
-## 可投入操作檢查清單
+<PosScreen file="getting-started/gs-13-first-payment.png" width={940} height={710} caption="A02 合計 42。在右方選擇付款方式，核對金額後再點選綠色按鈕。" />
 
-- 登入可使用您的 PIN
-- 印表機測試列印成功
-- 您 可以 開啟 桌台/訂單 畫面
-- 您 可以 完成 one 結帳 流程
+## 4. 找回這筆交易
+
+開啟 `訂單總覽` → `已結賬`，核對交易編號、時間和總額。找不到時，使用 `搜尋` 並檢查日期範圍。清單沒有顯示交易，並不足以判斷付款失敗。
+
+<PosScreen file="getting-started/gs-14-first-sale-closed.png" width={1190} height={370} caption="在已結帳清單找到 A02 和交易 T1002。核對總額與實收的 42 是否相符。" />
+
+接下來可查看[分單及訂金](../client/checkout-and-payments.md)，或使用[當班工作清單](../client/daily-operations.md)。

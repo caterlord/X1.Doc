@@ -3,69 +3,22 @@ sidebar_position: 6
 title: Day-end
 ---
 
-import Tabs from '@theme/Tabs';
-import TabItem from '@theme/TabItem';
+import PosScreen from '@site/src/components/PosScreen';
 
 :::danger[Manager only]
-Day-end is irreversible and should be performed by manager role only.
+Day-end is irreversible. For a change of cashier, use the [shift handover](../client/daily-operations.md). Leave the business day open if any payment is uncertain.
 :::
 
-## Before you start
+1. Complete the [closing checklist](../client/end-of-day.md). Check open orders, cash, electronic payments and report settings.
+2. Open `More Tools` → `Day-end`. Check the business period before choosing an action.
 
-- All active orders are resolved
-- No payment is left in uncertain state
-- `Settings` -> `Report` is set to print the day-end sections your store needs
+<PosScreen file="client/cl-24-day-end-dialog.png" width={980} height={660} caption="Check the pending period on the left before using the date picker on the right." />
 
-## Steps
+- `Day-end current` closes the pending business period shown. Check its start and end times against the [shop schedule](../hq/store-settings/workday-schedule.md). A shop closing after midnight may still be finishing yesterday’s business.
+- `Day-end selected day` closes the specific business date you select. Use it only when you have verified which date is outstanding. The turnover is recorded for that date.
 
-1. Open `More Tools`.
-2. Tap `Day-end`.
+<PosScreen file="client/cl-25-day-end-warning.png" width={920} height={400} caption="This is the last chance to cancel. Confirm only after checking the business period." />
 
-<Tabs>
-  <TabItem value="current-day" label="Day-end current">
-1. Tap `Day-end current`.
-2. Confirm warning prompt.
-3. Wait for completion.
-  </TabItem>
-  <TabItem value="selected-day" label="Day-end selected day">
-1. Select the target date.
-2. Tap `Day-end selected day`.
-3. Confirm warning prompt.
-4. Wait for completion.
-  </TabItem>
-</Tabs>
+Read the warning. If the period is correct and all checks are complete, confirm once. Wait for `Day-end completed`. POS signs you out after a successful close.
 
-:::tip[Selected-day behavior]
-The report now uses the selected business date correctly.  
-If that date was already day-ended, the app blocks duplicate processing.
-:::
-
-:::note[Printed report content]
-The printed day-end report follows `Settings` -> `Report` -> `Daily Report Sections`.
-If a section is missing from the printout, review that setting before the next business day closes.
-:::
-
-## What you should see
-
-![Day-end dialog](/img/manual/en/client/cl-24-day-end-dialog.png)
-![Day-end irreversible warning](/img/manual/en/client/cl-25-day-end-warning.png)
-
-## If something goes wrong
-
-:::warning[Cannot proceed]
-Re-check business date and unresolved transactions before retrying.
-:::
-
-:::warning[`Day-end has already been processed for the selected day`]
-Choose another date or review the existing day-end report for that day.
-:::
-
-:::warning[Printed report is missing sections]
-Review `Settings` -> `Report`, especially `Daily Report Sections` and `Show advanced sections`, then apply the corrected setup for the next day-end.
-:::
-
-## When to ask admin
-
-- Business date appears incorrect
-- Day-end validation remains blocked after manager check
-- Day-end result for selected date is inconsistent with expected turnover
+Check the report for that business period. If the day is already closed, the printer fails or totals differ, [check the result](../client/end-of-day.md) before doing anything else. Never close another date to replace a missing printout.

@@ -20,6 +20,9 @@ import PosScreen from '@site/src/components/PosScreen';
 
 1. 點選 `Orders Overview`。
 2. 選擇目標已結帳／已完成交易。
+
+   <PosScreen file="client/cl-19-completed-order-actions.png" width={1100} height={580} caption="核對交易後，使用右側的重開訂單功能。" />
+
 3. 在 `Completed order` 面板中點選 `Reopen`。
 4. 當出現 `確定要重開此交易嗎？` 時，點選 `OK`。
 
@@ -32,8 +35,6 @@ import PosScreen from '@site/src/components/PosScreen';
 
 - 交易會回到可編輯的訂單狀態
 - 您會回到訂單畫面繼續修改
-
-![已完成 訂單 actions](/img/manual/en/client/cl-19-completed-order-actions.png)
 
 ## 如發生問題
 

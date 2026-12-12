@@ -21,6 +21,8 @@ import PosScreen from '@site/src/components/PosScreen';
 
    <PosScreen file="functions/fn-reprint-receipt-select-completed-transaction.png" width={1190} height={370} caption="选择订单前，先核对交易编号和结账时间。" />
 
+   <PosScreen file="client/cl-19-completed-order-actions.png" width={1100} height={580} caption="选择交易后，使用右下方的收据按钮补印。" />
+
 3. 在 `已完成订单` 面板中，点按 `重打收据`。
 4. 等待收据打印完成。
 
@@ -28,8 +30,6 @@ import PosScreen from '@site/src/components/PosScreen';
 
 - 会打印该交易的一张新收据副本。
 - `已完成订单` 面板中的操作按钮包含 `重打收据`。
-
-![已完成订单操作](/img/manual/en/client/cl-19-completed-order-actions.png)
 
 ## 如果出现问题
 

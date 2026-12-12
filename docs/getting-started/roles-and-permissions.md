@@ -3,6 +3,8 @@ sidebar_position: 4
 title: Roles and Permissions
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 ## Terminal Roles in POS X1
 
 Configured terminal roles include:
@@ -44,6 +46,8 @@ When a protected action is blocked, POS can show:
 
 If one of these prompts appears during service, stop and ask a manager or authorized staff member instead of retrying with random staff codes.
 
+<PosScreen file="getting-started/gs-11-second-approval.png" width={640} height={780} caption="When asked for a second approval, let the authorizing staff member enter their own code." />
+
 ## Feature Visibility Notes
 
 Some actions appear only when enabled by configuration:
@@ -57,7 +61,7 @@ Some actions appear only when enabled by configuration:
 
 ## Escalate to Manager Immediately When
 
-- Payment outcome is unclear after retry
+- If the result is unclear, stop. Do not retry, switch methods or start a new order. Ask a manager to [check the payment](../client/payment-errors-and-retry.md).
 - Void/return is blocked or policy-restricted
 - `POS Code` or device setup must be changed
 - Day-end cannot proceed normally

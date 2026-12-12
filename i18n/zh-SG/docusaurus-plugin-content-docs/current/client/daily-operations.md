@@ -3,71 +3,42 @@ sidebar_position: 2
 title: 日常作业 SOP
 ---
 
-import Tabs from '@theme/Tabs';
-import TabItem from '@theme/TabItem';
+import PosScreen from '@site/src/components/PosScreen';
 
-:::info[适用对象]
-负责日常门市作业的收银员与班次经理。
-:::
+适用于收银员和当班经理。请在[已启用](../getting-started/first-time-initialization.md)的收银机使用此清单。新员工可先看[第一笔交易范例](../getting-started/quick-start-15-mins.md)。
 
-## 开始前
+## 开店检查
 
-- 终端在线
-- 员工账号可用
-- 打印机可正常使用
+1. 核对店名和营业日期。如有错误，先停止操作，请经理检查[营业时段](../hq/store-settings/workday-schedule.md)和收银机所属门店。
+2. [按需要打卡，再用自己的 PIN 登录](./start-shift.md)。
+3. 查看[设备警示](./devices.md)。试印后确认是哪台打印机出纸，并检查准备使用的付款终端。
+4. 打开 `点餐`。核对餐台或订单类型，再找一件熟悉的商品确认价格。缺少商品时先向经理反映。
 
-## SOP 检查清单
+**开始接单前**，确认员工能找到正确菜单并使用所需设备。无需建立真实交易来测试收银机。
 
-<Tabs>
-  <TabItem value="opening" label="开店">
-1. 登录并在启用时执行 `Clock In`。
-2. 打开 `Devices` 并执行 `Test Print`。
-3. 确认店铺名称与营业日期／时间正确。
-4. 打开 `Ordering`，确认桌台画面可载入。
-5. 先打开一次结账，确认付款方式可用。
-  </TabItem>
-  <TabItem value="during-shift" label="营业中">
-1. 确认品项后尽快送单。
-2. 打印机或网络报警后，先重新检查设备状态。
-3. 只有客户要求时才使用分单付款。
-4. 需要稽核记录时再加入备注。
-5. 每个付款事件只指派一位负责人处理。
-  </TabItem>
-  <TabItem value="handover" label="交班">
-1. 交班终端停止新增订单。
-2. 完成，或清楚交接所有进行中的结账。
-3. 确认待处理的作废／退款已经经理批准。
-4. 把未解决事件连同交易编号交接出去。
-  </TabItem>
-  <TabItem value="closing" label="收班">
-1. 处理完进行中订单与待处理付款。
-2. 确认没有收银员卡在结账处理中。
-3. 完成收支记录。
-4. 确认经理已准备进行日结。
-5. 执行日结并确认完成。
-  </TabItem>
-</Tabs>
+<PosScreen file="client/cl-52-devices-alert-badges.png" width={1160} height={940} caption="红色标记表示有设备需要处理。营业前先开启有标记的分页。" />
 
-## 什么叫做正常运作
+## 营业期间
 
-- 班次开始时没有被打印机／付款问题卡住
-- 每个事件都有清楚负责人
-- 日结时没有未解决的结账
+- [接受订单](./sales-flow.md)，送单前向顾客覆述特别要求。
+- 核对编号和时间，再[跟进取餐订单](./online-orders.md)或[查看订位](./reservations.md)。
+- 商品用完时[更新供应状态](./inventory.md)。先确认是全部售罄还是只剩少量。
+- [收取款项](./checkout-and-payments.md)。如结果不明，指定一人[核对付款](./payment-errors-and-retry.md)，并通知其他收银员暂停处理该订单。
 
-## 如果出现问题
+## 交班时保留营业日
 
-:::warning[付款状态不清楚]
-停止重复重试，立即找经理。
-:::
+1. 暂停在本机建立新交易，等待处理中的付款结束。
+2. 与接班同事打开 `订单总览` → `未结账`。逐一核对未完成订单的餐台或取餐信息，确认由谁跟进。
 
-:::warning[设备持续不可用]
-先做一次基本检查，然后向经理回报，不要一直反复尝试。
-:::
+   <PosScreen file="client/cl-26-orders-overview-tabs-list.png" width={1150} height={540} caption="交接未结订单前，核对餐台、交易编号和总额。" />
 
-## 什么时候要找经理／管理员
+3. 交代待授权事项、打印机问题和仍在核对的付款。记下下一步和负责人。
+4. 确认本机没有处理中的结账后[登出](../getting-started/access-and-navigation.md)。接班同事须用自己的 PIN 登录。
 
-- 需要更改 `POS Code` 或关键设定
-- 退款／作废需要批准
-- 日结警告或验证阻止收班
+**交班范例** — A02，交易 1042，18:10，金额 42。付款终端已批准，POS 结果未明。由 Sam 跟进，请勿再次收款。
 
-参考：`client/end-of-day`, `reference/troubleshooting`
+## 结束营业日
+
+**仅限经理。** 核对同一营业日的付款、[钱箱收支](../functions/pay-in-pay-out.md)和[报表](./reports.md)。查清差额后才[执行日结](./end-of-day.md)。若下一班继续营业，完成交班即可。
+
+[按问题查找解决方法](../reference/troubleshooting.md) · [POS 画面指南](./overview.md)

@@ -20,6 +20,9 @@ import PosScreen from '@site/src/components/PosScreen';
 ## 步骤
 
 1. 点按 `更多工具`。
+
+   <PosScreen file="client/cl-23-manager-tools-page.png" width={1120} height={650} caption="按需要选择工具。可用的功能视收银机设置而定。" />
+
 2. 点按 `代收 / 代支`。
 
    <PosScreen file="functions/fn-pay-in-out-dialog.png" width={990} height={710} caption="记录代收或代支前，先查看钱箱记录。" />
@@ -36,8 +39,6 @@ import PosScreen from '@site/src/components/PosScreen';
 
 - 新记录会显示在 `代收 / 代支` 列表中，并更新 `原因`、`金额`、`用户` 和 `时间`。
 - 如果门店启用了小票打印，系统会打印代收/代支小票。
-
-![更多工具页面](/img/manual/en/client/cl-23-manager-tools-page.png)
 
 ## 如果出现问题
 

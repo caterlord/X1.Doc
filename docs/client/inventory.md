@@ -40,11 +40,21 @@ Manage items with quota/remain controls.
 
 ## Steps
 
-1. Tap `Inventory`.
-2. Select `Sold Out` or `Limited Item`.
-3. Find target item using category/search.
-4. Apply required action (`Cancel`, `Edit`, `Reset` or bulk actions).
-5. Confirm item status updates in the list.
+Open `Inventory`. Check the item code and current status before selecting an item. Use the category or the magnifying glass to find it by code or name.
+
+### The kitchen has run out
+
+1. Choose `Sold Out`. If the item is already on the sold-out list, leave it there.
+2. Select the available item once. Confirm it appears on the list. Selecting the same item again reverses the change.
+3. When stock returns, confirm availability with the kitchen, then select the sold-out item to restore it. Check it leaves the list. For a limited item, also check the remaining quantity.
+
+### Six portions are left from a batch of ten
+
+1. Choose `Limited Item` and select the item. For an existing entry, use `Edit`.
+2. Enter 10 for `Quota` and 6 for `Remain`. Check both columns against the kitchen count.
+3. Use `Reset` only when the full batch is available again. It restores the remaining quantity to 10. If two more portions arrive, use `Edit` to enter 8 remaining.
+
+Keep `Cancel All` and `Reset All` for changes to the whole list. Ask a manager before using either.
 
 ## What you should see
 

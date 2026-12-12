@@ -3,6 +3,8 @@ sidebar_position: 3
 title: 数据保留与存储
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[适用对象]
 需要了解 POS 数据通常保留多久的店长、业主和支持联系人。
 :::
@@ -31,6 +33,8 @@ title: 数据保留与存储
 | 本地 POS 数据库（订单/配置/设备数据） | 一般没有按时间自动清理 | 数据会一直保留，直到业务操作删除、同步清空相关队列，或设备/门店数据被重置 | 终端退役时，按业务归档/重置流程处理 |
 | 云端支持上传（手动日志上传、崩溃报告上传） | 保留时间取决于云端政策 | 本手册未定义固定的云端自动删除时间 | 向管理员/IT 确认公司的保留政策 |
 
+<PosScreen file="client/cl-50-settings-operation-clearing-local-transaction-retention.png" width={1240} height={565} caption="检查这台收银机保留记录的天数。增加天数无法还原已删除的记录。" />
+
 ## 需要知道的行为
 
 :::warning[支持日志的清理由操作触发]
@@ -40,6 +44,8 @@ title: 数据保留与存储
 :::tip[建议的日常做法]
 对业务繁忙的门店，建议每周或每月在 `Info` > `Export Logs` 检查一次日志：先上传支持需要的文件，再删除旧的无用文件。
 :::
+
+<PosScreen file="client/cl-38-info-log-file-selection-export-upload-remove.png" width={520} height={470} caption="汇出或删除前，先核对记录档的日期。" />
 
 ## 建议的门店政策
 

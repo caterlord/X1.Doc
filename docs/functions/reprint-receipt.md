@@ -21,6 +21,8 @@ Cashiers and shift managers handling customer requests for an extra receipt copy
 
    <PosScreen file="functions/fn-reprint-receipt-select-completed-transaction.png" width={1190} height={370} caption="Match the transaction number and closing time before selecting the order." />
 
+   <PosScreen file="client/cl-19-completed-order-actions.png" width={1100} height={580} caption="After selecting the sale, use the receipt button at the bottom right to print another copy." />
+
 3. On the `Completed order` panel, tap `Reprint Receipt`.
 4. Wait for the receipt to print.
 
@@ -28,8 +30,6 @@ Cashiers and shift managers handling customer requests for an extra receipt copy
 
 - A new receipt copy is printed for the selected transaction.
 - The action buttons on the `Completed order` panel include `Reprint Receipt`.
-
-![Completed order actions](/img/manual/en/client/cl-19-completed-order-actions.png)
 
 ## If something goes wrong
 

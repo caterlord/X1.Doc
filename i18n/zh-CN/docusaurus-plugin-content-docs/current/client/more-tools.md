@@ -2,6 +2,8 @@
 title: 更多工具
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[适用对象]
 负责运营控制的经理和授权员工。
 :::
@@ -31,6 +33,8 @@ title: 更多工具
 - `取餐控制台`（如已启用）
 - `排队控制台`（如已启用）
 
+<PosScreen file="client/cl-23-manager-tools-page.png" width={1120} height={650} caption="按需要选择工具。可用的功能视收银机设置而定。" />
+
 ## 步骤
 
 1. 点击 `更多工具`。
@@ -38,9 +42,7 @@ title: 更多工具
 3. 完成该工具的确认流程。
 4. 如果 POS 要求 `输入授权员工编号`，请已授权经理或员工输入自己的代码。
 
-## 你应该会看到
-
-![更多工具页面](/img/manual/en/client/cl-23-manager-tools-page.png)
+<PosScreen file="getting-started/gs-11-second-approval.png" width={640} height={780} caption="需要第二人授权时，请由授权员工亲自输入自己的代码。" />
 
 ## 出现问题时
 

@@ -3,15 +3,37 @@ sidebar_position: 1
 title: 功能指南总览
 ---
 
-:::info[这一区块的用途]
-用途型页面最适合培训。功能页则适合你要快速找到一个明确操作的时候。
-:::
+请按目前的工作选择指南。如遇到问题，可[按症状查找解决方法](../reference/troubleshooting.md)。
 
-如果你想找的是单一任务页面，这一节适合你，例如：
+## 开单和修改订单
 
-- 点餐功能（折扣、服务费、更换桌台、外带订单联络资料、订单类型切换、分拆／合并、会员登录、Octopus Settlement）
-- 结账与完成订单功能（收款、作废／退款、重开、重印）
-- 设备功能（打印机管理、付款／输入／X1 配置）
-- 更多工具功能（收支记录、日结）
+- [登录](./sign-in.md)
+- [会员登录](./member-login.md)
+- [更换桌台](./change-table.md)
+- [订单联系信息](./order-contact.md)
+- [转为堂食或外带](./to-dine-in-to-takeaway.md)
+- [套用折扣](./apply-discount.md)
+- [套用服务费](./apply-service-charge.md)
+- [分拆或合并交易](./split-merge-transaction.md)
 
-完整索引请看 [功能与模块索引](../reference/function-feature-map)。
+## 收款和更正交易
+
+- [收款](./take-payment.md)
+- [重印收据](./reprint-receipt.md)
+- [作废与退款](./void-vs-return.md)
+- [重开订单](./reopen-order.md)
+
+## 管理设备
+
+- [管理打印机](./manage-printers.md)
+- [配置付款设备](./configure-payment-devices.md)
+- [配置输入设备](./configure-input-devices.md)
+- [配置 X1 产品](./configure-x1-products.md)
+
+## 对账和日结
+
+- [收支记录](./pay-in-pay-out.md)
+- [八达通结算](./octopus-settlement.md)
+- [日结](./day-end.md)
+
+[浏览 POS 画面](../client/overview.md) · [功能对照表](../reference/function-feature-map.md)

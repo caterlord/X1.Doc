@@ -21,12 +21,34 @@ import TabItem from '@theme/TabItem';
 ## 步骤
 
 1. 在 `Select language` 中选择 `English`、`繁體中文` 或 `简体中文`，然后点击 `Next`。
+
+   ![步骤 1 - 选择语言](/img/manual/en/getting-started/miss_0_select_language.png)
+
 2. 在 `Login with HQ` 中输入凭据，然后点击 `Next`。
+
+   ![步骤 2 - 登录 HQ](/img/manual/en/getting-started/initialize-step1-hq-login.png)
+
 3. 在 `Select Brand and Shop` 中选择品牌和门店，然后点击 `Next`。
+
+   ![步骤 3 - 选择品牌和门店](/img/manual/en/getting-started/gs-02-initialize-step2-brand-shop.png)
+
 4. 在 `Select Product Type` 中选择终端产品类型，然后点击 `Next`。
+
+   ![步骤 4 - 选择产品类型](/img/manual/en/getting-started/gs-03-initialize-step3-product-type.png)
+
 5. 在 `Select Mode` 中选择终端模式，然后点击 `Next`。
+
+   ![步骤 5 - 选择模式](/img/manual/en/getting-started/gs-step5-select-mode.png)
+
 6. 在 `检查你的设置` 中确认详情，然后点击 `Activate`。
+
+   ![员工 POS 设置画面显示建议的收银机代码（英文界面）。](/img/manual/en/getting-started/initialize-staff-pos-code.png)
+
+   ![显示设备设置画面显示建议的设备名称（英文界面）。](/img/manual/en/getting-started/initialize-device-name.png)
+
 7. 在 `Downloading your settings` 中等待所有设置项目完成。
+
+   ![步骤 7 - 下载设置](/img/manual/en/getting-started/gs-05-initialize-step6-downloading.png)
 
 ### 检查终端或设备名称
 
@@ -42,18 +64,6 @@ import TabItem from '@theme/TabItem';
 :::tip[设置期间的语言行为]
 您选择的设置语言会立即应用到向导中，包括步骤标题和按钮文字。
 :::
-
-## 你应该看到什么
-
-![步骤 1 - 选择语言](/img/manual/en/getting-started/miss_0_select_language.png)
-![步骤 2 - 登录 HQ](/img/manual/en/getting-started/initialize-step1-hq-login.png)
-![步骤 3 - 选择品牌和门店](/img/manual/en/getting-started/gs-02-initialize-step2-brand-shop.png)
-![步骤 4 - 选择产品类型](/img/manual/en/getting-started/gs-03-initialize-step3-product-type.png)
-![步骤 5 - 选择模式](/img/manual/en/getting-started/gs-step5-select-mode.png)
-![员工 POS 设置画面显示建议的收银机代码（英文界面）。](/img/manual/en/getting-started/initialize-staff-pos-code.png)
-
-![显示设备设置画面显示建议的设备名称（英文界面）。](/img/manual/en/getting-started/initialize-device-name.png)
-![步骤 7 - 下载设置](/img/manual/en/getting-started/gs-05-initialize-step6-downloading.png)
 
 ## 设置完成后
 

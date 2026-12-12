@@ -21,12 +21,34 @@ Store manager or setup owner preparing a terminal for first use.
 ## Steps
 
 1. On `Select language`, choose `English`, `繁體中文`, or `简体中文`, then tap `Next`.
+
+   ![Step 1 - Select language](/img/manual/en/getting-started/miss_0_select_language.png)
+
 2. On `Login with HQ`, enter credentials and tap `Next`.
+
+   ![Step 2 - Login with HQ](/img/manual/en/getting-started/initialize-step1-hq-login.png)
+
 3. On `Select Brand and Shop`, choose brand and shop, then tap `Next`.
+
+   ![Step 3 - Select Brand and Shop](/img/manual/en/getting-started/gs-02-initialize-step2-brand-shop.png)
+
 4. On `Select Product Type`, choose the terminal product type, then tap `Next`.
+
+   ![Step 4 - Select Product Type](/img/manual/en/getting-started/gs-03-initialize-step3-product-type.png)
+
 5. On `Select Mode`, choose terminal mode and tap `Next`.
+
+   ![Step 5 - Select Mode](/img/manual/en/getting-started/gs-step5-select-mode.png)
+
 6. On `Review your Settings`, verify details and tap `Activate`.
+
+   ![Staff register setup showing the suggested POS Code.](/img/manual/en/getting-started/initialize-staff-pos-code.png)
+
+   ![Display setup showing the suggested device name.](/img/manual/en/getting-started/initialize-device-name.png)
+
 7. On `Downloading your settings`, wait until all setup items finish.
+
+   ![Step 7 - Downloading your settings](/img/manual/en/getting-started/gs-05-initialize-step6-downloading.png)
 
 ### Review the terminal or device name
 
@@ -42,18 +64,6 @@ See [Configure X1 Products](../functions/configure-x1-products) for instructions
 :::tip[Language behavior during setup]
 Your selected setup language is applied immediately during the wizard, including step titles and button text.
 :::
-
-## What you should see
-
-![Step 1 - Select language](/img/manual/en/getting-started/miss_0_select_language.png)
-![Step 2 - Login with HQ](/img/manual/en/getting-started/initialize-step1-hq-login.png)
-![Step 3 - Select Brand and Shop](/img/manual/en/getting-started/gs-02-initialize-step2-brand-shop.png)
-![Step 4 - Select Product Type](/img/manual/en/getting-started/gs-03-initialize-step3-product-type.png)
-![Step 5 - Select Mode](/img/manual/en/getting-started/gs-step5-select-mode.png)
-![Staff register setup showing the suggested POS Code.](/img/manual/en/getting-started/initialize-staff-pos-code.png)
-
-![Display setup showing the suggested device name.](/img/manual/en/getting-started/initialize-device-name.png)
-![Step 7 - Downloading your settings](/img/manual/en/getting-started/gs-05-initialize-step6-downloading.png)
 
 ## After setup
 

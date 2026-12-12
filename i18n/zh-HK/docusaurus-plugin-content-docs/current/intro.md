@@ -3,38 +3,23 @@ sidebar_position: 1
 title: POS 使用者手冊
 ---
 
-本手冊供 **POS X1 Client 應用程式** 的店舖團隊使用。
+**第一次使用 POS X1？** 先[設定新收銀機](./getting-started/first-time-initialization.md)。若已設定好，可直接[跟著範例完成第一筆交易](./getting-started/quick-start-15-mins.md)。
 
-本文件根據已確認的產品行為與目前 UI 標籤編寫。
-內容重點是收銀員與經理在 Client 應用程式的日常操作。
+## 顧客正在等候
 
-## 範圍
+- **付款終端顯示成功，但 POS 沒有收據。** [先核對付款結果](./client/payment-errors-and-retry.md)，避免重複扣款。
+- **印表機沒有反應。** [查看列印佇列](./functions/manage-printers.md)，或[重印已完成交易的收據](./functions/reprint-receipt.md)。
+- **訂單有誤。** [轉到另一張餐檯](./functions/change-table.md)、[切換堂食或外賣](./functions/to-dine-in-to-takeaway.md)，或[判斷應該作廢還是退貨](./client/refunds-and-voids.md)。
+- **顧客想分開付款。** [選擇分單方式](./client/checkout-and-payments.md)。
 
-- 日常登入與模組導覽
-- 桌台／訂單作業
-- 結帳與付款處理
-- 作廢、退回與重印流程
-- 經理工具與日結
-- 裝置健康檢查
+## 新店開業準備
 
-## 來源依據
+1. **店主或管理員** — 在 HQ [建立門店](./hq/organization.md)，核對該店的[員工權限](./hq/pos-settings/pos-users.md)、[菜單](./hq/menu-catalog/pos-menus.md)和[付款方式](./hq/pos-settings/payment-methods.md)。
+2. **經理** — [啟用收銀機](./getting-started/first-time-initialization.md)，檢查[餐檯](./hq/store-settings/tables-and-floorplan.md)、[印表機](./functions/manage-printers.md)和[付款終端](./functions/configure-payment-devices.md)。
+3. **收銀員** — [開始當班工作](./client/start-shift.md)。接待顧客前，先確認店名、試印結果和菜單。
 
-- 最新已發佈的產品行為
-- 產品中已確認的 UI 標籤
-- 本儲存庫中已驗證的文件更新
+## 每班工作
 
-## 閱讀方式
+按[開店、交班及收店清單](./client/daily-operations.md)逐項檢查。只有經理才可[執行日結](./client/end-of-day.md)。
 
-1. 新店舖設定：**Getting Started**
-2. 日常操作：**Client (POS App)**
-3. 問題處理：**參考**
-
-## 內容組織方式
-
-本手冊目前分為三個並行視角：
-
-- **依使用情境**：以步驟方式呈現操作指南，例如開班、銷售、結帳、退貨、日結
-- **依角色**：說明收銀員與經理的權限，以及何時要交由經理處理
-- **依功能**：每個功能一頁，方便快速查找，並附完整功能索引
-
-使用 **功能指南** 來查看單一任務頁面，並使用 **參考 -> 功能與特性索引** 來查看完整索引。
+也可以按[操作畫面](./client/overview.md)、[工作項目](./functions/overview.md)或[遇到的問題](./reference/troubleshooting.md)查找指引。

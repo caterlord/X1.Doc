@@ -21,12 +21,34 @@ import TabItem from '@theme/TabItem';
 ## 步骤
 
 1. 在 `Select language` 选择 `English`、`繁體中文` 或 `简体中文`，然后点按 `Next`。
+
+   ![Step 1 - Select language](/img/manual/en/getting-started/miss_0_select_language.png)
+
 2. 在 `Login with HQ` 输入资料，然后点按 `Next`。
+
+   ![Step 2 - Login with HQ](/img/manual/en/getting-started/initialize-step1-hq-login.png)
+
 3. 在 `Select Brand and Shop` 选择品牌与店铺，然后点按 `Next`。
+
+   ![Step 3 - Select Brand and Shop](/img/manual/en/getting-started/gs-02-initialize-step2-brand-shop.png)
+
 4. 在 `Select Product Type` 选择终端产品类型，然后点按 `Next`。
+
+   ![Step 4 - Select Product Type](/img/manual/en/getting-started/gs-03-initialize-step3-product-type.png)
+
 5. 在 `Select Mode` 选择终端模式，然后点按 `Next`。
+
+   ![Step 5 - Select Mode](/img/manual/en/getting-started/gs-step5-select-mode.png)
+
 6. 在 `检查你的设置` 核对资料，然后点按 `Activate`。
+
+   ![员工 POS 设置画面显示建议的收银机代码（英文界面）。](/img/manual/en/getting-started/initialize-staff-pos-code.png)
+
+   ![显示设备设置画面显示建议的设备名称（英文界面）。](/img/manual/en/getting-started/initialize-device-name.png)
+
 7. 在 `Downloading your settings` 等待所有设定下载完成。
+
+   ![Step 7 - Downloading your settings](/img/manual/en/getting-started/gs-05-initialize-step6-downloading.png)
 
 ### 检查终端或设备名称
 
@@ -42,18 +64,6 @@ import TabItem from '@theme/TabItem';
 :::tip[设置期间的语言行为]
 你在设置向导中选择的语言会立即生效，包括步骤标题和按钮文字。
 :::
-
-## 你应该会看到
-
-![Step 1 - Select language](/img/manual/en/getting-started/miss_0_select_language.png)
-![Step 2 - Login with HQ](/img/manual/en/getting-started/initialize-step1-hq-login.png)
-![Step 3 - Select Brand and Shop](/img/manual/en/getting-started/gs-02-initialize-step2-brand-shop.png)
-![Step 4 - Select Product Type](/img/manual/en/getting-started/gs-03-initialize-step3-product-type.png)
-![Step 5 - Select Mode](/img/manual/en/getting-started/gs-step5-select-mode.png)
-![员工 POS 设置画面显示建议的收银机代码（英文界面）。](/img/manual/en/getting-started/initialize-staff-pos-code.png)
-
-![显示设备设置画面显示建议的设备名称（英文界面）。](/img/manual/en/getting-started/initialize-device-name.png)
-![Step 7 - Downloading your settings](/img/manual/en/getting-started/gs-05-initialize-step6-downloading.png)
 
 ## 设置完成后
 

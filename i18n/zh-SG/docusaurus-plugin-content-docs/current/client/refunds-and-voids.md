@@ -1,38 +1,83 @@
 ---
-sidebar_position: 5
+sidebar_position: 6
 title: 退款与作废
 ---
 
 import PosScreen from '@site/src/components/PosScreen';
 
-## 定义
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
 
-- **Void**：在交易完成前取消部分或全部交易。
-- **Refund**：付款完成后退回金额。
+:::info[适用对象]
+负责订单后续修正的班次经理和授权员工。
+:::
 
-## 作废流程（进行中交易）
+## 开始前
 
-1. 打开当前交易。
-2. 选择行项目或整笔交易动作。
-3. 如果需要，选择原因代码。
-4. 确认作废并重新检查总额。
+- 确认目标交易编号
+- 先和顾客 / 按门店制度确认
+- 确认这笔交易是进行中还是已完成
 
-## 退款流程（已完成交易）
+## 选择正确的操作
 
-1. 找到原始收据或交易 ID。
-2. 确认品项资格与政策规则。
-3. 选择退款方式。
-4. 确认批准并完成处理。
-5. 开出退款收据。
+<Tabs>
+  <TabItem value="void" label="作废进行中交易">
+1. 打开进行中的订单。
+2. 点击功能菜单（三个点）。
+3. 在 `选择功能` 中点击 `取消交易`。
+4. 如果 `取消交易` 在另一页，点击 `上一页` 或 `下一页`。
+5. 确认 `确定要取消此交易吗？`。
+6. 完成所需的原因选择。
 
-## 控制建议
+<PosScreen file="client/cl-42-select-function-dialog-pagination.png" width={1000} height={600} caption="在未结订单选择作废操作。确认前先核对订单编号。" />
 
-- 超过设定门槛时，要求经理批准。
-- 记录原因代码，方便稽核与报表。
+<PosScreen file="client/cl-20-void-confirm-dialog.png" width={910} height={350} caption="如开启的交易有误，请取消。" />
+
+  </TabItem>
+  <TabItem value="return" label="退回已完成交易">
+1. 打开 `订单总览`，然后选择已完成交易。
+2. 点击 `退回`。
+3. 确认 `确定要退货此交易吗？`。
+4. 完成退款付款步骤。
+
+<PosScreen file="client/cl-19-completed-order-actions.png" width={1100} height={580} caption="先核对中间的付款记录和左侧订单，再选择右侧操作。" />
+
+<PosScreen file="client/cl-21-return-confirm-dialog.png" width={910} height={350} caption="核对原本已完成的交易，确认要办理退货。" />
+
+  </TabItem>
+</Tabs>
+
+## 出现问题时
+
+:::warning[`取消交易` 被阻止]
+先发送 / 清除尚未提交的修改，然后再重试。
+:::
+
+:::note[`修改付款` 限制]
+某些第三方连结付款无法被完全修改。
+如果门店制度要求真正的逆转，请使用 `退回` 流程。
+:::
 
 <PosScreen file="client/cl-22-modify-payment-3rdparty-warning.png" width={930} height={350} caption="此提示表示只能更改付款方式的名称。" />
 
-## 维护备注
+## 要做 / 不要做
 
-- 需要补上按付款方式与经过时间划分的政策矩阵。
-- 需要补上 UI 中准确的经理批准提示。
+:::tip[要做]
+进行中交易使用 `取消交易`，已完成交易使用 `退回`。
+:::
+
+:::danger[不要做]
+不要在付款状态不明确时反复盲目重试。
+:::
+
+## 何时找经理/管理员
+
+- 高金额或例外退款
+- 第三方付款修改受限
+- 对 `取消交易` / `退回` 的决定与门店制度冲突
+
+## 相关指南
+
+- [功能：作废 vs 退回](../functions/void-vs-return.md)
+- [功能：重开订单](../functions/reopen-order.md)
+- [功能：重印收据](../functions/reprint-receipt.md)

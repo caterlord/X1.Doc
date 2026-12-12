@@ -3,38 +3,23 @@ sidebar_position: 1
 title: POS User Manual
 ---
 
-This manual is for the **POS X1 Client app** used by store teams.
+**First day with POS X1?** [Set up a register](./getting-started/first-time-initialization.md) or [take your first order](./getting-started/quick-start-15-mins.md) on a register that is already set up.
 
-This English draft is written from confirmed product behavior and current UI labels.
-Focus is cashier and manager operations in the Client app.
+## A customer is waiting
 
-## Scope
+- **The terminal approved payment but POS has no receipt.** [Check the payment before charging again](./client/payment-errors-and-retry.md).
+- **The printer is silent.** [Check the print queue](./functions/manage-printers.md) or [reprint a completed sale](./functions/reprint-receipt.md).
+- **The order is wrong.** [Move it to another table](./functions/change-table.md), [change dine-in or takeaway](./functions/to-dine-in-to-takeaway.md) or [choose between a void and a return](./client/refunds-and-voids.md).
+- **Guests want separate bills.** [Choose how to split payment](./client/checkout-and-payments.md).
 
-- Daily sign-in and module navigation
-- Table/order operations
-- Checkout and payment handling
-- Void/return/reprint workflows
-- Manager tools and day-end
-- Device health checks
+## Prepare a shop for service
 
-## Source of Truth
+1. **Owner or admin** — [Set up the shop in HQ](./hq/organization.md). Check [staff access](./hq/pos-settings/pos-users.md), [menus](./hq/menu-catalog/pos-menus.md) and [payment methods](./hq/pos-settings/payment-methods.md) for that shop.
+2. **Manager** — [Activate the register](./getting-started/first-time-initialization.md). Check [tables](./hq/store-settings/tables-and-floorplan.md), [printers](./functions/manage-printers.md) and [payment terminals](./functions/configure-payment-devices.md).
+3. **Cashier** — [Open the shift](./client/start-shift.md). Check the shop name, printer output and menu before serving a customer.
 
-- latest released product behavior
-- confirmed UI labels shown in the product
-- validated documentation updates in this repository
+## Run a shift
 
-## How to Read
+Follow the [opening, handover and closing checklist](./client/daily-operations.md). Only the manager should [close a business day](./client/end-of-day.md).
 
-1. New store setup: **Getting Started**
-2. Daily operation: **Client (POS App)**
-3. Issue handling: **Reference**
-
-## How the Content Is Organized
-
-This manual now has three parallel views:
-
-- **Use-case view**: step-by-step operation guides (start shift, sales, checkout, refunds, day-end)
-- **Role view**: cashier vs manager permissions and escalation boundaries
-- **Function view**: one function per page for quick lookup, plus a full feature index
-
-Use **Function Guides** for one-task pages, and use **Reference -> Function & Feature Map** for full inventory.
+Find a [POS screen](./client/overview.md), [specific task](./functions/overview.md) or [solution by symptom](./reference/troubleshooting.md).

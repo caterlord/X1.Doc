@@ -3,6 +3,8 @@ sidebar_position: 4
 title: 角色與權限
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 ## POS X1 的終端機角色
 
 已設定的終端機角色包含：
@@ -44,6 +46,8 @@ POS 操作權限在 HQ 的 `POS Settings` -> `POS Users` -> `User Groups` 管理
 
 如果服務期間出現這些提示，請停止並找經理或已授權員工，不要隨意重試其他員工代碼。
 
+<PosScreen file="getting-started/gs-11-second-approval.png" width={640} height={780} caption="需要第二人授權時，請由授權員工親自輸入自己的代碼。" />
+
 ## 功能顯示說明
 
 部分操作只有在設定啟用後才會顯示：
@@ -57,7 +61,7 @@ POS 操作權限在 HQ 的 `POS Settings` -> `POS Users` -> `User Groups` 管理
 
 ## 何時要立即交由經理處理
 
-- 重試後付款結果仍然不明確
+- 如付款結果不明，請停止操作。切勿重試、改用其他付款方式或另開新單。請經理[核對付款](../client/payment-errors-and-retry.md)。
 - 作廢／退回被阻擋或受政策限制
 - 必須變更 `POS Code` 或裝置設定
 - 日結無法正常進行

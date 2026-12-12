@@ -38,7 +38,7 @@ import TabItem from '@theme/TabItem';
 </Tabs>
 
 :::note[外賣聯絡資料]
-如果您需要在外賣列印單上顯示客戶姓名或電話，請從功能選單使用 `訂單聯絡資料`。請參考 [功能指南](../functions/order-contact)。
+如果您需要在外賣列印單上顯示客戶姓名或電話，請從功能選單使用 `訂單聯絡資料`。請參考 [功能指南](../functions/order-contact.md)。
 :::
 
 ## 你應該看到什麼
@@ -51,6 +51,8 @@ import TabItem from '@theme/TabItem';
 - 如果商品已連結口味組別，且 HQ 中該商品的 `POS 自動顯示口味組別` 已開啟，加入商品後會立即開啟口味選擇
 - 如果商品已連結套餐組別，會開啟套餐選擇，讓員工選擇需要的套餐項目
 - 在外賣訂單中，已儲存的客戶聯絡資料會顯示在訂單標頭下方
+
+![訂單 action 按鈕: 傳送 / 連結 ODO / Checkout](/img/manual/en/client/cl-11-order-send-close-checkout.png)
 
 ## 桌台畫面檢視切換
 
@@ -89,19 +91,15 @@ import TabItem from '@theme/TabItem';
 
 使用以下詳細指南：
 
-- `套用折扣`：[功能指南](../functions/apply-discount)
-- `套用服務費`：[功能指南](../functions/apply-service-charge)
-- `轉枱`：[功能指南](../functions/change-table)
-- `訂單聯絡資料`：[功能指南](../functions/order-contact)
-- `轉為堂食` / `轉為外賣`：[功能指南](../functions/to-dine-in-to-takeaway)
-- `分拆 / 合併交易`：[功能指南](../functions/split-merge-transaction)
-- `會員登入`：[功能指南](../functions/member-login)
-- `代收 / 代支`：[功能指南](../functions/pay-in-pay-out)
-- `八達通結算`：[功能指南](../functions/octopus-settlement)
-
-![套用 Discount dialog](/img/manual/en/client/cl-09-apply-discount-dialog.png)
-![套用 Service Charge dialog](/img/manual/en/client/cl-10-apply-service-charge-dialog.png)
-![訂單 action 按鈕: 傳送 / 連結 ODO / Checkout](/img/manual/en/client/cl-11-order-send-close-checkout.png)
+- `套用折扣`：[功能指南](../functions/apply-discount.md)
+- `套用服務費`：[功能指南](../functions/apply-service-charge.md)
+- `轉枱`：[功能指南](../functions/change-table.md)
+- `訂單聯絡資料`：[功能指南](../functions/order-contact.md)
+- `轉為堂食` / `轉為外賣`：[功能指南](../functions/to-dine-in-to-takeaway.md)
+- `分拆 / 合併交易`：[功能指南](../functions/split-merge-transaction.md)
+- `會員登入`：[功能指南](../functions/member-login.md)
+- `代收 / 代支`：[功能指南](../functions/pay-in-pay-out.md)
+- `八達通結算`：[功能指南](../functions/octopus-settlement.md)
 
 ## 新增訂單備註
 
@@ -136,3 +134,5 @@ import TabItem from '@theme/TabItem';
 - 作廢／退回需要經理依政策核准
 - 折扣或服務費選項缺少，但應該可用
 - 訂單行為與店舖規則不符
+
+接下來可[查找現有訂單](./orders-overview.md)或[收款](./checkout-and-payments.md)。

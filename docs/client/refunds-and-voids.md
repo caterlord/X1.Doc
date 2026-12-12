@@ -28,20 +28,24 @@ Shift managers and authorized staff handling post-order corrections.
 4. If `Void Txn` is on another page, tap `Previous` or `Next`.
 5. Confirm `Confirm to void the Txn?`.
 6. Complete required reason selection.
+
+<PosScreen file="client/cl-42-select-function-dialog-pagination.png" width={1000} height={600} caption="Use the void action on the open order. Check the order number before confirming." />
+
+<PosScreen file="client/cl-20-void-confirm-dialog.png" width={910} height={350} caption="Cancel if the wrong transaction is open." />
+
   </TabItem>
   <TabItem value="return" label="Return completed txn">
 1. Open `Orders Overview` and select completed transaction.
 2. Tap `Return`.
 3. Confirm `Confirm to return the Txn?`.
 4. Complete refund payment steps.
+
+<PosScreen file="client/cl-19-completed-order-actions.png" width={1100} height={580} caption="Match the payment in the middle to the order on the left before choosing an action on the right." />
+
+<PosScreen file="client/cl-21-return-confirm-dialog.png" width={910} height={350} caption="Verify that this is a return against the original completed sale." />
+
   </TabItem>
 </Tabs>
-
-## What you should see
-
-![Completed order actions](/img/manual/en/client/cl-19-completed-order-actions.png)
-![Void confirmation dialog](/img/manual/en/client/cl-20-void-confirm-dialog.png)
-![Return confirmation dialog](/img/manual/en/client/cl-21-return-confirm-dialog.png)
 
 ## If something goes wrong
 

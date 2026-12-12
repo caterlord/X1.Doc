@@ -21,6 +21,9 @@ import PosScreen from '@site/src/components/PosScreen';
 
 1. 点按 `订单总览`。
 2. 选择目标已结账/已完成交易。
+
+   <PosScreen file="client/cl-19-completed-order-actions.png" width={1100} height={580} caption="核对交易后，使用右侧的重开订单功能。" />
+
 3. 在 `已完成订单` 面板中点按 `重开`。
 4. 当出现 `确定要重开此交易吗？` 时，点按 `确定`。
 
@@ -33,8 +36,6 @@ import PosScreen from '@site/src/components/PosScreen';
 
 - 交易会回到可编辑的订单状态。
 - 你会回到订单页面，继续修改。
-
-![已完成订单操作](/img/manual/en/client/cl-19-completed-order-actions.png)
 
 ## 如果出现问题
 

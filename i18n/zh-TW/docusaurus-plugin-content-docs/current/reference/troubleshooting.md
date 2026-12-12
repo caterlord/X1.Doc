@@ -13,29 +13,29 @@ import PosScreen from '@site/src/components/PosScreen';
 
 | 症狀 | 第一個動作 | 對應章節 |
 | --- | --- | --- |
-| 無法登入 | 先重試一次 PIN，並檢查網路 | 登入失敗 |
-| 印表機／裝置未就緒 | 檢查狀態，並執行 `Test Print` | 印表機或裝置未就緒 |
-| `POS Code is required` | 在 `Settings` 填入 `POS Code` | POS Code 需要 |
-| 付款失敗或結果不明確 | 只有在明確失敗時才重試一次 | 無法完成付款 |
-| 無法修改已完成付款 | 檢查第三方／付款鎖定規則 | 修改付款被阻止 |
-| 無法分拆／合併／作廢 | 先送出待處理品項，清除編輯內容 | 分拆、合併或作廢被阻止 |
-| 日結無法進行 | 重新檢查營業日期與待處理交易 | 日結無法進行 |
+| 無法登入 | 先重試一次 PIN，並檢查網路 | [登入失敗](#login-fails) |
+| 印表機／裝置未就緒 | 檢查狀態，並執行 `Test Print` | [印表機或裝置未就緒](#printer-or-device-not-ready) |
+| `POS Code is required` | 在 `Settings` 填入 `POS Code` | [POS Code 需要](#pos-code-required) |
+| 付款失敗或結果不明確 | 核對是否已扣款 | [無法完成付款](#payment-cannot-complete) |
+| 無法修改已完成付款 | 檢查第三方／付款鎖定規則 | [修改付款被阻止](#modify-payment-is-blocked) |
+| 無法分拆／合併／作廢 | 先送出待處理品項，清除編輯內容 | [分拆、合併或作廢被阻止](#split-merge-or-void-is-blocked) |
+| 日結無法進行 | 重新檢查營業日期與待處理交易 | [日結無法進行](#day-end-cannot-proceed) |
 
 ## 全域處理原則
 
 :::warning[停止反覆重試]
-對於付款與金額相關操作，當結果不明確時，不要一直重試。先重試一次，然後交由經理／管理員處理。
+如付款結果不明，請停止操作。切勿重試、改用其他付款方式或另開新單。請經理[核對付款](../client/payment-errors-and-retry.md)。
 :::
 
 :::note[交由經理／管理員處理前先保留證據]
 請保留交易號碼、終端機 POS 代碼、時間戳記，以及畫面上的完整訊息。
 :::
 
-關於日誌處理與保留時間，請參考 [資料保留與儲存](./data-retention-and-storage)。
+關於日誌處理與保留時間，請參考 [資料保留與儲存](./data-retention-and-storage.md)。
 
 ## 依症狀分類的問題
 
-<h3 id="login-fails">登入失敗</h3>
+### 登入失敗 {/* #login-fails */}
 
 <details>
  <summary>展開步驟</summary>
@@ -51,7 +51,7 @@ import PosScreen from '@site/src/components/PosScreen';
 
 </details>
 
-<h3 id="printer-or-device-not-ready">印表機或裝置未就緒</h3>
+### 印表機或裝置未就緒 {/* #printer-or-device-not-ready */}
 
 <details>
  <summary>展開步驟</summary>
@@ -70,9 +70,11 @@ import PosScreen from '@site/src/components/PosScreen';
 2. 本地檢查後，印表機仍然離線。
 3. Spooler 工作在自動或手動重試後仍回到 `Error`。
 
+<PosScreen file="functions/fn-printer-spooler-needs-attention-actions.png" width={1080} height={730} caption="重試前先核對需要處理的列印工作。" />
+
 </details>
 
-<h3 id="pos-code-required">POS Code 需要</h3>
+### POS Code 需要 {/* #pos-code-required */}
 
 <details>
  <summary>展開步驟</summary>
@@ -93,24 +95,27 @@ import PosScreen from '@site/src/components/PosScreen';
 
 </details>
 
-<h3 id="payment-cannot-complete">無法完成付款</h3>
+### 無法完成付款 {/* #payment-cannot-complete */}
 
 <details>
  <summary>展開步驟</summary>
 
-1. 確認所選付款方式適用於這張訂單。
-2. 如果折扣規則要求特定付款方式（例如八達通相關），請使用指定方式。
-3. 只有在狀態明確顯示失敗或取消時，才重試一次。
-4. 如果仍然失敗，請依店舖政策切換付款方式。
+1. 核對 POS 付款記錄和付款終端結果。若仍在處理中，請等候。
+2. 如交易已完成但沒有收據，請[補印收據](../functions/reprint-receipt.md)。
+3. 只有在付款失敗或已取消、確認沒有扣款，而且店舖允許時，才可重試一次。 八達通專屬折扣須使用八達通付款。
+
+如付款結果不明，請停止操作。切勿重試、改用其他付款方式或另開新單。請經理[核對付款](../client/payment-errors-and-retry.md)。
 
 何時要交由經理／管理員處理：
 
 1. 付款結果不明確（有重複扣款風險）。
 2. 付款流程看起來卡住。
 
+<PosScreen file="client/cl-17-payment-failed-dialog.png" width={910} height={410} caption="即使畫面顯示失敗，重試前仍要核對是否已扣款。" />
+
 </details>
 
-<h3 id="modify-payment-is-blocked">修改付款被阻止</h3>
+### 修改付款被阻止 {/* #modify-payment-is-blocked */}
 
 <details>
  <summary>展開步驟</summary>
@@ -124,9 +129,11 @@ import PosScreen from '@site/src/components/PosScreen';
 1. 涉及金額影響，需要核准。
 2. 修改與退回流程都被阻止。
 
+<PosScreen file="client/cl-22-modify-payment-3rdparty-warning.png" width={930} height={350} caption="此提示表示只能更改付款方式的名稱。" />
+
 </details>
 
-<h3 id="split-merge-or-void-is-blocked">分拆、合併或作廢被阻止</h3>
+### 分拆、合併或作廢被阻止 {/* #split-merge-or-void-is-blocked */}
 
 <details>
  <summary>展開步驟</summary>
@@ -142,22 +149,22 @@ import PosScreen from '@site/src/components/PosScreen';
 
 </details>
 
-<h3 id="day-end-cannot-proceed">日結無法進行</h3>
+### 日結無法進行 {/* #day-end-cannot-proceed */}
 
 <details>
  <summary>展開步驟</summary>
 
-1. 重新檢查營業日期與時間。
-2. 確認沒有未完成或待處理的交易。
-3. 使用經理帳號再重試。
-4. 如果您看到 `Day-end has already been processed for the selected day`，不要再重試同一天。
-5. 改選其他日期，或先查看該日期的現有報表。
+1. 請經理核對營業時段，檢查未結訂單和結果不明的付款。
+2. 如沒有待日結的營業日或該日已完成日結，請查看原有報表。切勿為了列印而結算其他日期。
+3. 繼續前，先完成[經理日結檢查](../client/end-of-day.md)。
 
 何時要交由管理員處理：
 
 1. 營業日期看起來不正確。
 2. 日結驗證仍然被阻止。
 3. 成功日結後，所選日期的營收或報表輸出不一致。
+
+<PosScreen file="client/cl-24-day-end-dialog.png" width={980} height={660} caption="先核對左方待結時段，再決定是否需要使用右方的日期選擇器。" />
 
 </details>
 

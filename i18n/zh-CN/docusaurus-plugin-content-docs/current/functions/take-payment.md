@@ -25,12 +25,18 @@ import TabItem from '@theme/TabItem';
 2. 保持在 `金额` 页面。
 3. 选择付款方式。
 4. 输入金额，然后点按 `付款`。
+
+<PosScreen file="client/cl-13-checkout-payment-methods-more.png" width={940} height={710} caption="核对总额，在右侧选择付款方式。金额旁的铅笔可填写付款备注。" />
+
   </TabItem>
   <TabItem value="split-by-amount" label="按金额分单">
 1. 点按 `按金额分单`。
 2. 先输入第一笔部分付款。
 3. 再输入剩余金额。
 4. 点按 `付款`。
+
+<PosScreen file="client/cl-14-checkout-split-by-amount.png" width={940} height={710} caption="确认第一笔付款为 20，尚欠 22，再加入下一笔付款。" />
+
   </TabItem>
 </Tabs>
 
@@ -39,14 +45,12 @@ import TabItem from '@theme/TabItem';
 - `未付` 金额会正确减少
 - 各笔已付金额会按付款方式记录
 
-<PosScreen file="client/cl-13-checkout-payment-methods-more.png" width={940} height={710} caption="点按“更多”查看其他付款方式。点按已付金额旁的铅笔可输入付款备注。" />
-
-![结账按金额分单](/img/manual/en/client/cl-14-checkout-split-by-amount.png)
-
 ## 如果出现问题
 
 :::warning[付款失败]
-只有在状态明确显示失败或已取消时，才重试一次。
+如付款结果不明，请停止操作。切勿重试、改用其他付款方式或另开新单。请经理[核对付款](../client/payment-errors-and-retry.md)。
+
+只有在付款失败或已取消、确认没有扣款，而且店铺允许时，才可重试一次。
 :::
 
 ## 何时需要找经理／管理员

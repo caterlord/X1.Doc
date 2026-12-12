@@ -21,6 +21,8 @@ import PosScreen from '@site/src/components/PosScreen';
 
    <PosScreen file="functions/fn-reprint-receipt-select-completed-transaction.png" width={1190} height={370} caption="選擇訂單前，先核對交易編號和結帳時間。" />
 
+   <PosScreen file="client/cl-19-completed-order-actions.png" width={1100} height={580} caption="選擇交易後，使用右下方的收據按鈕補印。" />
+
 3. 在 `Completed order` 面板中，點選 `Reprint Receipt`。
 4. 等待收據列印。
 
@@ -28,8 +30,6 @@ import PosScreen from '@site/src/components/PosScreen';
 
 - 所選交易會列印新的收據副本
 - `Completed order` 面板上的動作按鈕包含 `Reprint Receipt`
-
-![已完成 訂單 actions](/img/manual/en/client/cl-19-completed-order-actions.png)
 
 ## 如發生問題
 

@@ -3,6 +3,8 @@ sidebar_position: 3
 title: 导航与模块
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 ## 左侧边栏模块
 
 门店终端使用以下侧边栏模块：
@@ -17,7 +19,7 @@ title: 导航与模块
 - `Settings`
 - `Info`
 
-![左侧边栏模块](/img/manual/en/getting-started/gs-08-left-sidebar-modules.png)
+<PosScreen file="getting-started/gs-12-register-navigation.png" width={1190} height={940} caption="左侧可切换功能，右上角的红色按钮可登出。" />
 
 ## 主要操作区域
 
@@ -41,4 +43,4 @@ title: 导航与模块
 - `Available`
 - `Occupied`
 
-![桌台页面概览](/img/manual/en/getting-started/gs-09-table-page-overview.png)
+<PosScreen file="client/cl-37-ordering-table-view-toggle-floorplan-tablelist.png" width={1080} height={580} caption="点击右下方圆形地图按钮切换餐台检视。" />

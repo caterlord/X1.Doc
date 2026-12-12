@@ -3,6 +3,8 @@ sidebar_position: 7
 title: 套用折扣
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -18,6 +20,8 @@ import TabItem from '@theme/TabItem';
 
 ## 步驟
 
+<PosScreen file="client/cl-58-adjustments-menu.png" width={1000} height={590} caption="開啟三點選單。前兩個按鈕可套用或取消折扣。" />
+
 <Tabs>
   <TabItem value="apply-discount" label="套用折扣">
 1. 在 `Ordering` 開啟目標訂單。
@@ -26,6 +30,9 @@ import TabItem from '@theme/TabItem';
 4. 如果 `Apply Discount` 在其他頁，按 `Previous` 或 `Next`。
 5. 從清單中選擇折扣。
 6. 確認套用折扣。
+
+<PosScreen file="client/cl-09-apply-discount-dialog.png" width={690} height={535} caption="選擇客人適用的折扣。各店舖的優惠可能不同。" />
+
   </TabItem>
   <TabItem value="cancel-discount" label="取消折扣">
 1. 在 `Ordering` 開啟目標訂單。
@@ -41,8 +48,6 @@ import TabItem from '@theme/TabItem';
 
 - 套用 `Apply Discount` 後，訂單會出現折扣行，總額會降低。
 - 取消 `Cancel Discount` 後，折扣行會移除，總額會回復。
-
-![Apply Discount dialog: choose a discount for this order](/img/manual/en/client/cl-09-apply-discount-dialog.png)
 
 ## 如果出現問題
 

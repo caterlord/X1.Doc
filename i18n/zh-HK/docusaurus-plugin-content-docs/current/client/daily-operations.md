@@ -3,71 +3,42 @@ sidebar_position: 2
 title: 每日營運 SOP
 ---
 
-import Tabs from '@theme/Tabs';
-import TabItem from '@theme/TabItem';
+import PosScreen from '@site/src/components/PosScreen';
 
-:::info[適用對象]
-執行每日門店營運的收銀員和更班經理。
-:::
+適用於收銀員和當班經理。請在[已啟用](../getting-started/first-time-initialization.md)的收銀機使用此清單。新員工可先看[第一筆交易範例](../getting-started/quick-start-15-mins.md)。
 
-## 開始前
+## 開店檢查
 
-- 終端已連線
-- 員工帳戶可用
-- 印表機已準備好
+1. 核對店名和營業日期。如有錯誤，先停止操作，請經理檢查[營業時段](../hq/store-settings/workday-schedule.md)和收銀機所屬門店。
+2. [按需要打卡，再用自己的 PIN 登入](./start-shift.md)。
+3. 查看[裝置警示](./devices.md)。試印後確認是哪台印表機出紙，並檢查準備使用的付款終端。
+4. 開啟 `點餐`。核對餐檯或訂單類型，再找一件熟悉的商品確認價格。缺少商品時先向經理反映。
 
-## SOP 清單
+**開始接單前**，確認員工能找到正確菜單並使用所需設備。無需建立真實交易來測試收銀機。
 
-<Tabs>
-  <TabItem value="opening" label="開店">
-1. 登入並 `Clock In`（如果已啟用）。
-2. 開啟 `Devices` 並執行 `Test Print`。
-3. 確認店舖名稱和營業日期 / 時間。
-4. 開啟 `Ordering` 並確認桌台畫面有正常載入。
-5. 先開啟一次結賬，確認付款方式可用。
-  </TabItem>
-  <TabItem value="during-shift" label="營運中">
-1. 在確認品項後，盡快送出訂單。
-2. 看到印表機 / 網絡警示後，重新檢查裝置狀態。
-3. 只有在顧客要求時才使用分單付款模式。
-4. 如政策要求稽核記錄，請加入備註。
-5. 每個付款事件只指定一位負責人處理。
-  </TabItem>
-  <TabItem value="handover" label="交接">
-1. 在交接終端停止建立新訂單。
-2. 完成或明確交接進行中的結賬。
-3. 確認待處理的作廢 / 退回項目已獲經理批准。
-4. 連同交易 ID 一起交接未解決事件。
-  </TabItem>
-  <TabItem value="closing" label="關店">
-1. 處理所有進行中訂單和待處理付款。
-2. 確認沒有收銀員卡在結賬處理中。
-3. 完成代收 / 代支紀錄。
-4. 確認經理已準備好執行日結。
-5. 執行日結並確認完成。
-  </TabItem>
-</Tabs>
+<PosScreen file="client/cl-52-devices-alert-badges.png" width={1160} height={940} caption="紅色標記表示有設備需要處理。營業前先開啟有標記的分頁。" />
 
-## 什麼算是好的營運
+## 營業期間
 
-- 班次開始時沒有被卡住的印表機 / 付款問題
-- 每宗事件都有清楚負責人
-- 日結前沒有未完成結賬
+- [接受訂單](./sales-flow.md)，送單前向顧客覆述特別要求。
+- 核對編號和時間，再[跟進取餐訂單](./online-orders.md)或[查看訂位](./reservations.md)。
+- 商品用完時[更新供應狀態](./inventory.md)。先確認是全部售罄還是只剩少量。
+- [收取款項](./checkout-and-payments.md)。如結果不明，指定一人[核對付款](./payment-errors-and-retry.md)，並通知其他收銀員暫停處理該訂單。
 
-## 如果出現問題
+## 交班時保留營業日
 
-:::warning[付款狀態不清楚]
-停止重複重試，立即交由經理處理。
-:::
+1. 暫停在本機建立新交易，等待處理中的付款結束。
+2. 與接班同事開啟 `訂單總覽` → `未結賬`。逐一核對未完成訂單的餐檯或取餐資料，確認由誰跟進。
 
-:::warning[裝置仍然不可用]
-先做一次基本檢查，然後交由經理處理，不要重複嘗試。
-:::
+   <PosScreen file="client/cl-26-orders-overview-tabs-list.png" width={1150} height={540} caption="交接未結訂單前，核對餐檯、交易編號和總額。" />
 
-## 何時需要找經理／管理員
+3. 交代待授權事項、印表機問題和仍在核對的付款。記下下一步和負責人。
+4. 確認本機沒有處理中的結帳後[登出](../getting-started/access-and-navigation.md)。接班同事須用自己的 PIN 登入。
 
-- 需要更改 `POS Code` 或其他關鍵設定
-- 退款 / 作廢需要批准
-- 日結警告 / 驗證阻止關店
+**交班範例** — A02，交易 1042，18:10，金額 42。付款終端已批准，POS 結果未明。由 Sam 跟進，請勿再次收款。
 
-參考：`client/end-of-day`、`reference/troubleshooting`
+## 結束營業日
+
+**僅限經理。** 核對同一營業日的付款、[錢箱收支](../functions/pay-in-pay-out.md)和[報表](./reports.md)。查清差額後才[執行日結](./end-of-day.md)。若下一班繼續營業，完成交班即可。
+
+[按問題查找解決方法](../reference/troubleshooting.md) · [POS 畫面指南](./overview.md)
