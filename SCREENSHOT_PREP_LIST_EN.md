@@ -140,3 +140,5 @@ Use these subfolders:
 Insights overview refresh: capture `Load leading item` before loading its optional summary, then the populated summary after selection.
 
 - `mcp-gemini-connect.png` — Capture the Gemini custom connector form with the public Gemini URL and both credential fields blank. Crop personal account details. Used by the Connect an AI Assistant page in all locales.
+- `mcp-gemini-x1-consent.png` — Capture the X1-branded Gemini consent screen showing requested permissions, the Language menu, and the Continue to X1 sign-in button.
+- `mcp-gemini-save-app.png` — Capture Gemini’s Save your custom app dialog with X1 HQ in the name field. Crop account information and chat history.
