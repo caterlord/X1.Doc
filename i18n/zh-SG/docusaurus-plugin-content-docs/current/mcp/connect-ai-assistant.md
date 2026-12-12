@@ -13,8 +13,23 @@ title: 连接 AI 助理
 
 - 使用支持远程 HTTPS MCP 服务器的 AI 客户端。
 - 准备有正确品牌和门店权限的 X1 账号。
-- 使用 MCP 服务器地址 `https://mcp.posx1.ai/mcp`。
+- Gemini 使用 `https://mcp.posx1.ai/gemini/mcp`。其他客户端使用 `https://mcp.posx1.ai/mcp`。
 - 不要使用 `https://mcp.posx1.ai/mcp/openapi.json`。X1 MCP 是远程 MCP 服务器，不是 Custom GPT Actions OpenAPI 端点。
+
+## 从 Gemini 连接
+
+请在电脑上使用 Gemini 网页版，并准备可添加自定义连接器的 Google 账号和 X1 HQ 登录信息。
+
+1. 打开 [Gemini Connectors](https://gemini.google.com/customize/connectors)。
+2. 选择 `+ Custom`。
+3. 在 `MCP Server URL` 输入 `https://mcp.posx1.ai/gemini/mcp`。`Additional settings` 下的 `Client ID` 和 `Client secret` 请留空。
+4. 选择 `Next`，查看 Google 显示的授权内容。
+5. 在 X1 页面选择 `Continue to X1 sign-in`，使用 HQ 账号登录并授权。
+6. 打开新的 Gemini 对话，输入 `@` 并选择 X1 连接器。试问“列出五项 HQ 工作流程，并加载菜单操作指南。”
+
+试用预览时，请提供门店、菜单项和建议价格，并要求显示预览编号。预览会显示建议变更，当前价格保持原值。如果 Gemini 返回网址输入页面，请确认网址以 `/gemini/mcp` 结尾。如果没有 `+ Custom`，请查看 [Google 自定义应用使用条件](https://support.google.com/gemini/answer/17209137)。
+
+{/* Screenshot pending: mcp-gemini-connect.png */}
 
 ## 从 ChatGPT 连接
 
@@ -74,7 +89,7 @@ https://mcp.posx1.ai/mcp
 
 ## 如出现问题
 
-- 确认地址完全是 `https://mcp.posx1.ai/mcp`。
+- Gemini 使用 `https://mcp.posx1.ai/gemini/mcp`。其他客户端使用 `https://mcp.posx1.ai/mcp`。
 - 确认 AI 客户端支持远程 MCP 服务器。
 - 如授权失败，请登出后重新登录。
 - 尝试更改前，先要求助理列出可访问品牌和门店。

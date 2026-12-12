@@ -13,8 +13,23 @@ Admins who are setting up ChatGPT, Cursor, Claude, or another MCP-capable AI cli
 
 - Use an AI client that supports remote MCP servers over HTTPS.
 - Have an X1 account with the correct brand and shop permissions.
-- Use the MCP server URL `https://mcp.posx1.ai/mcp`.
+- For Gemini, use `https://mcp.posx1.ai/gemini/mcp`. For other clients, use `https://mcp.posx1.ai/mcp`.
 - Do not use `https://mcp.posx1.ai/mcp/openapi.json`. X1 MCP is a remote MCP server, not a Custom GPT Actions OpenAPI endpoint.
+
+## Connect from Gemini
+
+Use the Gemini web app with a Google account that can add custom connectors. You will also need your X1 HQ sign-in.
+
+1. Open [Gemini Connectors](https://gemini.google.com/customize/connectors) on your computer.
+2. Select `+ Custom`.
+3. Enter `https://mcp.posx1.ai/gemini/mcp` in `MCP Server URL`. Leave `Client ID` and `Client secret` blank under `Additional settings`.
+4. Select `Next` and review Google's consent screens.
+5. Select `Continue to X1 sign-in` on the X1 page and authorize access with your HQ account.
+6. Open a new Gemini chat, type `@`, and select the X1 connector. Ask “List the five HQ workflow skills and load the menu operations guide.”
+
+To try a preview, name your shop, item and proposed price. Ask for the preview ID. The preview shows the proposed change and leaves the live menu price in place. If Gemini returns to the URL form, check that the address ends in `/gemini/mcp`. If `+ Custom` is missing, check [Google's custom app requirements](https://support.google.com/gemini/answer/17209137).
+
+{/* Screenshot pending: mcp-gemini-connect.png */}
 
 ## Connect from ChatGPT
 
@@ -74,7 +89,7 @@ After connection, the assistant should be able to:
 
 ## If something goes wrong
 
-- Confirm the URL is exactly `https://mcp.posx1.ai/mcp`.
+- For Gemini, use `https://mcp.posx1.ai/gemini/mcp`. For other clients, use `https://mcp.posx1.ai/mcp`.
 - Confirm your AI client supports remote MCP servers.
 - Sign out and sign in again if authorization fails.
 - Ask the assistant to list accessible brands and shops before attempting changes.
