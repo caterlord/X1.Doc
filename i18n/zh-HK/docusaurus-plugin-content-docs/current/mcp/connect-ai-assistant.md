@@ -23,13 +23,18 @@ title: 連接 AI 助理
 1. 開啟 [Gemini Connectors](https://gemini.google.com/customize/connectors)。
 2. 選擇 `+ Custom`。
 3. 在 `MCP Server URL` 輸入 `https://mcp.posx1.ai/gemini/mcp`。`Additional settings` 內的 `Client ID` 和 `Client secret` 請留空。
-4. 選擇 `Next`，閱讀 Google 顯示的授權內容。
-5. 在 X1 頁面選擇 `Continue to X1 sign-in`，使用你的 HQ 帳戶登入並授權。
-6. 開啟新的 Gemini 對話，輸入 `@` 並選擇 X1 連接器。試問「列出五項 HQ 工作流程，並載入餐牌操作指南。」
+4. 選擇 `Next`。
+5. 閱讀 Google 顯示的授權內容。同意後，勾選確認方格，選擇 `Connect`，再按提示選擇 `Agree and continue`。
+6. 在「將 Gemini 連接至 X1 HQ」畫面查看要求的權限。如需切換語言，請使用「語言」選單。
+7. 選擇「繼續登入 X1」。用你的 X1 HQ 帳戶登入，並在 X1 授權畫面允許存取。
+8. 返回 Gemini 的 `Save your custom app` 畫面後，確認名稱為 `X1 HQ`。選擇 `Connect` 前可修改名稱。
+9. 開啟新的 Gemini 對話，輸入 `@`，然後選擇 `X1 HQ`。試問「列出五項 HQ 工作流程，並載入餐牌操作指南。」
 
 試用預覽時，請提供分店、項目和建議價格，並要求顯示預覽編號。預覽會顯示建議變更，現行價格會維持原值。如果 Gemini 返回網址輸入畫面，請確認網址以 `/gemini/mcp` 結尾。如果沒有 `+ Custom`，請查閱 [Google 自訂應用程式使用條件](https://support.google.com/gemini/answer/17209137)。
 
 {/* Screenshot pending: mcp-gemini-connect.png */}
+{/* Screenshot pending: mcp-gemini-x1-consent.png */}
+{/* Screenshot pending: mcp-gemini-save-app.png */}
 
 ## 從 ChatGPT 連接
 

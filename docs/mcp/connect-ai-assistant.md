@@ -23,13 +23,18 @@ Use the Gemini web app with a Google account that can add custom connectors. You
 1. Open [Gemini Connectors](https://gemini.google.com/customize/connectors) on your computer.
 2. Select `+ Custom`.
 3. Enter `https://mcp.posx1.ai/gemini/mcp` in `MCP Server URL`. Leave `Client ID` and `Client secret` blank under `Additional settings`.
-4. Select `Next` and review Google's consent screens.
-5. Select `Continue to X1 sign-in` on the X1 page and authorize access with your HQ account.
-6. Open a new Gemini chat, type `@`, and select the X1 connector. Ask “List the five HQ workflow skills and load the menu operations guide.”
+4. Select `Next`.
+5. Review Google's consent screens. If you agree, tick the acknowledgement, select `Connect`, and then select `Agree and continue` when prompted.
+6. Review the requested permissions on `Connect Gemini to X1 HQ`. Use `Language` to switch languages if needed.
+7. Select `Continue to X1 sign-in`. Sign in with your X1 HQ account and select `Allow` on the X1 authorization screen.
+8. On `Save your custom app` in Gemini, check that the name is `X1 HQ`. You can edit the name before selecting `Connect`.
+9. Open a new Gemini chat, type `@`, and select `X1 HQ`. Ask “List the five HQ workflow skills and load the menu operations guide.”
 
 To try a preview, name your shop, item and proposed price. Ask for the preview ID. The preview shows the proposed change and leaves the live menu price in place. If Gemini returns to the URL form, check that the address ends in `/gemini/mcp`. If `+ Custom` is missing, check [Google's custom app requirements](https://support.google.com/gemini/answer/17209137).
 
 {/* Screenshot pending: mcp-gemini-connect.png */}
+{/* Screenshot pending: mcp-gemini-x1-consent.png */}
+{/* Screenshot pending: mcp-gemini-save-app.png */}
 
 ## Connect from ChatGPT
 
