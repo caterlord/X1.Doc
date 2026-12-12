@@ -38,7 +38,7 @@ Use this on a staff terminal to make long item names easier to read or fit more 
 <PosScreen file="client/cl-57-ordering-layout-editor.png" width={1440} height={780} caption="Each slider step changes the grid by one column or row. Here the Items section fits six buttons across and four rows." />
 
 7. Check the POS code on the save button.
-8. Tap the button for this terminal, for example `Save for POS01`. The status changes to `Customized`. This saves the layout separately from other settings.
+8. Tap the button for this terminal, for example `Save for POS01`. The status changes to `Customized`. X1 backs up the previous terminal settings and saves the layout to the cloud. Other unsaved edits stay pending.
 9. Open `Ordering` and check that staff can read and tap the buttons comfortably.
 
 Use `Undo` to reverse one adjustment or `Cancel` to keep the saved layout. To restore automatic sizing, tap `Reset to auto` and save for this terminal. If you cannot open `Settings`, ask a manager with settings access.
@@ -172,6 +172,8 @@ Use this option when customers pay before they finish using the table.
 If `Rounding Method` is `Round to Nearest 5 cents`, `Decimal Places` is hidden.
 
 ## Restore settings from backup
+
+Restoring a backup replaces all terminal settings, including the ordering layout. Backups without a layout use `Automatic`. On a replacement terminal, use the same account, shop and POS code to load the latest saved layout.
 
 1. Tap `Settings`.
 2. Tap `Restore` in the bottom action bar.
