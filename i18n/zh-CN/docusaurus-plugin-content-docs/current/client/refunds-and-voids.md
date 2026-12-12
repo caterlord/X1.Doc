@@ -3,6 +3,8 @@ sidebar_position: 6
 title: 退款与作废
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -52,7 +54,7 @@ import TabItem from '@theme/TabItem';
 如果门店制度要求真正的逆转，请使用 `退回` 流程。
 :::
 
-> 截图占位符 `cl-22-modify-payment-3rdparty-warning.png` 仍在处理中。
+<PosScreen file="client/cl-22-modify-payment-3rdparty-warning.png" width={930} height={350} caption="此提示表示只能更改付款方式的名称。" />
 
 ## 要做 / 不要做
 

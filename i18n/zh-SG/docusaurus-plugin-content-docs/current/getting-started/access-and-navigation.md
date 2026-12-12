@@ -3,6 +3,8 @@ sidebar_position: 1
 title: 访问与导航
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 ## 目标
 
 帮助第一次使用的人登录系统，并了解基本导航。
@@ -20,6 +22,8 @@ title: 访问与导航
 2. 输入你的登录资料。
 3. 如果系统提示，选择分店／店铺。
 4. 确认终端状态显示为联机。
+
+<PosScreen file="getting-started/gs-10-login-quick-language-switch.png" width={1050} height={745} caption="输入 PIN 前，可用右上角的语言按钮切换语言。" />
 
 ## 进入 HQ
 

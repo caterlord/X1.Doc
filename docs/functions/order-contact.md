@@ -2,6 +2,8 @@
 title: Order Contact
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[Who this is for]
 Cashiers and shift managers who need to save customer contact details on a takeaway order.
 :::
@@ -17,9 +19,15 @@ Cashiers and shift managers who need to save customer contact details on a takea
 1. Open the target takeaway order in `Ordering`.
 2. Tap the function menu (three dots).
 3. In `Select Function`, tap `Order Contact`.
+
+   <PosScreen file="client/cl-42-select-function-second-page.png" width={999} height={600} caption="On the next page, choose the function you need or go back with the left arrow." />
+
 4. If `Order Contact` is on another page, tap `Previous` or `Next`.
 5. Enter the customer name in `Name` if needed.
 6. Enter the customer phone number in `Phone` if needed.
+
+   <PosScreen file="functions/fn-order-contact-dialog.png" width={720} height={580} caption="Check the name and phone number before confirming." />
+
 7. Tap `Confirm`.
 8. Check the saved contact appears under the order header.
 
@@ -29,10 +37,7 @@ Cashiers and shift managers who need to save customer contact details on a takea
 - The saved contact appears on the takeaway order screen after you confirm.
 - Receipt and kitchen printouts can include this contact when store print settings allow it.
 
-![Order function menu](/img/manual/en/client/cl-08-order-function-menu.png)
-
-> Screenshot pending: `fn-order-contact-function-menu.png`
-> Screenshot pending: `fn-order-contact-dialog-result.png`
+<PosScreen file="functions/fn-order-contact-saved.png" width={440} height={525} caption="Check the saved contact details above the order remark." />
 
 ## If something goes wrong
 

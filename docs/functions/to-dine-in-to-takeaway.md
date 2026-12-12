@@ -2,6 +2,8 @@
 title: To Dine-In or To Takeaway
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[Who this is for]
 Cashiers and shift managers who need to switch an order type between dine-in and takeaway.
 :::
@@ -17,6 +19,9 @@ Cashiers and shift managers who need to switch an order type between dine-in and
 
 1. Tap function menu (three dots).
 2. In `Select Function`, tap `To Dine-In` or `To Takeaway` based on the current order type.
+
+   <PosScreen file="client/cl-42-select-function-dialog-pagination.png" width={1000} height={600} caption="Use Next to see more functions when the one you need is missing." />
+
 3. If the switch option is on another page, tap `Previous` or `Next`.
 4. Check that the order type changes on the screen.
 5. Tap `Send` to save the updated order.
@@ -27,8 +32,8 @@ Cashiers and shift managers who need to switch an order type between dine-in and
 if you switched to dine-in, you will next see `To Takeaway`;
 if you switched to takeaway, you will next see `To Dine-In`.
 - The order stays open so you can continue service.
-- Screenshot pending: `fn-switch-order-type-function-menu.png`
-- Screenshot pending: `fn-switch-order-type-result.png`
+
+<PosScreen file="functions/fn-switch-order-type-result.png" width={440} height={525} caption="Check the red takeaway label before sending the order." />
 
 ## If something goes wrong
 

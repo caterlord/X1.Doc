@@ -3,6 +3,8 @@ sidebar_position: 5
 title: 退款与作废
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 ## 定义
 
 - **Void**：在交易完成前取消部分或全部交易。
@@ -27,6 +29,8 @@ title: 退款与作废
 
 - 超过设定门槛时，要求经理批准。
 - 记录原因代码，方便稽核与报表。
+
+<PosScreen file="client/cl-22-modify-payment-3rdparty-warning.png" width={930} height={350} caption="此提示表示只能更改付款方式的名称。" />
 
 ## 维护备注
 

@@ -2,6 +2,8 @@
 title: Manage Printers
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -24,6 +26,8 @@ Manager or authorized staff managing printer setup and maintenance in `Devices` 
 4. Select the printer row (or tap `Add Printer`).
 5. Run the required action (`Info`, `Test Print`, edit, remove, or spooler).
 6. Verify status before returning to operations.
+
+<PosScreen file="functions/fn-printer-status-badges.png" width={1040} height={425} caption="Kitchen 01 still needs local setup. Receipt 01 has a failed print job." />
 
 ## Tasks
 
@@ -86,10 +90,18 @@ What to verify:
 2. Turn `Show advanced settings` on when you need output adjustments.
 3. For receipt printers, set `Print Scale (%)`, `Header extra line feed`, or `Footer extra line feed` only when the test output needs adjustment. New printers start with `Footer extra line feed` at 0.
 4. For `TSPL label (203 dpi)`, adjust `Label X offset (dots)` or `Label Y offset (dots)` if the printed image is off-center. Positive values move right or down; negative values move left or up. The line-feed controls are hidden for label printers.
+
+   <PosScreen file="functions/fn-printer-label-offset-settings.png" width={940} height={760} caption="Check the TSPL driver and adjust the horizontal or vertical offset if needed." />
+
 5. If `Printer Type` is `Dot Matrix`, set `Dot matrix density` and `Dot matrix color`.
+
+   <PosScreen file="functions/fn-printer-dot-matrix-advanced-settings.png" width={940} height={760} caption="Choose the dot matrix printer type to see density and colour controls." />
+
 6. Tap `Save`, then run `Test Print` to check the placement. Content moved beyond the label edge is clipped.
 7. To remove, tap delete icon.
 8. Confirm removal prompt.
+
+   <PosScreen file="functions/fn-printer-remove-confirm-dialog.png" width={930} height={350} caption="Check the printer name before confirming removal." />
 
 What to verify:
 
@@ -98,13 +110,13 @@ What to verify:
 - `Color (red / black)` sends red content to the red ribbon; `Black only` prints all content in black
 - Removed printer disappears from list
 
-> Screenshot pending: `functions/fn-printer-remove-confirm-dialog.png`
-> Screenshot pending: `functions/fn-printer-dot-matrix-advanced-settings.png`
-> Screenshot pending: `functions/fn-printer-label-offset-settings.png`
-  </TabItem>
+</TabItem>
   <TabItem value="spooler" label="Manage Printer Spooler">
 1. Tap `Manage Spooler` on target printer row.
 2. Review tabs: `Queue`, `History`, `Needs attention`.
+
+   <PosScreen file="functions/fn-printer-spooler-manager-dialog.png" width={1080} height={720} caption="Check the printer name at the top before reviewing queued jobs." />
+
 3. Select the job thumbnail to use `Open print preview`. In the preview, pinch or scroll to zoom and drag to pan, then tap `Close`.
 4. Select the row info button when you need to inspect a job. The details can show `Status`, `Driver`, `Delivery`, `Retry source`, `Attempts`, `Vendor job ID`, `Next retry`, and `Printer message`.
 5. Use required actions:
@@ -129,9 +141,10 @@ What to verify:
 - Removing jobs from `Needs attention` cancels them and keeps them in `History`
 - The failed-job badge on the printer row clears after the `Needs attention` queue is empty
 
-> Screenshot pending: `functions/fn-printer-spooler-manager-dialog.png`
-> Screenshot pending: `functions/fn-printer-spooler-preview-dialog.png`
-> Screenshot pending: `functions/fn-printer-spooler-needs-attention-actions.png`
+<PosScreen file="functions/fn-printer-spooler-preview-dialog.png" width={950} height={760} caption="Inspect the output in the preview before printing another copy." />
+
+<PosScreen file="functions/fn-printer-spooler-needs-attention-actions.png" width={1080} height={730} caption="If the outcome is unknown, check the printer before retrying to avoid a duplicate." />
+
   </TabItem>
 </Tabs>
 

@@ -3,6 +3,8 @@ sidebar_position: 9
 title: 八达通结算
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::danger[Manager only]
 只有在门市准备好核对 Octopus V3 总额时，才执行 `八达通结算`。
 :::
@@ -19,6 +21,9 @@ title: 八达通结算
 1. 在 `点餐` 打开一张订单。
 2. 点按三个点的功能按钮。
 3. 在 `选择功能` 中点按 `八达通结算`。
+
+   <PosScreen file="client/cl-42-select-function-second-page.png" width={999} height={600} caption="在下一页选择所需功能，或点按向左箭头返回。" />
+
 4. 等待 POS 向 Octopus V3 Reader 发送结算请求。
 5. 查看 `八达通结算成功` 信息。
 6. 确认结算总额后，再继续正常营业。
@@ -28,8 +33,7 @@ title: 八达通结算
 - 只有在启用 Octopus V3 付款且读卡器可用时，才会显示 `八达通结算`。
 - 结算成功后，POS 会显示 `扣款数量`、`扣款总额`、`充值数量`、`充值总额` 与结算文件名。
 
-> 待补截图：`functions/fn-octopus-settlement-function-menu.png`
-> 待补截图：`functions/fn-octopus-settlement-success.png`
+<PosScreen file="functions/fn-octopus-settlement-success.png" width={920} height={490} caption="关闭前，核对扣款及增值的笔数和总额。" />
 
 ## 如果出现问题
 

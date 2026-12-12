@@ -2,6 +2,8 @@
 title: 订位
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[适用对象]
 在 POS 处理餐桌订位的经理和已授权前场员工。
 :::
@@ -27,7 +29,7 @@ title: 订位
 - 点按 `取消` 取消订位
 - 点按 `刷新` 从云端获取最新订位
 
-截图待补：`static/img/manual/en/client/cl-53-reservations-board.png`
+<PosScreen file="client/cl-53-reservations-board.png" width={1240} height={595} caption="核对订位时间和人数。可用操作会随订位状态改变。" />
 
 ## 主要画面
 

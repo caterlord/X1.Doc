@@ -3,6 +3,8 @@ sidebar_position: 6
 title: Refunds and Voids
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -52,7 +54,7 @@ Some third-party linked payments cannot be fully modified.
 Use `Return` flow when store policy requires a true reversal.
 :::
 
-> Screenshot pending: `cl-22-modify-payment-3rdparty-warning.png`
+<PosScreen file="client/cl-22-modify-payment-3rdparty-warning.png" width={930} height={350} caption="This warning limits changes to the payment method name." />
 
 ## Do and don't
 

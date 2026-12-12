@@ -3,9 +3,13 @@ sidebar_position: 4
 title: 付款错误与重试
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 ## 目标
 
 安全处理付款失败，避免重复扣款。
+
+<PosScreen file="client/cl-17-payment-failed-dialog.png" width={910} height={410} caption="八达通付款失败。继续前先核对顾客是否已被扣款。" />
 
 ## 标准重试流程
 
@@ -14,6 +18,8 @@ title: 付款错误与重试
 3. 以同一种方式重试一次。
 4. 如果还是失败，改用其他付款方式。
 5. 完成销售并确认收据编号。
+
+<PosScreen file="client/cl-18-payment-retry-state.png" width={910} height={410} caption="确认未扣款后，才可点按“重试”。" />
 
 ## 操作规则
 

@@ -2,6 +2,8 @@
 title: 設定
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -31,6 +33,8 @@ import TabItem from '@theme/TabItem';
 如果某個品項其中一個來源是空白，POS 會改用另一個可用名稱。
 :::
 
+<PosScreen file="client/cl-40-settings-language-configuration-grid.png" width={1240} height={460} caption="逐行設定各語言使用的商品名稱，以及登入時可切換的語言。" />
+
 ## 主要分區
 
 <Tabs>
@@ -39,6 +43,9 @@ import TabItem from '@theme/TabItem';
   </TabItem>
   <TabItem value="operation" label="Operation">
 包含 `Terminal` 模式，以及訂單／付款行為切換與服務流程控制。
+
+<PosScreen file="client/cl-50-settings-operation-clearing-local-transaction-retention.png" width={1240} height={565} caption="儲存前先核對本機交易保留天數。日後增加天數無法還原已刪除的本機紀錄。" />
+
   </TabItem>
   <TabItem value="system" label="系統">
 包含 `Number` 控制，例如 `Rounding Method`、`Decimal Places` 與 `僅現金四捨五入`。
@@ -79,6 +86,8 @@ import TabItem from '@theme/TabItem';
 
 ## 切換終端模式
 
+<PosScreen file="client/cl-46-settings-operation-terminal-mode.png" width={1240} height={565} caption="核對終端模式及「付款後保留餐檯」的設定。" />
+
 <Tabs>
   <TabItem value="restaurant" label="Restaurant">
 1. 點選 `Settings` -> `Operation`。
@@ -100,6 +109,9 @@ import TabItem from '@theme/TabItem';
 7. 如果您希望 POS 自動輪換新快速訂單的桌號，請開啟 `Enable Dine In Auto Assign Table Code` 與 `Enable Takeaway Auto Assign Table Code`。
 8. 點選 `Save`。
 9. 返回 `Ordering`，確認 POS 會直接開啟新訂單，而不是先要求員工挑選桌台。
+
+<PosScreen file="client/cl-47-settings-general-order-mode-toggles.png" width={1240} height={690} caption="核對收銀機代碼，以及堂食和外賣各自的設定。" />
+
   </TabItem>
 </Tabs>
 
@@ -126,9 +138,7 @@ import TabItem from '@theme/TabItem';
 
 只有訂單餘額已完全結清時，才可使用 `釋放餐檯`。如果全額付款後應立即釋放餐檯，請關閉此設定。
 
-:::note[截圖待補]
-需要檔案：`client/cl-54-settings-keep-table-active-after-payment.png`
-:::
+<PosScreen file="client/cl-54-settings-keep-table-active-after-payment.png" width={1120} height={655} caption="顧客離座後，點按總額下方的「釋放餐檯」。" />
 
 ## 常見四捨五入任務
 
@@ -176,6 +186,8 @@ import TabItem from '@theme/TabItem';
 
 目前的範本字型設定包含 `收據 / 清單 / 發票`、`廚房單`、`標籤`、`取餐單`、`部門單`、`點單號單`、`ODO QR Code 單據`、`八達通增值單` 和 `入賬 / 出賬單`。
 
+<PosScreen file="client/cl-53-settings-template-font-profiles.png" width={1240} height={950} caption="先選擇單據，再對照即時預覽調整字體大小。" />
+
 ## 設定標籤紙尺寸與自動換行
 
 僅限管理員。請先準備標籤紙尺寸與印表機的網路位址。
@@ -184,18 +196,22 @@ import TabItem from '@theme/TabItem';
 2. 將 `模板` 設為 `標籤`。
 3. 按照標籤紙設定 `紙張寬度（毫米）` 和 `紙張高度（毫米）`。新設定預設為 40 × 30 毫米；既有設定保留已儲存的寬度。
 4. 將 `標籤間距（毫米）` 設為兩張標籤之間的空隙。預設為 3 毫米；連續紙請設為 0。
+
+   <PosScreen file="client/cl-51-settings-template-label-adaptive-text-size.png" width={1240} height={950} caption="核對標籤紙是否為 40 × 30 毫米、間距是否為 3 毫米，再預覽文字換行效果。" />
+
 5. 點選 `儲存`。
 6. 開啟 `裝置`，編輯網路標籤印表機。
 7. TSC DA210 或相容的 203 dpi TSPL/TSPL2 印表機請選擇 `TSPL 標籤（203 dpi）`，確認 IP 位址與連接埠後儲存。
+
+   <PosScreen file="functions/fn-printer-label-offset-settings.png" width={940} height={760} caption="核對 TSPL 驅動程式，按需要調整水平或垂直偏移。" />
+
 8. 使用 `測試列印`，印出一張帶邊框的標籤。確認邊框位於紙張內，下一張標籤從間隙後開始。
 
 文字會按紙張寬度自動換行，每個品項的紙張尺寸保持一致。如果文字超出高度，請在同一模板中開啟 `啟用自適應文字大小` 並儲存。系統會先換行，再視高度縮小文字。如果仍有內容被裁切，請使用較大的標籤或減小本文字體。
 
 此驅動程式使用網路列印連線，也可搭配相容的網路列印伺服器。不支援 300 dpi 印表機或直接 USB／藍牙連線。如果標籤跳紙或位置偏移，請確認紙張尺寸與間距，再請管理員校準印表機的間隙感應器。預覽不能確認實際對位。
 
-:::note[Screenshot pending]
-Needed file: `client/cl-label-paper-size-and-tspl.png`
-:::
+<PosScreen file="client/cl-label-paper-size-and-tspl.png" width={320} height={240} caption="對照測試樣張，確認四邊框線都印在同一張標籤內。" />
 
 ## 常見自動重印標籤設定
 
@@ -216,6 +232,8 @@ Needed file: `client/cl-label-paper-size-and-tspl.png`
 5. 完成一筆正常結帳，確認收據列印行為符合店舖政策。
 
 `自動列印收據` 只控制收據是否自動列印。如果付款方式已設定為開錢箱，即使 `自動列印收據` 關閉，結帳後錢箱仍會打開。
+
+<PosScreen file="client/cl-48-settings-print-auto-print-receipt.png" width={1240} height={950} caption="核對是否自動列印收據，以及收據是否顯示訂單聯絡資料。" />
 
 ## 自動列印完整收據複本
 
@@ -248,6 +266,8 @@ Needed file: `client/cl-label-paper-size-and-tspl.png`
 如果您需要調整這一段的收據字體大小，請開啟 `Template` 並檢查收據字型設定中的 `Customer Contact` 列。
 :::
 
+<PosScreen file="client/cl-45-settings-print-order-contact-toggles.png" width={1240} height={950} caption="廚房輸出和收據的聯絡資料開關需分別設定。" />
+
 ## 常見日結報表區塊任務
 
 1. 點選 `Settings` -> `Report`。
@@ -261,6 +281,8 @@ Needed file: `client/cl-label-paper-size-and-tspl.png`
 :::note
 只有在對應的父區塊保持開啟時，進階區塊切換才會生效。
 :::
+
+<PosScreen file="client/cl-49-settings-report-day-end-sections.png" width={1240} height={565} caption="核對日結時的列印份數和報表內容。" />
 
 ## 整合與渠道顯示行為
 
@@ -278,8 +300,6 @@ Needed file: `client/cl-label-paper-size-and-tspl.png`
 
 ## 你應該看到什麼
 
-![Settings General with Language and POS Code](/img/manual/en/client/cl-05-settings-general-language-poscode.png)
-
 - `Language Configuration` 表格，包含 `Item Mapping` 與 `Login Quick Switch`
 - `Operation` -> `Terminal` 包含 `Mode`，以及 `Restaurant` 與 `Quick Order`
 - `操作` -> `餐檯` 包含 `付款後保留餐檯`
@@ -294,30 +314,6 @@ Needed file: `client/cl-label-paper-size-and-tspl.png`
 - `列印` -> `模板` 包含 `自動重印時顯示「自動重印」標籤`
 - `Report` 包含 `Print Qty`、`Daily Report Sections` 與 `Show advanced sections`
 - `Restore` 操作位於設定頁底部
-
-:::note[截圖待補]
-需要檔案：`client/cl-40-settings-language-configuration-grid.png`
-:::
-
-:::note[截圖待補]
-需要檔案：`client/cl-45-settings-print-order-contact-toggles.png`
-:::
-
-:::note[截圖待補]
-需要檔案：`client/cl-46-settings-operation-terminal-mode.png`、`client/cl-47-settings-general-order-mode-toggles.png`
-:::
-
-:::note[截圖待補]
-需要檔案：`client/cl-48-settings-print-auto-print-receipt.png`、`client/cl-49-settings-report-day-end-sections.png`
-:::
-
-:::note[截圖待補]
-需要檔案：`client/cl-51-settings-template-label-adaptive-text-size.png`
-:::
-
-:::note[截圖待補]
-需要檔案：`client/cl-53-settings-template-font-profiles.png`
-:::
 
 ## 如發生問題
 

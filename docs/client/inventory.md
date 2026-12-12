@@ -2,6 +2,8 @@
 title: Inventory
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -24,9 +26,15 @@ Use `Inventory` to manage temporary availability during service.
 <Tabs>
   <TabItem value="sold-out" label="Sold Out">
 Manage items that are fully unavailable.
+
+<PosScreen file="client/cl-30-inventory-sold-out-tab.png" width={460} height={410} caption="Review the sold-out list before restoring availability." />
+
   </TabItem>
   <TabItem value="limited-item" label="Limited Item">
 Manage items with quota/remain controls.
+
+<PosScreen file="client/cl-31-inventory-limited-item-tab.png" width={460} height={410} caption="The first item has a quota of 10 and 6 remaining." />
+
   </TabItem>
 </Tabs>
 
@@ -42,10 +50,6 @@ Manage items with quota/remain controls.
 
 - Item list columns such as `Name`, `Quota`, and `Remain`
 - `Cancel All` / `Reset All` when bulk operation is available
-
-:::note[Screenshot pending]
-Needed files: `client/cl-30-inventory-sold-out-tab.png`, `client/cl-31-inventory-limited-item-tab.png`
-:::
 
 ## If something goes wrong
 

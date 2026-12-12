@@ -3,6 +3,8 @@ sidebar_position: 4
 title: 付款
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -37,7 +39,8 @@ import TabItem from '@theme/TabItem';
 - `Unpaid` 金額會正確減少
 - 已付行會依付款方式記錄
 
-![Checkout Amount tab](/img/manual/en/client/cl-12-checkout-amount-tab.png)
+<PosScreen file="client/cl-13-checkout-payment-methods-more.png" width={940} height={710} caption="點按「更多」查看其他付款方式。點按已付金額旁的鉛筆可輸入付款備註。" />
+
 ![Checkout Split By Amount](/img/manual/en/client/cl-14-checkout-split-by-amount.png)
 
 ## 如發生問題

@@ -2,6 +2,8 @@
 title: Reservations
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[Who this is for]
 Managers and authorized front-of-house staff handling table bookings on the POS.
 :::
@@ -27,7 +29,7 @@ Use it to:
 - cancel a booking with `Cancel`
 - pull the latest bookings from the cloud with `Refresh`
 
-Screenshot pending: `static/img/manual/en/client/cl-53-reservations-board.png`
+<PosScreen file="client/cl-53-reservations-board.png" width={1240} height={595} caption="Check the booking time and party size. Available actions depend on the booking status." />
 
 ## Main views
 

@@ -3,6 +3,8 @@ sidebar_position: 2
 title: 故障排查
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[如何使用本页]
 先查看症状索引，再只打开下方对应的问题卡片。
 :::
@@ -80,7 +82,9 @@ title: 故障排查
 3. 点击 `Save`。
 4. 返回 `Devices` 再重试。
 
-![Settings General with POS Code](/img/manual/en/client/cl-05-settings-general-language-poscode.png)
+<PosScreen file="client/cl-04-devices-pos-code-required.png" width={1056} height={420} caption="如果打印机列表提示需要收银机代码，先检查本机设置。" />
+
+<PosScreen file="client/cl-47-settings-general-order-mode-toggles.png" width={1240} height={690} caption="输入分配给本机的收银机代码，再保存设置。" />
 
 出现以下情况时，请交由经理／管理员处理：
 

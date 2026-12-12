@@ -3,6 +3,8 @@ sidebar_position: 10
 title: 重开订单
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[适用对象]
 被授权更正已结账/已完成交易的员工。
 
@@ -21,6 +23,9 @@ title: 重开订单
 2. 选择目标已结账/已完成交易。
 3. 在 `已完成订单` 面板中点按 `重开`。
 4. 当出现 `确定要重开此交易吗？` 时，点按 `确定`。
+
+   <PosScreen file="functions/fn-reopen-order-confirm-dialog.png" width={930} height={350} caption="确定要重新打开这笔交易再确认。" />
+
 5. 如果出现额外的餐台提示，请按照门店政策处理（具体取决于门店配置）。
 6. 在 `点餐` 中继续编辑已重开的订单。
 
@@ -30,8 +35,6 @@ title: 重开订单
 - 你会回到订单页面，继续修改。
 
 ![已完成订单操作](/img/manual/en/client/cl-19-completed-order-actions.png)
-
-> 截图待补充：`fn-reopen-order-confirm-dialog.png`
 
 ## 如果出现问题
 

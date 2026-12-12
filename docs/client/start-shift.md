@@ -3,6 +3,8 @@ sidebar_position: 2
 title: Start Shift
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -48,13 +50,16 @@ Cashiers and shift managers preparing a terminal before taking the first order.
 ![Printer added successfully](/img/manual/en/client/miss_4_device_printer_add_completed.png)
 ![Printer Info status dialog](/img/manual/en/client/cl-02-devices-printer-info-status.png)
 ![Test Print result](/img/manual/en/client/cl-03-devices-test-print-result.png)
-![Settings General with Language and POS Code](/img/manual/en/client/cl-05-settings-general-language-poscode.png)
 
 ## If something goes wrong
 
 :::warning[`POS Code is required`]
 Go to `Settings` -> `General`, fill `POS Code`, then tap `Save`.
 :::
+
+<PosScreen file="client/cl-04-devices-pos-code-required.png" width={1056} height={420} caption="If the printer list asks for a POS code, check this terminal’s settings first." />
+
+<PosScreen file="client/cl-47-settings-general-order-mode-toggles.png" width={1240} height={690} caption="Enter the POS code assigned to this terminal, then save." />
 
 :::note[Printer not ready]
 Check paper/cover/network first, then run `Test Print` again.

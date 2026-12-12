@@ -2,6 +2,8 @@
 title: Configure Payment Devices
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -29,7 +31,7 @@ Manager or authorized staff configuring payment terminals in `Devices` -> `Payme
 - `Info` and edit actions per row
 - Unavailable state marker (`!`) on devices not currently available
 
-> Screenshot pending: `client/cl-34-devices-payments-tab-list.png`
+<PosScreen file="client/cl-34-devices-payments-tab-list.png" width={1056} height={360} caption="Choose the row for the payment terminal you need to configure." />
 
 ## Common edit dialogs
 
@@ -46,7 +48,8 @@ Typical fields and actions:
 
 After successful pairing, save the settings and confirm the device remains available in the `Payments` tab.
 
-> Screenshot pending: `functions/fn-payment-linkly-terminal-dialog.png`
+<PosScreen file="functions/fn-payment-linkly-terminal-dialog.png" width={1000} height={710} caption="Check the Linkly environment before entering pairing details." />
+
   </TabItem>
   <TabItem value="octopus-v3" label="Octopus V3 Reader">
 Typical fields include `IP Address`, `Port`, `Device ID`, `API ID`, `API Token`, and Octopus toggles.
@@ -61,12 +64,14 @@ Typical fields include `IP Address`, `Port`, `Device ID`, `API ID`, `API Token`,
 The Octopus V3 reader settings cannot be saved until `Device ID`, `API ID`, and `API Token` are filled.
 :::
 
-> Screenshot pending: `functions/fn-payment-octopus-v3-reader-dialog.png`
+<PosScreen file="functions/fn-payment-octopus-v3-reader-dialog.png" width={820} height={700} caption="Match the reader and API identifiers with the details supplied for this terminal." />
+
   </TabItem>
   <TabItem value="other-ecr" label="Other payment terminals">
 Generic dialogs usually include connection settings such as `Connection`, `IP Address`, and `Port`.
 
-> Screenshot pending: `functions/fn-payment-generic-device-dialog.png`
+<PosScreen file="functions/fn-payment-generic-device-dialog.png" width={650} height={450} caption="Match the IP address and port to the payment terminal." />
+
   </TabItem>
 </Tabs>
 

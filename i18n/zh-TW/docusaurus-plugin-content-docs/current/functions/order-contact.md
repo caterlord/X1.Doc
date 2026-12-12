@@ -2,43 +2,48 @@
 title: 訂單聯絡資料
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[適用對象]
 需要把客戶聯絡資料儲存在外賣訂單上的收銀員與班次經理。
 :::
 
 ## 開始前
 
-- 您已登入，且目前在 `Ordering`
+- 您已登入，且目前在 `點餐`
 - 您已開啟正確的外賣訂單
 - 您知道店舖允許收集的客戶資料
 
 ## 步驟
 
-1. 在 `Ordering` 開啟目標外賣訂單。
+1. 在 `點餐` 開啟目標外賣訂單。
 2. 點選功能選單（三點）。
 3. 在 `選擇功能` 中點選 `訂單聯絡資料`。
+
+   <PosScreen file="client/cl-42-select-function-second-page.png" width={999} height={600} caption="在下一頁選擇所需功能，或點按向左箭頭返回。" />
+
 4. 如果 `訂單聯絡資料` 在其他頁面，請點選 `上一頁` 或 `下一頁`。
 5. 如果需要，輸入客戶姓名到 `Name`。
 6. 如果需要，輸入客戶電話到 `Phone`。
-7. 點選 `Confirm`。
+
+   <PosScreen file="functions/fn-order-contact-dialog.png" width={720} height={580} caption="確認前核對姓名和電話號碼。" />
+
+7. 點選 `確認`。
 8. 檢查已儲存的聯絡資料是否顯示在訂單標頭下方。
 
 ## 你應該看到什麼
 
-- `Order Contact` 對話框會顯示 `Name` 與 `Phone`
+- `訂單聯絡資料` 對話框會顯示 `Name` 與 `Phone`
 - 確認後，已儲存的聯絡資料會顯示在外賣訂單畫面上
 - 如果店舖列印設定允許，收據與廚房單也會包含這些資料
 
-![訂單 function 菜單](/img/manual/en/client/cl-08-order-function-menu.png)
-
-> 截圖待補：`fn-order-contact-function-menu.png`
-> 截圖待補：`fn-order-contact-dialog-result.png`
+<PosScreen file="functions/fn-order-contact-saved.png" width={440} height={525} caption="在訂單備註上方核對已儲存的聯絡資料。" />
 
 ## 如發生問題
 
-- 如果 `訂單聯絡資料` 不見了，請確認訂單是 `Takeaway`，再重新開啟功能選單
+- 如果 `訂單聯絡資料` 不見了，請確認訂單是 `外賣`，再重新開啟功能選單
 - 如果確認後聯絡資料沒有顯示在標頭下方，請重新開啟 `訂單聯絡資料` 並再次輸入
-- 如果畫面上已儲存，但列印單沒有顯示，請檢查 `Settings` -> `Printing` 中的訂單聯絡資料列印切換
+- 如果畫面上已儲存，但列印單沒有顯示，請檢查 `設定` -> `Printing` 中的訂單聯絡資料列印切換
 
 ## 何時要找經理／管理員
 

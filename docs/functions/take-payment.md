@@ -3,6 +3,8 @@ sidebar_position: 4
 title: Take Payment
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -37,7 +39,8 @@ Cashiers handling checkout.
 - `Unpaid` amount decreases correctly
 - Paid lines are recorded by method
 
-![Checkout Amount tab](/img/manual/en/client/cl-12-checkout-amount-tab.png)
+<PosScreen file="client/cl-13-checkout-payment-methods-more.png" width={940} height={710} caption="More opens additional payment methods. The pencil beside Paid opens the payment remark." />
+
 ![Checkout Split By Amount](/img/manual/en/client/cl-14-checkout-split-by-amount.png)
 
 ## If something goes wrong

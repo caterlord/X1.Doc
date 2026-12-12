@@ -2,6 +2,8 @@
 title: 配置支付设备
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -29,7 +31,7 @@ import TabItem from '@theme/TabItem';
 - 每一行都会显示 `信息` 和编辑操作。
 - 不可用设备上会显示不可用状态标记（`!`）。
 
-> 截图待补充：`client/cl-34-devices-payments-tab-list.png`
+<PosScreen file="client/cl-34-devices-payments-tab-list.png" width={1056} height={360} caption="选择需要设置的支付终端，再点按右侧的编辑图标。" />
 
 ## 常见编辑对话框
 
@@ -46,7 +48,8 @@ import TabItem from '@theme/TabItem';
 
 配对成功后，请保存设置，并确认设备仍然显示为 `支付设备` 页签中的可用状态。
 
-> 截图待补充：`functions/fn-payment-linkly-terminal-dialog.png`
+<PosScreen file="functions/fn-payment-linkly-terminal-dialog.png" width={1000} height={710} caption="输入配对资料前，先核对 Linkly 环境。" />
+
   </TabItem>
   <TabItem value="octopus-v3" label="八达通 V3 读卡器">
 常见字段包括 `IP 地址`、`端口`、`设备编号`、`API ID`、`API Token` 以及八达通相关开关。
@@ -61,12 +64,14 @@ import TabItem from '@theme/TabItem';
 八达通 V3 读卡器设置必须填写 `设备编号`、`API ID` 和 `API Token` 后才能保存。
 :::
 
-> 截图待补充：`functions/fn-payment-octopus-v3-reader-dialog.png`
+<PosScreen file="functions/fn-payment-octopus-v3-reader-dialog.png" width={820} height={700} caption="核对读卡器和 API 标识符是否与此终端的资料相符。" />
+
   </TabItem>
   <TabItem value="other-ecr" label="其他支付终端机">
 通用对话框通常包含 `连接`、`IP 地址` 和 `端口` 等连接设置。
 
-> 截图待补充：`functions/fn-payment-generic-device-dialog.png`
+<PosScreen file="functions/fn-payment-generic-device-dialog.png" width={650} height={450} caption="核对支付终端的 IP 地址和端口。" />
+
   </TabItem>
 </Tabs>
 

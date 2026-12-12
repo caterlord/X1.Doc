@@ -3,6 +3,8 @@ sidebar_position: 4
 title: 收款
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -37,7 +39,8 @@ import TabItem from '@theme/TabItem';
 - `未付` 金额会正确减少
 - 各笔已付金额会按付款方式记录
 
-![结账金额页签](/img/manual/en/client/cl-12-checkout-amount-tab.png)
+<PosScreen file="client/cl-13-checkout-payment-methods-more.png" width={940} height={710} caption="点按“更多”查看其他付款方式。点按已付金额旁的铅笔可输入付款备注。" />
+
 ![结账按金额分单](/img/manual/en/client/cl-14-checkout-split-by-amount.png)
 
 ## 如果出现问题

@@ -2,6 +2,8 @@
 title: 信息
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -30,7 +32,11 @@ import TabItem from '@theme/TabItem';
 - 将选中的日志 `上传` 到云端支持路径
 - 从设备中 `移除` 选中的日志
 
+<PosScreen file="client/cl-33-info-page-version-debug-offline-export.png" width={850} height={780} caption="导出日志前，先查看应用版本及离线状态。" />
+
 ## 导出或上传日志
+
+<PosScreen file="client/cl-38-info-log-file-selection-export-upload-remove.png" width={520} height={470} caption="先核对已选中的文件和日期，再选择操作。" />
 
 <Tabs>
   <TabItem value="export" label="导出日志（本地文件）">
@@ -66,17 +72,7 @@ import TabItem from '@theme/TabItem';
 
 ## 你应该会看到
 
-:::note[Screenshot pending]
-Needed file: `client/cl-33-info-page-version-debug-offline-export.png`
-:::
-
-:::note[Screenshot pending]
-Needed file: `client/cl-38-info-log-file-selection-export-upload-remove.png`
-:::
-
-:::note[Screenshot pending]
-Needed file: `client/cl-39-info-log-upload-success-message.png`
-:::
+<PosScreen file="client/cl-39-info-log-upload-success-message.png" width={930} height={350} caption="上传成功后，记下画面显示的路径，方便支持人员查找。" />
 
 ## 出现问题时
 

@@ -3,6 +3,8 @@ sidebar_position: 9
 title: 八達通結算
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::danger[Manager only]
 只有在門店準備好核對 Octopus V3 總額時，才執行 `八達通結算`。
 :::
@@ -19,6 +21,9 @@ title: 八達通結算
 1. 在 `點餐` 開啟一張訂單。
 2. 按三點功能按鈕。
 3. 在 `選擇功能` 中按 `八達通結算`。
+
+   <PosScreen file="client/cl-42-select-function-second-page.png" width={999} height={600} caption="在下一頁選擇所需功能，或點按向左箭頭返回。" />
+
 4. 等待 POS 向 Octopus V3 讀卡器發送結算請求。
 5. 查看 `八達通結算成功` 訊息。
 6. 確認結算總額後，再繼續正常營業。
@@ -28,8 +33,7 @@ title: 八達通結算
 - 只有在啟用 Octopus V3 付款且讀卡器可用時，才會顯示 `八達通結算`。
 - 結算成功後，POS 會顯示 `扣款數量`、`扣款總額`、`充值數量`、`充值總額` 和結算檔案名稱。
 
-> Screenshot pending: `functions/fn-octopus-settlement-function-menu.png`
-> Screenshot pending: `functions/fn-octopus-settlement-success.png`
+<PosScreen file="functions/fn-octopus-settlement-success.png" width={920} height={490} caption="關閉前，核對扣款及增值的筆數和總額。" />
 
 ## 如果出現問題
 

@@ -2,6 +2,8 @@
 title: 订单联络资料
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[适用对象]
 收银员和轮班经理需要在外卖订单上保存顾客联络资料时使用。
 :::
@@ -17,9 +19,15 @@ title: 订单联络资料
 1. 在 `点餐` 中打开目标外卖订单。
 2. 点按功能菜单（三个点）。
 3. 在 `选择功能` 中点按 `订单联络资料`。
+
+   <PosScreen file="client/cl-42-select-function-second-page.png" width={999} height={600} caption="在下一页选择所需功能，或点按向左箭头返回。" />
+
 4. 如果 `订单联络资料` 在另一页，点按 `上一页` 或 `下一页`。
 5. 如有需要，在 `姓名` 中输入顾客姓名。
 6. 如有需要，在 `电话` 中输入顾客电话号码。
+
+   <PosScreen file="functions/fn-order-contact-dialog.png" width={720} height={580} caption="确认前核对姓名和电话号码。" />
+
 7. 点按 `确认`。
 8. 检查已保存的联络资料是否显示在订单标题下方。
 
@@ -29,10 +37,7 @@ title: 订单联络资料
 - 点按 `确认` 后，已保存的联络资料会显示在外卖订单页面上。
 - 当门店打印设置允许时，收据和厨房单会打印这些联络资料。
 
-![订单功能菜单](/img/manual/en/client/cl-08-order-function-menu.png)
-
-> 截图待补充：`fn-order-contact-function-menu.png`
-> 截图待补充：`fn-order-contact-dialog-result.png`
+<PosScreen file="functions/fn-order-contact-saved.png" width={440} height={525} caption="在订单备注上方核对已保存的联络资料。" />
 
 ## 如果出现问题
 

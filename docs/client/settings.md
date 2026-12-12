@@ -2,6 +2,8 @@
 title: Settings
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -32,14 +34,16 @@ Use the language section in `General` to manage:
 If one source is blank for an item, POS falls back to the other available name.
 :::
 
+<PosScreen file="client/cl-40-settings-language-configuration-grid.png" width={1240} height={460} caption="Use the language rows to choose item names and languages available at sign-in." />
+
 ## Main sections
 
 <Tabs>
   <TabItem value="general" label="General">
-Includes language configuration (`Item Mapping`, `Login Quick Switch`), required codes (`POS Code`, `Cash Register Code`), and `Clearing` controls such as `Local Transaction Retention (Days)`.
+Includes language configuration (`Item Mapping`, `Login Quick Switch`), plus `POS Code` and `Cash Register Code`.
   </TabItem>
   <TabItem value="operation" label="Operation">
-Includes `Terminal` mode plus order/payment behavior toggles, table controls, and service workflow settings.
+Includes `Terminal` mode plus order/payment behavior toggles, table controls, service workflow settings, and `Local Transaction Retention (Days)` under `Clearing`.
   </TabItem>
   <TabItem value="system" label="System">
 Includes `Number` controls such as `Rounding Method`, `Decimal Places`, and `Round For Cash Only`.
@@ -80,6 +84,8 @@ Includes report-related output settings such as `Print Qty` and `Daily Report Se
 
 ## Switch terminal mode
 
+<PosScreen file="client/cl-46-settings-operation-terminal-mode.png" width={1240} height={565} caption="Check the terminal mode and whether paid tables stay active." />
+
 <Tabs>
   <TabItem value="restaurant" label="Restaurant">
 1. Tap `Settings` -> `Operation`.
@@ -101,6 +107,9 @@ Includes report-related output settings such as `Print Qty` and `Daily Report Se
 7. Turn `Enable Dine In Auto Assign Table Code` and `Enable Takeaway Auto Assign Table Code` on if you want POS to rotate counters automatically for new quick orders.
 8. Tap `Save`.
 9. Return to `Ordering` and confirm POS opens a new order directly instead of asking staff to pick a table first.
+
+<PosScreen file="client/cl-47-settings-general-order-mode-toggles.png" width={1240} height={690} caption="Check the POS code and the separate dine-in and takeaway settings." />
+
   </TabItem>
 </Tabs>
 
@@ -127,9 +136,7 @@ Use this option when customers pay before they finish using the table.
 
 `Release Table` is available only after the order balance is fully settled. Turn this setting off if the table should become available immediately after full payment.
 
-:::note[Screenshot pending]
-Needed file: `client/cl-54-settings-keep-table-active-after-payment.png`
-:::
+<PosScreen file="client/cl-54-settings-keep-table-active-after-payment.png" width={1120} height={655} caption="When the guests leave, use Release Table below the total." />
 
 ## Common rounding tasks
 
@@ -177,6 +184,8 @@ Restore now covers more configuration areas in current builds, so verify critica
 
 Current template font profiles include `Receipt / Checklist / Invoice`, `Kitchen Slip`, `Label`, `Pickup Slip`, `Department Slip`, `Item Order Slip`, `ODO QR Code Slip`, `Octopus Add Value Slip`, and `Pay In/Out Slip`.
 
+<PosScreen file="client/cl-53-settings-template-font-profiles.png" width={1240} height={950} caption="Select the slip first, then check the font sizes against the live preview." />
+
 ## Set label paper size and text wrapping
 
 Manager only. Have the label stock dimensions and the printer's network address ready.
@@ -185,18 +194,22 @@ Manager only. Have the label stock dimensions and the printer's network address 
 2. Set `Template` to `Label`.
 3. Set `Paper width (mm)` and `Paper height (mm)` to match the stock. New configurations default to 40 × 30 mm; existing saved widths are retained.
 4. Set `Label gap (mm)` to the space between labels. The default is 3 mm; use 0 for continuous stock.
+
+   <PosScreen file="client/cl-51-settings-template-label-adaptive-text-size.png" width={1240} height={950} caption="Compare the 40 × 30 mm label and 3 mm gap with your stock. Check text wrapping in the preview." />
+
 5. Tap `Save`.
 6. Open `Devices` and edit the network label printer.
 7. Select `TSPL label (203 dpi)` for a TSC DA210 or a compatible 203 dpi TSPL/TSPL2 printer. Confirm its IP address and port, then save.
+
+   <PosScreen file="functions/fn-printer-label-offset-settings.png" width={940} height={760} caption="Check the TSPL driver and adjust the horizontal or vertical offset if needed." />
+
 8. Use `Test Print` to print one bordered label. Check that the border fits and the next label starts at the gap.
 
 Text wraps automatically at the paper edge. Every item keeps the same page size. If text is too tall, turn on `Enable adaptive text size` in the same template and save. This reduces the font only after wrapping. If content still clips, use a larger label or reduce the body font size.
 
 This driver uses a raw network print connection, including compatible network print servers. It does not support 300 dpi printers or direct USB/Bluetooth connections. If labels skip or drift, confirm the paper dimensions and gap, then ask your manager to calibrate the printer's gap sensor. Preview alone cannot confirm physical alignment.
 
-:::note[Screenshot pending]
-Needed file: `client/cl-label-paper-size-and-tspl.png`
-:::
+<PosScreen file="client/cl-label-paper-size-and-tspl.png" width={320} height={240} caption="Compare your test print with this sample. All four edges of the border should fit on one label." />
 
 ## Common automatic reprint label task
 
@@ -217,6 +230,8 @@ Needed file: `client/cl-label-paper-size-and-tspl.png`
 5. Complete a normal checkout and confirm receipt printing matches your store policy.
 
 `Auto Print Receipt` controls receipt printing only. If the payment method is configured to open the cash drawer, the drawer still opens after checkout when `Auto Print Receipt` is off.
+
+<PosScreen file="client/cl-48-settings-print-auto-print-receipt.png" width={1240} height={950} caption="Check automatic receipt printing and whether receipts include order contact details." />
 
 ## Print an extra itemized receipt
 
@@ -249,6 +264,8 @@ If `Extra Copies` is not shown, use `Reprint Receipt` and ask your manager about
 If you need to adjust receipt font size for this section, open `Template` and review the `Customer Contact` row in the receipt font settings.
 :::
 
+<PosScreen file="client/cl-45-settings-print-order-contact-toggles.png" width={1240} height={950} caption="Check the kitchen output switch separately from the receipt switch." />
+
 ## Common day-end report section task
 
 1. Tap `Settings` -> `Report`.
@@ -263,9 +280,11 @@ If you need to adjust receipt font size for this section, open `Template` and re
 Advanced section toggles only apply when the matching parent section stays on.
 :::
 
+<PosScreen file="client/cl-49-settings-report-day-end-sections.png" width={1240} height={565} caption="Check the number of copies and the sections to include at day-end." />
+
 ## Common local transaction retention task
 
-1. Tap `Settings` -> `General`.
+1. Tap `Settings` -> `Operation`.
 2. Scroll to `Clearing`.
 3. In `Local Transaction Retention (Days)`, enter how many days of closed workday transaction history this device should keep locally.
 4. Tap `Save`.
@@ -278,6 +297,8 @@ Only older closed workdays are removed from this device when they are outside th
 :::warning[Retention is one-way on this device]
 If you increase `Local Transaction Retention (Days)` later, POS does not restore local history that was already removed. Full history remains available in the cloud according to your company policy.
 :::
+
+<PosScreen file="client/cl-50-settings-operation-clearing-local-transaction-retention.png" width={1240} height={565} caption="Review the retention period before saving. Increasing it later cannot restore deleted local history." />
 
 ## Integration and channel visibility behavior
 
@@ -295,8 +316,6 @@ If you increase `Local Transaction Retention (Days)` later, POS does not restore
 
 ## What you should see
 
-![Settings General with Language and POS Code](/img/manual/en/client/cl-05-settings-general-language-poscode.png)
-
 - `Language Configuration` grid with `Item Mapping` and `Login Quick Switch`
 - `Operation` -> `Terminal` includes `Mode` with `Restaurant` and `Quick Order`
 - `Operation` -> `Table` includes `Keep Table Active After Payment`
@@ -309,37 +328,9 @@ If you increase `Local Transaction Retention (Days)` later, POS does not restore
 - `Printing` -> `Template` includes font profiles for `Octopus Add Value Slip` and `Pay In/Out Slip`
 - `Printing` -> `Template` label settings include `Enable adaptive text size`
 - `Printing` -> `Template` includes `Show AUTO REPRINT label on automatic retries`
-- `General` -> `Clearing` includes `Local Transaction Retention (Days)` and the warning text about older closed workdays being removed from this device
+- `Operation` -> `Clearing` includes `Local Transaction Retention (Days)` and the warning text about older closed workdays being removed from this device
 - `Report` includes `Print Qty`, `Daily Report Sections`, and `Show advanced sections`
 - `Restore` action at the bottom of settings
-
-:::note[Screenshot pending]
-Needed file: `client/cl-40-settings-language-configuration-grid.png`
-:::
-
-:::note[Screenshot pending]
-Needed file: `client/cl-45-settings-print-order-contact-toggles.png`
-:::
-
-:::note[Screenshot pending]
-Needed file: `client/cl-53-settings-template-font-profiles.png`
-:::
-
-:::note[Screenshot pending]
-Needed files: `client/cl-46-settings-operation-terminal-mode.png`, `client/cl-47-settings-general-order-mode-toggles.png`
-:::
-
-:::note[Screenshot pending]
-Needed files: `client/cl-48-settings-print-auto-print-receipt.png`, `client/cl-49-settings-report-day-end-sections.png`
-:::
-
-:::note[Screenshot pending]
-Needed file: `client/cl-51-settings-template-label-adaptive-text-size.png`
-:::
-
-:::note[Screenshot pending]
-Needed file: `client/cl-50-settings-general-clearing-local-transaction-retention.png`
-:::
 
 ## If something goes wrong
 

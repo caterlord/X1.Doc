@@ -2,6 +2,8 @@
 title: Info
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -30,7 +32,11 @@ Policy reference: [Data Retention and Storage](../reference/data-retention-and-s
 - `Upload` selected logs to cloud support path
 - `Remove` selected logs from the device
 
+<PosScreen file="client/cl-33-info-page-version-debug-offline-export.png" width={850} height={780} caption="Check the app version and offline status before exporting logs." />
+
 ## Export or upload logs
+
+<PosScreen file="client/cl-38-info-log-file-selection-export-upload-remove.png" width={520} height={470} caption="Check the highlighted files and their dates before choosing an action." />
 
 <Tabs>
   <TabItem value="export" label="Export logs (local file)">
@@ -66,17 +72,7 @@ Only remove files that are no longer needed by support.
 
 ## What you should see
 
-:::note[Screenshot pending]
-Needed file: `client/cl-33-info-page-version-debug-offline-export.png`
-:::
-
-:::note[Screenshot pending]
-Needed file: `client/cl-38-info-log-file-selection-export-upload-remove.png`
-:::
-
-:::note[Screenshot pending]
-Needed file: `client/cl-39-info-log-upload-success-message.png`
-:::
+<PosScreen file="client/cl-39-info-log-upload-success-message.png" width={930} height={350} caption="After a successful upload, note the destination shown for support." />
 
 ## If something goes wrong
 

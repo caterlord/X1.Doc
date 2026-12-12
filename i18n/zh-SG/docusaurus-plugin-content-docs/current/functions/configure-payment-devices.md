@@ -2,11 +2,13 @@
 title: 配置付款设备
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
 :::info[适用对象]
-在 `Devices` -> `Payments` 配置付款终端的经理或授权员工。
+在 `设备` -> `支付设备` 配置付款终端的经理或授权员工。
 :::
 
 ## 开始前
@@ -17,8 +19,8 @@ import TabItem from '@theme/TabItem';
 
 ## 步骤
 
-1. 打开 `Devices`。
-2. 打开 `Payments` 页签。
+1. 打开 `设备`。
+2. 打开 `支付设备` 页签。
 3. 选择目标设备列。
 4. 点按 `Info` 检查状态，或点按编辑图示进行配置。
 5. 保存变更并重新检查状态。
@@ -29,7 +31,7 @@ import TabItem from '@theme/TabItem';
 - 每一列都有 `Info` 与编辑动作
 - 当前不可用的设备会显示不可用标记（`!`）
 
-> 待补截图：`client/cl-34-devices-payments-tab-list.png`
+<PosScreen file="client/cl-34-devices-payments-tab-list.png" width={1056} height={360} caption="选择需要设置的支付终端，再点按右侧的编辑图标。" />
 
 ## 常见编辑对话框
 
@@ -44,9 +46,10 @@ import TabItem from '@theme/TabItem';
 - `Pair` / `Unpair`
 - `POS Name`、`POS Version`、`POS ID`、`POS Vendor ID`
 
-成功配对后，请保存设定，并确认设备在 `Payments` 页签仍显示可用。
+成功配对后，请保存设定，并确认设备在 `支付设备` 页签仍显示可用。
 
-> 待补截图：`functions/fn-payment-linkly-terminal-dialog.png`
+<PosScreen file="functions/fn-payment-linkly-terminal-dialog.png" width={1000} height={710} caption="输入配对资料前，先核对 Linkly 环境。" />
+
   </TabItem>
   <TabItem value="octopus-v3" label="Octopus V3 Reader">
 常见栏位包含 `IP 地址`、`端口`、`设备编号`、`API ID`、`API Token`，以及 Octopus 相关开关。
@@ -61,12 +64,14 @@ import TabItem from '@theme/TabItem';
 Octopus V3 Reader 设定必须填写 `设备编号`、`API ID` 与 `API Token` 后才能保存。
 :::
 
-> 待补截图：`functions/fn-payment-octopus-v3-reader-dialog.png`
+<PosScreen file="functions/fn-payment-octopus-v3-reader-dialog.png" width={820} height={700} caption="核对读卡器和 API 标识符是否与此终端的资料相符。" />
+
   </TabItem>
   <TabItem value="other-ecr" label="其他付款终端">
-一般对话框会包含连接设定，例如 `Connection`、`IP Address` 与 `Port`。
+一般对话框会包含连接设定，例如 `连接`、`IP 地址` 与 `端口`。
 
-> 待补截图：`functions/fn-payment-generic-device-dialog.png`
+<PosScreen file="functions/fn-payment-generic-device-dialog.png" width={650} height={450} caption="核对支付终端的 IP 地址和端口。" />
+
   </TabItem>
 </Tabs>
 

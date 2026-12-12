@@ -3,6 +3,8 @@ sidebar_position: 2
 title: 存取與導覽
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -52,12 +54,9 @@ import TabItem from '@theme/TabItem';
 
 ## 你應該看到什麼
 
-![登入 PIN 畫面](/img/manual/en/getting-started/gs-06-login-passcode-screen.png)
-![登入出勤彈出面板](/img/manual/en/getting-started/gs-07-login-roster-flyout.png)
+<PosScreen file="getting-started/gs-10-login-quick-language-switch.png" width={1050} height={745} caption="輸入 PIN 前，可用右上角的語言按鈕切換語言。" />
 
-:::note[截圖待補]
-所需文件：`getting-started/gs-10-login-quick-language-switch.png`
-:::
+![登入出勤彈出面板](/img/manual/en/getting-started/gs-07-login-roster-flyout.png)
 
 ## 如發生問題
 

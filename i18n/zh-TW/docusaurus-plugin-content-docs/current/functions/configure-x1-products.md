@@ -2,6 +2,8 @@
 title: 設定 X1 Products
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -25,7 +27,7 @@ import TabItem from '@theme/TabItem';
 
 每種產品都會顯示連線摘要。已配對的裝置列在對應產品下方，名稱旁會顯示連線狀態。
 
-> 截圖待補：`client/cl-36-devices-x1-products-tab-list.png`
+<PosScreen file="client/cl-36-devices-x1-products-tab-list.png" width={1056} height={740} caption="配對新裝置前，先核對已連線的顯示器和自助機。" />
 
 ## 產品相關對話框
 
@@ -50,7 +52,8 @@ import TabItem from '@theme/TabItem';
 
 ![點按附近終端清單中對應收銀機旁的配對按鈕（英文介面）。](/img/manual/en/client/customer-display-nearby-pos.png)
 
-> 截圖待補：`functions/fn-x1-customer-display-host-dialog.png`
+<PosScreen file="functions/fn-x1-customer-display-host-dialog.png" width={1056} height={840} caption="核對顧客顯示器上的收銀機名稱。圖中已隱藏配對資料。" />
+
   </TabItem>
   <TabItem value="pickup-display" label="取餐顯示器">
 
@@ -64,12 +67,14 @@ import TabItem from '@theme/TabItem';
 
 確認取餐顯示器上出現控制端的取餐佇列。如果找不到控制端，可點按`掃描 QR`（如果可用），也可將控制端的連結貼到`配對連結`，再點按`使用連結`。
 
-> 截圖待補：`functions/fn-x1-pickup-display-dialog.png`
+<PosScreen file="functions/fn-x1-pickup-display-dialog.png" width={1056} height={840} caption="選擇由本機控制顯示器，或與其他控制器配對。" />
+
   </TabItem>
   <TabItem value="express-checkout" label="快速結帳自助機">
 會開啟自助機配對對話框（`Express Checkout Kiosks`），用來配對或移除自助機，並檢查已連線／未連線狀態。
 
-> 截圖待補：`functions/fn-x1-express-checkout-kiosk-dialog.png`
+<PosScreen file="functions/fn-x1-express-checkout-kiosk-dialog.png" width={1056} height={840} caption="新增配對前，先查看右側的自助機清單。" />
+
   </TabItem>
 </Tabs>
 

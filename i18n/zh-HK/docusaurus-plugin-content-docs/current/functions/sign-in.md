@@ -3,6 +3,8 @@ sidebar_position: 2
 title: 登入
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[適用對象]
 所有前線員工。
 :::
@@ -23,7 +25,7 @@ title: 登入
 
 - 登入成功後，畫面會切換到 `Ordering`。
 
-![Login PIN screen](/img/manual/en/getting-started/gs-06-login-passcode-screen.png)
+<PosScreen file="getting-started/gs-10-login-quick-language-switch.png" width={1050} height={745} caption="輸入 PIN 前，可用右上角的語言按鈕切換語言。" />
 
 ## 如果出現問題
 

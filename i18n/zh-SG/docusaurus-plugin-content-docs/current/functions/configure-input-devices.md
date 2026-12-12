@@ -2,6 +2,8 @@
 title: 配置输入设备
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[适用对象]
 配置扫描器或输入硬件的经理或授权员工。
 :::
@@ -13,18 +15,22 @@ title: 配置输入设备
 
 ## 步骤
 
-1. 打开 `Devices`。
-2. 打开 `Input Devices` 页签。
+1. 打开 `设备`。
+2. 打开 `输入设备` 页签。
+
+   <PosScreen file="client/cl-35-devices-input-devices-tab-list.png" width={1056} height={360} caption="点按扫描器旁的铅笔，更改输入来源。" />
+
 3. 需要时点按 `Info` 检查状态。
 4. 点按目标设备的编辑图示。
+
+   <PosScreen file="functions/fn-input-barcode-scanner-dialog.png" width={1030} height={650} caption="在右侧输入框测试 USB 或蓝牙扫描器。" />
+
 5. 更新所需栏位，然后点按 `Save`。
 
 ## 你应该会看到
 
 - 输入设备列表与状态指示
 - 每一列都有 `Info` 与编辑动作
-
-> 待补截图：`client/cl-35-devices-input-devices-tab-list.png`
 
 如果是条码／QR 扫描器，编辑对话框可能会包含：
 
@@ -35,8 +41,6 @@ title: 配置输入设备
 - `相机`（镜头方向选择）
 - `测试 USB/蓝牙扫描器`
 - `启用相机备用`
-
-> 待补截图：`functions/fn-input-barcode-scanner-dialog.png`
 
 使用 USB 或蓝牙扫描器时，选择 `USB / 蓝牙` 作为默认扫描方式。先在 `测试 USB/蓝牙扫描器` 中扫描，确认扫描值出现后再点按 `Save`。
 

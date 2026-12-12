@@ -2,6 +2,8 @@
 title: 设备
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -32,6 +34,8 @@ import TabItem from '@theme/TabItem';
 
 `设备` 或某个选项卡上出现数字标记，表示一台或多台设备需要处理。先打开对应选项卡并检查设备行上的标记，再返回营业。
 
+<PosScreen file="client/cl-52-devices-alert-badges.png" width={1160} height={940} caption="按红色提示找到需要处理的选项卡。此例有一台自助机离线。" />
+
 ## 各选项卡怎么用
 
 <Tabs>
@@ -41,21 +45,33 @@ import TabItem from '@theme/TabItem';
 `添加打印机`、`信息`、`测试打印`、编辑打印机、`管理打印队列` 和移除打印机。编辑打印机包含高级输出设置，例如打印缩放、走纸行数，以及针式打印密度/颜色。`管理打印队列` 会显示 `队列`、`历史` 和 `需要处理`；如果要在重试前检查打印结果，请打开任务的 `打开打印预览`。
 
 由 HQ 管理的打印机会显示 `HQ` 标记。如果打印机已存在于 HQ，但还没有在此 POS 配置，设备行会显示 `尚未配置`；请先编辑该行并填写本机连接资料，再进行测试打印。打印队列有错误任务时，设备行也会显示 `1 error` 或 `3 errors` 等错误数量标记。
+
+<PosScreen file="functions/fn-printer-status-badges.png" width={1040} height={425} caption="Kitchen 01 尚未在本机设置，Receipt 01 有一项打印任务失败。" />
+
   </TabItem>
   <TabItem value="payments" label="支付设备">
 用于查看和配置支付终端状态：
 
 `信息`、编辑支付设备设置（包括 Linkly EFTPOS 终端配对/设置和八达通 V3 `设备编号`），以及设备未准备好时的 `需要设置` 标记。
+
+<PosScreen file="client/cl-34-devices-payments-tab-list.png" width={1056} height={360} caption="选择需要设置的支付终端，再点按右侧的编辑图标。" />
+
   </TabItem>
   <TabItem value="input" label="输入设备">
 用于扫描器/输入设备设置：
 
 `信息`、编辑输入设备设置（例如条码/二维码扫描器的扫描输入来源）、USB/蓝牙扫描器测试栏位、相机备用，以及设备未准备好时的 `需要设置` 标记。
+
+<PosScreen file="client/cl-35-devices-input-devices-tab-list.png" width={1056} height={360} caption="点按扫描器旁的铅笔，更改输入来源。" />
+
   </TabItem>
   <TabItem value="x1" label="X1 产品">
 用于面向顾客的配对产品：
 
 `信息`、编辑 X1 产品设置，以及顾客显示主机、取餐显示配对、快速结账自助机配对流程，和产品需要配置时的 `需要设置` 标记。
+
+<PosScreen file="client/cl-36-devices-x1-products-tab-list.png" width={1056} height={740} caption="配对新设备前，先核对已连接的显示器和自助机。" />
+
   </TabItem>
 </Tabs>
 
@@ -77,10 +93,6 @@ import TabItem from '@theme/TabItem';
 ![设备打印机选项卡](/img/manual/en/client/cl-01-devices-printer-tab.png)
 ![打印机信息状态对话框](/img/manual/en/client/cl-02-devices-printer-info-status.png)
 ![测试打印结果](/img/manual/en/client/cl-03-devices-test-print-result.png)
-
-:::note[Screenshot pending for other tabs]
-Need files: `client/cl-34-devices-payments-tab-list.png`, `client/cl-35-devices-input-devices-tab-list.png`, `client/cl-36-devices-x1-products-tab-list.png`
-:::
 
 ## 出现问题时
 

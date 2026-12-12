@@ -2,6 +2,8 @@
 title: 转台
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[适用对象]
 收银员和轮班经理需要将未结订单转到其他餐台时使用。
 :::
@@ -18,9 +20,15 @@ title: 转台
 
 1. 点按功能菜单（三个点）。
 2. 在 `选择功能` 中点按 `转台`。
+
+   <PosScreen file="client/cl-42-select-function-dialog-pagination.png" width={1000} height={600} caption="找不到所需功能时，点按右下角的箭头查看下一页。" />
+
 3. 如果 `转台` 在另一页，点按 `上一页` 或 `下一页`。
 4. 在 `转台` 中，如果需要在 `餐台列表` 和 `平面图` 之间切换，请点按右下角的切换按钮。
 5. 如果需要查看拆台，点按 `显示分台`。
+
+   <PosScreen file="functions/fn-change-table-select-table.png" width={930} height={770} caption="选择目标餐台。取消按钮旁的圆形按钮可切换视图。" />
+
 6. 点按目标餐台。
 7. 等待餐台选择器关闭。
 8. 如果应用返回餐台列表，请从目标餐台重新打开该订单。
@@ -33,19 +41,16 @@ title: 转台
 - 当启用平面图模式时，右下角切换按钮会在 `餐台列表` 和 `平面图` 之间切换。
 - 显示拆台后，`显示分台` 会变成 `隐藏分台`。
 
-> 截图待补充：`fn-change-table-function-menu.png`
-> 截图待补充：`fn-change-table-select-table.png`
-> 截图待补充：`fn-change-table-result-on-destination.png`
-> 截图待补充：`fn-change-table-view-toggle-floorplan-tablelist.png`
+<PosScreen file="functions/fn-change-table-result-on-destination.png" width={440} height={525} caption="确认商品和总额已显示在 A02。" />
 
 ## 如果出现问题
 
-- 如果看到 `No item to change table`，请先添加至少一个项目。
-- 如果看到 `Cannot change table` 和 `Please save all operations before changing table`，先点按 `发送`，再重试。
+- 如果看到 `没有项目可以换桌`，请先添加至少一个项目。
+- 如果看到 `无法换桌` 和 `换桌前请先保存所有操作`，先点按 `发送`，再重试。
 - 如果在 `平面图` 中找不到目标餐台，请切换到 `餐台列表`。
 - 如果找不到目标拆台餐台，请点按 `显示分台`。
-- 如果看到 `Please select an empty table`，请改选其他餐台。
-- 如果看到 `Unable to change table`，请先刷新订单，再重试一次。
+- 如果看到 `请选择空桌`，请改选其他餐台。
+- 如果看到 `无法换桌`，请先刷新订单，再重试一次。
 
 ## 何时需要找经理／管理员
 

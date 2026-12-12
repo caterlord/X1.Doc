@@ -2,6 +2,8 @@
 title: 設定輸入設備
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[適用對象]
 負責設定掃描器或輸入硬體的經理或授權員工。
 :::
@@ -14,17 +16,21 @@ title: 設定輸入設備
 ## 步驟
 
 1. 開啟 `裝置`。
-2. 開啟 `Input Devices` 分頁。
+2. 開啟 `輸入設備` 分頁。
+
+   <PosScreen file="client/cl-35-devices-input-devices-tab-list.png" width={1056} height={360} caption="點按掃描器旁的鉛筆，變更輸入來源。" />
+
 3. 如果需要，點選 `Info` 檢查狀態。
 4. 點選目標設備上的編輯圖示。
+
+   <PosScreen file="functions/fn-input-barcode-scanner-dialog.png" width={1030} height={650} caption="在右側欄位測試 USB 或藍牙掃描器。" />
+
 5. 更新需要的欄位，然後點選 `儲存`。
 
 ## 你應該看到什麼
 
 - 輸入設備清單與狀態指示器
 - 每一列都有 `Info` 與編輯動作
-
-> 截圖待補：`client/cl-35-devices-input-devices-tab-list.png`
 
 對於條碼／QR code 掃描器，編輯對話框可能包含：
 
@@ -35,8 +41,6 @@ title: 設定輸入設備
 - `相機`（相機方向選擇）
 - `測試 USB/藍牙掃描器`
 - `啟用相機備用`
-
-> 截圖待補：`functions/fn-input-barcode-scanner-dialog.png`
 
 使用 USB 或藍牙掃描器時，選擇 `USB / 藍牙` 作為預設掃描方式。先在 `測試 USB/藍牙掃描器` 掃描，確認掃描值出現後再點選 `儲存`。
 

@@ -2,6 +2,8 @@
 title: 線上訂單
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -17,37 +19,39 @@ import TabItem from '@theme/TabItem';
 
 ## 此畫面用途
 
-`Online Orders` 可幫助您監察線上訂單狀態，並處理取餐流程操作。
+`線上訂單` 可幫助您監察線上訂單狀態，並處理取餐流程操作。
 
 ## 主要畫面
 
 <Tabs>
   <TabItem value="server" label="伺服器">
-顯示伺服器連線和訂單處理計數 / 狀態（`Pending`、`Processing`、`Completed`、`Error`、`Info`）。
+顯示伺服器連線和訂單處理計數 / 狀態（`待處理`、`處理中`、`已完成`、`錯誤`、`資訊`）。
+
+<PosScreen file="client/cl-28-online-orders-server-tab.png" width={1350} height={735} caption="查看最新收到的訂單狀態和時間。" />
+
   </TabItem>
   <TabItem value="pickup" label="取餐">
-顯示取餐訂單和操作按鈕，例如 `View`、`Reject`、`Accept`、`Prepare`、`Pick up` 和 `Create`。
+顯示取餐訂單和操作按鈕，例如 `檢視`、`拒絕`、`接受`、`備餐`、`取餐` 和 `建立`。
+
+<PosScreen file="client/cl-29-online-orders-pickup-actions.png" width={1350} height={735} caption="核對訂單編號，再用同一列右側的按鈕處理訂單。" />
+
   </TabItem>
 </Tabs>
 
 ## 步驟
 
-1. 在左側選單按 `Online Orders`。
+1. 在左側選單按 `線上訂單`。
 2. 選擇 `伺服器` 或 `取餐`。
 3. 查看目前訂單狀態。
-4. 開啟目標訂單並執行所需操作（`Accept`、`Prepare`、`Pick up` 等）。
+4. 開啟目標訂單並執行所需操作（`接受`、`備餐`、`取餐` 等）。
 5. 確認操作後清單狀態有更新。
 
-`Accept`、`Reject`、`Prepare` 和 `Pick up` 使用 `網上訂單操作` 權限。`Create` 使用 `ODO 取餐訂單` 權限。
+`接受`、`拒絕`、`備餐` 和 `取餐` 使用 `網上訂單操作` 權限。`建立` 使用 `ODO 取餐訂單` 權限。
 
 ## 您會看到
 
 - 頁面上方有 `伺服器` 和 `取餐` 分頁
 - 狀態和清單會依目前分頁而更新
-
-:::note[截圖待補]
-需要檔案：`client/cl-28-online-orders-server-tab.png`、`client/cl-29-online-orders-pickup-actions.png`
-:::
 
 ## 如果出現問題
 

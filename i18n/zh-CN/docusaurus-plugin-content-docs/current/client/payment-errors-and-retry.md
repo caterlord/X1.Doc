@@ -3,11 +3,13 @@ sidebar_position: 5
 title: 付款错误与重试
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 ## 目标
 
 安全处理付款失败，避免重复扣款。
 
-> 截图占位符 `cl-17-payment-failed-dialog.png` 和 `cl-18-payment-retry-state.png` 仍在处理中。
+<PosScreen file="client/cl-17-payment-failed-dialog.png" width={910} height={410} caption="八达通付款失败。继续前先核对顾客是否已被扣款。" />
 
 ## 先了解这些内建规则
 
@@ -24,6 +26,8 @@ title: 付款错误与重试
 3. 只有在状态是失败 / 已取消时，才用相同付款方式重试一次。
 4. 如果再次失败，再改用其他付款方式。
 5. 完成交易，并确认收据已生成。
+
+<PosScreen file="client/cl-18-payment-retry-state.png" width={910} height={410} caption="确认未扣款后，才可点按“重试”。" />
 
 ## 需要撤回时
 

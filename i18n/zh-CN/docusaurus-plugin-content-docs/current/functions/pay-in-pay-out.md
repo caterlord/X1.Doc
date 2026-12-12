@@ -3,6 +3,8 @@ sidebar_position: 7
 title: 代收 / 代支
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[适用对象]
 收银员和轮班经理在营业期间记录钱箱收支时使用。
 
@@ -19,9 +21,15 @@ title: 代收 / 代支
 
 1. 点按 `更多工具`。
 2. 点按 `代收 / 代支`。
+
+   <PosScreen file="functions/fn-pay-in-out-dialog.png" width={990} height={710} caption="记录代收或代支前，先查看钱箱记录。" />
+
 3. 点按 `代收` 或 `代支`。
 4. 在 `请选择代收原因` 或 `请选择代支原因` 中选择原因。
 5. 在出现 `请输入金额` 时输入金额。
+
+   <PosScreen file="functions/fn-pay-in-out-confirm-record.png" width={920} height={345} caption="确认前先核对是代收还是代支，以及金额是否正确。" />
+
 6. 查看 `确认保存此记录？`，然后点按 `确定`。
 
 ## 你应该看到什么
@@ -30,9 +38,6 @@ title: 代收 / 代支
 - 如果门店启用了小票打印，系统会打印代收/代支小票。
 
 ![更多工具页面](/img/manual/en/client/cl-23-manager-tools-page.png)
-
-> 截图待补充：`fn-pay-in-out-dialog.png`
-> 截图待补充：`fn-pay-in-out-confirm-record.png`
 
 ## 如果出现问题
 

@@ -2,6 +2,8 @@
 title: 订单总览
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -23,15 +25,24 @@ import TabItem from '@theme/TabItem';
 <Tabs>
   <TabItem value="open" label="未结账">
 显示尚未完成的进行中交易。
+
+<PosScreen file="client/cl-26-orders-overview-tabs-list.png" width={1150} height={540} caption="打开订单前，先核对餐台、交易编号和总额。" />
+
   </TabItem>
   <TabItem value="closed" label="已结账">
 显示已完成交易，用于退回 / 重印 / 重开流程。
+
+<PosScreen file="functions/fn-reprint-receipt-select-completed-transaction.png" width={1190} height={370} caption="选择订单前，先核对交易编号和结账时间。" />
+
   </TabItem>
   <TabItem value="deposit" label="预付">
 显示与订金相关的交易。
   </TabItem>
   <TabItem value="search" label="搜索">
 允许你在搜索对话框中按支持的字段查找。
+
+<PosScreen file="client/cl-27-orders-overview-search-dialog.png" width={760} height={860} caption="先选日期范围，再按时间或交易状态缩小搜索范围。" />
+
   </TabItem>
 </Tabs>
 
@@ -47,10 +58,6 @@ import TabItem from '@theme/TabItem';
 
 - 列表会根据所选选项卡 / 筛选条件更新
 - 点击项目后会打开订单详情，供下一步操作使用
-
-:::note[Screenshot pending]
-Needed files: `client/cl-26-orders-overview-tabs-list.png`, `client/cl-27-orders-overview-search-dialog.png`
-:::
 
 ## 出现问题时
 

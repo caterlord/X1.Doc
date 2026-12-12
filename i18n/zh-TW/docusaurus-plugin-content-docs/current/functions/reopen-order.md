@@ -3,6 +3,8 @@ sidebar_position: 10
 title: 重開訂單
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[適用對象]
 負責修正已結帳或已完成交易的授權員工。
 `Manager only`：許多店舖會依政策限制重開。
@@ -20,6 +22,9 @@ title: 重開訂單
 2. 選擇目標已結帳／已完成交易。
 3. 在 `Completed order` 面板中點選 `Reopen`。
 4. 當出現 `確定要重開此交易嗎？` 時，點選 `OK`。
+
+   <PosScreen file="functions/fn-reopen-order-confirm-dialog.png" width={930} height={350} caption="確定要重新開啟這筆交易才確認。" />
+
 5. 如果出現額外桌台提示，請依店舖政策處理（依店舖設定而定）。
 6. 在 `Ordering` 中繼續編輯重開後的訂單。
 
@@ -29,10 +34,6 @@ title: 重開訂單
 - 您會回到訂單畫面繼續修改
 
 ![已完成 訂單 actions](/img/manual/en/client/cl-19-completed-order-actions.png)
-
-:::note[截圖待補]
-需要檔案：`functions/fn-reopen-order-confirm-dialog.png`
-:::
 
 ## 如發生問題
 
