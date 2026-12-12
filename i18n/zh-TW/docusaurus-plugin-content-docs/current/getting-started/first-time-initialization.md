@@ -3,6 +3,7 @@ sidebar_position: 1
 title: 首次初始化
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -20,25 +21,29 @@ import TabItem from '@theme/TabItem';
 
 ## 步驟
 
-1. 在 `Select language` 選擇 `English`、`繁體中文` 或 `简体中文`，然後點選 `Next`。
+1. 在 `選擇語言` 選擇 `English`、`繁體中文` 或 `简体中文`，然後點選 `下一頁`。
 
    ![Step 1 - 選擇 語言](/img/manual/en/getting-started/miss_0_select_language.png)
 
-2. 在 `Login with HQ` 輸入登入資料，然後點選 `Next`。
+2. 在 `登入 HQ` 輸入登入資料，然後點選 `下一頁`。
 
-   ![Step 2 - 登入 配合 HQ](/img/manual/en/getting-started/initialize-step1-hq-login.png)
+   ![登入 HQ](/img/manual/en/getting-started/initialize-step1-hq-login.png)
 
-3. 在 `Select Brand and Shop` 選擇品牌與店舖，然後點選 `Next`。
+3. 在 `選擇品牌和店舖` 選擇品牌與店舖，然後點選 `下一頁`。
 
-   ![Step 3 - 選擇 Brand 及 Shop](/img/manual/en/getting-started/gs-02-initialize-step2-brand-shop.png)
+   ![選擇品牌和店舖](/img/manual/en/getting-started/gs-02-initialize-step2-brand-shop.png)
 
-4. 在 `Select Product Type` 選擇終端機產品類型，然後點選 `Next`。
+4. 在「`選擇產品類型`」點選這部裝置的卡片。設定收銀機時，請選擇 `POS`。
 
-   ![Step 4 - 選擇 產品 Type](/img/manual/en/getting-started/gs-03-initialize-step3-product-type.png)
+   確認卡片出現藍框和勾號後，點選 `下一頁`。
 
-5. 在 `Select Mode` 選擇終端機模式，然後點選 `Next`。
+   <PosScreen file="getting-started/gs-03-initialize-step3-product-type.png" width={1024} height={768} caption="POS 卡片以平板顯示餐牌和訂單。" />
 
-   ![Step 5 - 選擇 Mode](/img/manual/en/getting-started/gs-step5-select-mode.png)
+5. 只有選擇 `POS` 才會看到「`選擇模式`」。店舖的主要收銀機請保留預設的 `主機`。如果這部平板要連接現有主機，請選擇 `分機`。
+
+   點選 `下一頁`。其他產品類型會直接進入「`檢查你的設定`」。
+
+   <PosScreen file="getting-started/gs-step5-select-mode.png" width={1024} height={768} caption="預設已選取主機。圖中較亮的平板代表這部裝置的角色。" />
 
 6. 在 `檢查你的設定` 檢查資料後，點選 `Activate`。
 
@@ -46,7 +51,7 @@ import TabItem from '@theme/TabItem';
 
    ![顯示裝置設定畫面顯示建議的裝置名稱（英文介面）。](/img/manual/en/getting-started/initialize-device-name.png)
 
-7. 在 `Downloading your settings` 等待所有設定項目完成。
+7. 在 `正在下載設定` 等待所有設定項目完成。
 
    ![Step 7 - 下載您的設定](/img/manual/en/getting-started/gs-05-initialize-step6-downloading.png)
 
@@ -56,10 +61,6 @@ import TabItem from '@theme/TabItem';
 - 顯示裝置或其他配套裝置需檢查`裝置名稱`。可保留建議名稱，也可輸入員工在配對時容易辨識的名稱。
 
 需要配對或變更顯示裝置名稱時，請參閱[設定 X1 產品](../functions/configure-x1-products)。
-
-:::note[精靈中的步驟清單]
-`Select language` -> `Login with HQ` -> `Select Brand and Shop` -> `Select Product Type` -> `Select Mode` -> `檢查你的設定` -> `Downloading your settings`
-:::
 
 :::tip[設定期間的語言行為]
 您在初始化時選擇的語言會立即套用到精靈畫面，包括步驟標題與按鈕文字。
@@ -84,20 +85,18 @@ import TabItem from '@theme/TabItem';
 
 ## 如發生問題
 
-:::warning[`No Available Subscription`]
+:::warning[`沒有可用訂閱`]
 停止設定。請先請經理／管理員在 HQ 確認店舖訂閱可用，再繼續。他們應檢查店舖是否有可用的 X1 POS 席位、舊終端是否仍佔用席位，以及最近刪除的 POS 店舖設定是否已正確釋放席位。回報問題時，請提供這個畫面，讓對方看見正確的設定狀態。
 :::
 
-![`No Available Subscription` during first-time initialization](/img/manual/en/getting-started/gs-10-initialize-no-available-subscription.png)
+<PosScreen file="getting-started/gs-10-initialize-no-available-subscription.png" width={1024} height={768} caption="出現「沒有可用訂閱」時，無法點選「下一頁」。" />
 
-*此畫面表示所選店舖目前沒有可供 POS 設定使用的有效訂閱。*
-
-:::warning[Cannot continue from `Login with HQ`]
+:::warning[無法從 `登入 HQ` 繼續]
 檢查 HQ 登入資料與網路連線，然後重試。
 :::
 
 :::note[設定語言顯示不正確]
-返回 `Select language`，重新選擇語言後再繼續。
+返回 `選擇語言`，重新選擇語言後再繼續。
 :::
 
 :::note[下載步驟卡住]
@@ -107,5 +106,5 @@ import TabItem from '@theme/TabItem';
 ## 何時要找經理／管理員
 
 - HQ 帳號或店舖指派不正確
-- 您看到 `No Available Subscription`
+- 您看到 `沒有可用訂閱`
 - 清楚重試後仍無法完成設定

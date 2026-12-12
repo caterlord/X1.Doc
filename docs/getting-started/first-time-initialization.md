@@ -3,6 +3,7 @@ sidebar_position: 1
 title: First-Time Initialization
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -32,13 +33,17 @@ Store manager or setup owner preparing a terminal for first use.
 
    ![Step 3 - Select Brand and Shop](/img/manual/en/getting-started/gs-02-initialize-step2-brand-shop.png)
 
-4. On `Select Product Type`, choose the terminal product type, then tap `Next`.
+4. Tap the card for this device on `Select Product Type`. For a staff register, choose `POS`.
 
-   ![Step 4 - Select Product Type](/img/manual/en/getting-started/gs-03-initialize-step3-product-type.png)
+   Check the blue border and checkmark, then tap `Next`.
 
-5. On `Select Mode`, choose terminal mode and tap `Next`.
+   <PosScreen file="getting-started/gs-03-initialize-step3-product-type.png" width={1024} height={768} caption="The POS card shows a tablet with a menu and an order." />
 
-   ![Step 5 - Select Mode](/img/manual/en/getting-started/gs-step5-select-mode.png)
+5. For `POS` only, check `Select Mode`. Keep `Master` selected for the main register. If this tablet connects to an existing Master, choose `Slave`.
+
+   Tap `Next`. For other product types, setup goes straight to `Review your Settings`.
+
+   <PosScreen file="getting-started/gs-step5-select-mode.png" width={1024} height={768} caption="Master is selected by default. The bright tablet shows which role this device will have." />
 
 6. On `Review your Settings`, verify details and tap `Activate`.
 
@@ -56,10 +61,6 @@ Store manager or setup owner preparing a terminal for first use.
 - For a display or another companion device, check `Device name`. Keep the suggested name or enter one that helps staff identify the device during nearby pairing.
 
 See [Configure X1 Products](../functions/configure-x1-products) for instructions on pairing and renaming a display.
-
-:::note[Step list shown in the wizard]
-`Select language` -> `Login with HQ` -> `Select Brand and Shop` -> `Select Product Type` -> `Select Mode` -> `Review your Settings` -> `Downloading your settings`
-:::
 
 :::tip[Language behavior during setup]
 Your selected setup language is applied immediately during the wizard, including step titles and button text.
@@ -88,9 +89,7 @@ Your selected setup language is applied immediately during the wizard, including
 Stop setup. Ask manager/admin to verify the shop subscription in HQ before you continue. They should check whether the shop has an available X1 POS seat, whether an old terminal still occupies the seat, or whether a recently deleted POS shop profile released its seat correctly. When reporting the issue, share this screen so they can see the exact setup state.
 :::
 
-![`No Available Subscription` during first-time initialization](/img/manual/en/getting-started/gs-10-initialize-no-available-subscription.png)
-
-*This screen shows that the selected shop does not currently have an available subscription for the POS setup.*
+<PosScreen file="getting-started/gs-10-initialize-no-available-subscription.png" width={1024} height={768} caption="When No Available Subscription appears, Next is disabled." />
 
 :::warning[Cannot continue from `Login with HQ`]
 Check HQ credentials and internet connectivity, then retry.
