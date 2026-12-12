@@ -2,6 +2,8 @@
 title: 更多工具
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[适用对象]
 执行营运控制的经理与授权员工。
 :::
@@ -30,15 +32,15 @@ title: 更多工具
 - `Pickup Controller`（如果已启用）
 - `Queue Controller`（如果已启用）
 
+<PosScreen file="client/cl-23-manager-tools-page.png" width={1120} height={650} caption="按需要选择工具。可用的功能视收银机设置而定。" />
+
 ## 步骤
 
 1. 点按 `More Tools`。
 2. 选择你需要的工具卡片。
 3. 完成该工具的确认流程。
 
-## 你应该会看到
-
-![More Tools page](/img/manual/en/client/cl-23-manager-tools-page.png)
+<PosScreen file="getting-started/gs-11-second-approval.png" width={640} height={780} caption="需要第二人授权时，请由授权员工亲自输入自己的代码。" />
 
 ## 如果出现问题
 

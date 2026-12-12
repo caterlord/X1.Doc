@@ -2,6 +2,8 @@
 title: More Tools
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[Who this is for]
 Managers and authorized staff performing operational controls.
 :::
@@ -31,6 +33,8 @@ For hardware/device setup and printer troubleshooting, use `Devices`.
 - `Pickup Controller` (if enabled)
 - `Queue Controller` (if enabled)
 
+<PosScreen file="client/cl-23-manager-tools-page.png" width={1120} height={650} caption="Choose the tool for your task. The cards available depend on the register setup." />
+
 ## Steps
 
 1. Tap `More Tools`.
@@ -38,9 +42,7 @@ For hardware/device setup and printer troubleshooting, use `Devices`.
 3. Complete the confirmation flow for that tool.
 4. If POS asks for `Input authorizing staff code`, ask an authorized manager or staff member to enter their own code.
 
-## What you should see
-
-![More Tools page](/img/manual/en/client/cl-23-manager-tools-page.png)
+<PosScreen file="getting-started/gs-11-second-approval.png" width={640} height={780} caption="When asked for a second approval, let the authorizing staff member enter their own code." />
 
 ## If something goes wrong
 

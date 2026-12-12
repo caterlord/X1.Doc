@@ -90,7 +90,6 @@ Use this tab for customer-facing/pairing products:
 - Badges for failed print jobs, HQ-managed printers, or setup-required devices
 - Actions for maintenance (for example printer test/info)
 
-![Devices Printer tab](/img/manual/en/client/cl-01-devices-printer-tab.png)
 ![Printer Info status dialog](/img/manual/en/client/cl-02-devices-printer-info-status.png)
 ![Test Print result](/img/manual/en/client/cl-03-devices-test-print-result.png)
 

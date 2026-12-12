@@ -21,12 +21,34 @@ import TabItem from '@theme/TabItem';
 ## 步驟
 
 1. 在 `Select language` 選擇 `English`、`繁體中文` 或 `简体中文`，然後點選 `Next`。
+
+   ![Step 1 - 選擇 語言](/img/manual/en/getting-started/miss_0_select_language.png)
+
 2. 在 `Login with HQ` 輸入登入資料，然後點選 `Next`。
+
+   ![Step 2 - 登入 配合 HQ](/img/manual/en/getting-started/initialize-step1-hq-login.png)
+
 3. 在 `Select Brand and Shop` 選擇品牌與店舖，然後點選 `Next`。
+
+   ![Step 3 - 選擇 Brand 及 Shop](/img/manual/en/getting-started/gs-02-initialize-step2-brand-shop.png)
+
 4. 在 `Select Product Type` 選擇終端機產品類型，然後點選 `Next`。
+
+   ![Step 4 - 選擇 產品 Type](/img/manual/en/getting-started/gs-03-initialize-step3-product-type.png)
+
 5. 在 `Select Mode` 選擇終端機模式，然後點選 `Next`。
+
+   ![Step 5 - 選擇 Mode](/img/manual/en/getting-started/gs-step5-select-mode.png)
+
 6. 在 `檢查你的設定` 檢查資料後，點選 `Activate`。
+
+   ![員工 POS 設定畫面顯示建議的收銀機代碼（英文介面）。](/img/manual/en/getting-started/initialize-staff-pos-code.png)
+
+   ![顯示裝置設定畫面顯示建議的裝置名稱（英文介面）。](/img/manual/en/getting-started/initialize-device-name.png)
+
 7. 在 `Downloading your settings` 等待所有設定項目完成。
+
+   ![Step 7 - 下載您的設定](/img/manual/en/getting-started/gs-05-initialize-step6-downloading.png)
 
 ### 檢查終端機或裝置名稱
 
@@ -42,18 +64,6 @@ import TabItem from '@theme/TabItem';
 :::tip[設定期間的語言行為]
 您在初始化時選擇的語言會立即套用到精靈畫面，包括步驟標題與按鈕文字。
 :::
-
-## 你應該看到什麼
-
-![Step 1 - 選擇 語言](/img/manual/en/getting-started/miss_0_select_language.png)
-![Step 2 - 登入 配合 HQ](/img/manual/en/getting-started/initialize-step1-hq-login.png)
-![Step 3 - 選擇 Brand 及 Shop](/img/manual/en/getting-started/gs-02-initialize-step2-brand-shop.png)
-![Step 4 - 選擇 產品 Type](/img/manual/en/getting-started/gs-03-initialize-step3-product-type.png)
-![Step 5 - 選擇 Mode](/img/manual/en/getting-started/gs-step5-select-mode.png)
-![員工 POS 設定畫面顯示建議的收銀機代碼（英文介面）。](/img/manual/en/getting-started/initialize-staff-pos-code.png)
-
-![顯示裝置設定畫面顯示建議的裝置名稱（英文介面）。](/img/manual/en/getting-started/initialize-device-name.png)
-![Step 7 - 下載您的設定](/img/manual/en/getting-started/gs-05-initialize-step6-downloading.png)
 
 ## 後續設定
 

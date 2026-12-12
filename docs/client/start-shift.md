@@ -5,9 +5,6 @@ title: Start Shift
 
 import PosScreen from '@site/src/components/PosScreen';
 
-import Tabs from '@theme/Tabs';
-import TabItem from '@theme/TabItem';
-
 :::info[Who this is for]
 Cashiers and shift managers preparing a terminal before taking the first order.
 :::
@@ -20,24 +17,11 @@ Cashiers and shift managers preparing a terminal before taking the first order.
 
 ## Steps
 
-1. Enter your PIN and tap `SIGN IN`.
-2. Open `Devices` from the left menu.
-3. Go to `Printer` tab.
-4. Tap `Test Print` on the active printer.
-5. Confirm there is no `POS Code is required` warning.
-6. Return to `Ordering`.
-
-<Tabs>
-  <TabItem value="with-roster" label="With roster">
-1. Tap the roster button on the login screen.
-2. Tap `Clock In`.
-3. Continue with normal sign in.
-  </TabItem>
-  <TabItem value="without-roster" label="Without roster">
-1. If roster options are not shown, continue directly to normal sign in.
-2. No extra action is needed.
-  </TabItem>
-</Tabs>
+1. If your shop uses the roster, open it on the login screen and tap `Clock In`. Ask for approval if prompted, enter your own staff code and check the name and time. Skip this step if your shop does not use the roster.
+2. Enter your PIN and tap `SIGN IN`. Check that the correct shop opens.
+3. Open `Devices` → `Printer`. Select the receipt printer and tap `Test Print`.
+4. Check that paper comes out at the right counter and the text is readable. If the job was sent but nothing printed, [check the queue and connection](../functions/manage-printers.md).
+5. Open `Ordering`. Check the order type and menu before [taking the first order](./sales-flow.md).
 
 ## What you should see
 
@@ -45,9 +29,8 @@ Cashiers and shift managers preparing a terminal before taking the first order.
 - `Test print sent ... successfully` message appears
 - `Ordering` page loads table/order screen normally
 
-![Devices Printer tab](/img/manual/en/client/cl-01-devices-printer-tab.png)
-![Add Printer dialog](/img/manual/en/client/miss_3_device_printer_add.png)
-![Printer added successfully](/img/manual/en/client/miss_4_device_printer_add_completed.png)
+<PosScreen file="functions/fn-printer-status-badges.png" width={1040} height={425} caption="Locate the receipt printer by name. Check its status and use the controls on that row." />
+
 ![Printer Info status dialog](/img/manual/en/client/cl-02-devices-printer-info-status.png)
 ![Test Print result](/img/manual/en/client/cl-03-devices-test-print-result.png)
 

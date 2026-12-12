@@ -21,6 +21,13 @@ import TabItem from '@theme/TabItem';
 
 ## 選擇正確的付款模式
 
+以總額 42 的訂單為例，先詢問客人如何付款。
+
+- 一人付 42 → `金額`。
+- 兩人分別付 20 和 22 → `按金額分單`。收到第一筆款項後，先確認 `未付` 顯示 22，再收下一筆。
+- 各自支付自己的餐點 → `按項目分單`。先確認共用餐點由誰支付。
+- 客人預付款項 → `訂金`。先核對餘額，再確認是否已付清。
+
 <Tabs>
   <TabItem value="amount" label="單一金額">
 1. 保持在 `金額`。
@@ -29,24 +36,36 @@ import TabItem from '@theme/TabItem';
 4. 如果 `付款方式` 顯示很多選項，點選 `上一頁` 或 `下一頁` 來切換頁面。
 5. 輸入金額，然後點選 `付款`。
 6. 確認付款行更新正確。
+
+<PosScreen file="client/cl-13-checkout-payment-methods-more.png" width={940} height={710} caption="核對總額，在右側選擇付款方式。金額旁的鉛筆可填寫付款備註。" />
+
   </TabItem>
   <TabItem value="split-amount" label="按金額分單">
 1. 點選 `按金額分單`。
 2. 先加入第一筆部分付款與付款方式。
 3. 再加入剩餘付款，直到 `未付` 變成 0。
 4. 點選 `付款`。
+
+<PosScreen file="client/cl-14-checkout-split-by-amount.png" width={940} height={710} caption="確認第一筆付款為 20，尚欠 22，再加入下一筆付款。" />
+
   </TabItem>
   <TabItem value="deposit" label="訂金">
 1. 點選 `Deposit`。
 2. 選擇付款方式與金額。
 3. 如有需要，填入 `訂金備註`。
 4. 點選 `付款`。
+
+<PosScreen file="client/cl-15-checkout-deposit-tab.png" width={940} height={710} caption="預收款項時使用訂金分頁。如有需要，可在左下方加入備註。" />
+
   </TabItem>
   <TabItem value="split-item" label="按品項分單">
 1. 點選 `按項目分單`。
 2. 用 `>` 或 `全部` 移動品項。
 3. 點選 `下一頁`。
 4. 完成每張分單的付款。
+
+<PosScreen file="client/cl-16-checkout-split-by-item.png" width={940} height={710} caption="選擇左側餐點，用箭頭移動。繼續前先核對右側清單。" />
+
   </TabItem>
 </Tabs>
 
@@ -66,13 +85,8 @@ import TabItem from '@theme/TabItem';
 4. 對於 `Deposit`，請在 `付款` 前點選 `訂金備註`。
 5. 完成結帳前，確認備註已儲存。
 
-<PosScreen file="client/cl-13-checkout-payment-methods-more.png" width={940} height={710} caption="點按「更多」查看其他付款方式。點按已付金額旁的鉛筆可輸入付款備註。" />
-
 ## 你應該看到什麼
 
-![按金額分單的結帳畫面](/img/manual/en/client/cl-14-checkout-split-by-amount.png)
-![結帳訂金分頁](/img/manual/en/client/cl-15-checkout-deposit-tab.png)
-![按品項分單的結帳畫面](/img/manual/en/client/cl-16-checkout-split-by-item.png)
 - 結帳時，當您修改加購項目或折扣後，`四捨五入` 與總金額會一起更新
 - `已付` 摘要區會顯示可編輯 `付款備註` 的按鈕
 
@@ -83,7 +97,9 @@ import TabItem from '@theme/TabItem';
 :::
 
 :::tip[付款失敗]
-只有在狀態明確顯示失敗／取消時，才重試一次。如果還是失敗，請依店舖政策改用其他方式。
+如付款結果不明，請停止操作。切勿重試、改用其他付款方式或另開新單。請經理[核對付款](../client/payment-errors-and-retry.md)。
+
+只有在付款失敗或已取消、確認沒有扣款，而且店舖允許時，才可重試一次。
 :::
 
 :::note[離開結帳後桌台仍然鎖定]

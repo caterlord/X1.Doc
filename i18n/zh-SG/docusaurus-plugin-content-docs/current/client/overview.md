@@ -3,20 +3,31 @@ sidebar_position: 1
 title: Client 总览
 ---
 
-## 范围
+请按目前的工作选择指南。如遇到问题，可[按症状查找解决方法](../reference/troubleshooting.md)。
 
-Client 应用负责店内交易处理与班次操作。
+## 当班流程
 
-## 主要区域
+- [日常作业 SOP](./daily-operations.md)
+- [开班](./start-shift.md)
+- [销售流程](./sales-flow.md)
+- [结账与收款](./checkout-and-payments.md)
+- [付款错误与重试](./payment-errors-and-retry.md)
+- [退款与作废](./refunds-and-voids.md)
+- [日结](./end-of-day.md)
 
-- 点餐与开单
-- 品项搜寻／扫码
-- 折扣与调整控制
-- 付款与收据处理
-- 班次结束／日结操作
+## 查单和店内服务
 
-## 建议阅读顺序
+- [订单总览](./orders-overview.md)
+- [在线订单](./online-orders.md)
+- [订位](./reservations.md)
+- [库存](./inventory.md)
 
-1. 销售流程
-2. 退款与作废
-3. 日结
+## 设备和店铺管理
+
+- [设备](./devices.md)
+- [报表](./reports.md)
+- [更多工具](./more-tools.md)
+- [设置](./settings.md)
+- [信息](./info.md)
+
+[查找操作步骤](../functions/overview.md) · [功能对照表](../reference/function-feature-map.md)

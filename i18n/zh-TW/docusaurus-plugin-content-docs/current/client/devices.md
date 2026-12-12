@@ -90,7 +90,6 @@ import TabItem from '@theme/TabItem';
 - 列印失敗工作、HQ 管理印表機或需要設定裝置的標記
 - 維護用動作，例如印表機測試與資訊
 
-![裝置 印表機 tab](/img/manual/en/client/cl-01-devices-printer-tab.png)
 ![Printer Info status dialog](/img/manual/en/client/cl-02-devices-printer-info-status.png)
 ![Test Print result](/img/manual/en/client/cl-03-devices-test-print-result.png)
 

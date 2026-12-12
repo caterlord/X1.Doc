@@ -3,6 +3,8 @@ sidebar_position: 8
 title: Apply Service Charge
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -18,6 +20,8 @@ Cashiers who need to add or remove service charge before checkout.
 
 ## Steps
 
+<PosScreen file="client/cl-58-adjustments-menu.png" width={1000} height={590} caption="Open the three-dot menu. The third and fourth buttons apply or cancel a service charge." />
+
 <Tabs>
   <TabItem value="apply-service-charge" label="Apply Service Charge">
 1. Open the target order in `Ordering`.
@@ -26,14 +30,16 @@ Cashiers who need to add or remove service charge before checkout.
 4. If `Apply Service Charge` is on another page, tap `Previous` or `Next`.
 5. Select the service charge option.
 6. Confirm the service charge.
+
+<PosScreen file="client/cl-10-apply-service-charge-dialog.png" width={690} height={535} caption="Check the rate before selecting a service charge. Your shop sets the available rates." />
+
   </TabItem>
   <TabItem value="cancel-service-charge" label="Cancel Service Charge">
 1. Open the target order in `Ordering`.
 2. Tap the function button.
 3. In `Select Function`, tap `Cancel Service Charge`.
 4. If `Cancel Service Charge` is on another page, tap `Previous` or `Next`.
-5. Select the service charge you want to remove.
-6. Confirm the cancellation.
+5. Check that the service charge is gone and the total has changed.
   </TabItem>
 </Tabs>
 
@@ -41,8 +47,6 @@ Cashiers who need to add or remove service charge before checkout.
 
 - After `Apply Service Charge`, the order shows a service charge line and a higher total.
 - After `Cancel Service Charge`, the service charge line is removed and the total returns.
-
-![Apply Service Charge dialog: choose a service charge for this order](/img/manual/en/client/cl-10-apply-service-charge-dialog.png)
 
 ## If something goes wrong
 

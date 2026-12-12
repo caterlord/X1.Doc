@@ -29,6 +29,8 @@ import TabItem from '@theme/TabItem';
 
 ## 步驟
 
+<PosScreen file="getting-started/gs-10-login-quick-language-switch.png" width={1050} height={745} caption="輸入 PIN 前，先核對右上方的店舖名稱。" />
+
 <Tabs>
   <TabItem value="quick-language-switch" label="快速切換語言（如有顯示）">
 1. 在登入畫面點選圓形語言按鈕（`EN` / `繁` / `简`）。
@@ -44,19 +46,19 @@ import TabItem from '@theme/TabItem';
 1. 在登入畫面點選出勤按鈕。
 2. 在班次開始時點選 `Clock In`，或在班次結束時點選 `Clock Out`。
 3. 然後照常登入。
+
+![登入出勤彈出面板](/img/manual/en/getting-started/gs-07-login-roster-flyout.png)
+
   </TabItem>
   <TabItem value="sign-out" label="登出">
 1. 前往桌台／訂單畫面。
 2. 點選右上角紅色登出按鈕。
 3. 確認返回登入畫面。
+
+<PosScreen file="getting-started/gs-12-register-navigation.png" width={1190} height={940} caption="左側可切換功能，右上角的紅色按鈕可登出。" />
+
   </TabItem>
 </Tabs>
-
-## 你應該看到什麼
-
-<PosScreen file="getting-started/gs-10-login-quick-language-switch.png" width={1050} height={745} caption="輸入 PIN 前，可用右上角的語言按鈕切換語言。" />
-
-![登入出勤彈出面板](/img/manual/en/getting-started/gs-07-login-roster-flyout.png)
 
 ## 如果出現問題
 

@@ -3,35 +3,31 @@ sidebar_position: 1
 title: 收銀端總覽
 ---
 
-## 收銀端會涵蓋什麼
+請按目前的工作選擇指南。如遇到問題，可[按症狀查找解決方法](../reference/troubleshooting.md)。
 
-收銀端會處理門店端操作，由登入一直到日結。
+## 當班流程
 
-## 核心流程區塊
+- [每日營運 SOP](./daily-operations.md)
+- [開班](./start-shift.md)
+- [銷售流程](./sales-flow.md)
+- [結賬與付款](./checkout-and-payments.md)
+- [付款錯誤與重試](./payment-errors-and-retry.md)
+- [退款與作廢](./refunds-and-voids.md)
+- [日結](./end-of-day.md)
 
-1. `開班`：登入、出勤、裝置檢查
-2. `銷售流程`：堂食 / 訂單、品項、加配料、傳送 / 結束
-3. `結賬與付款`：金額 / 分單 / 訂金 / 按品項分單付款
-4. `退款與作廢`：進行中作廢和已完成訂單退回流程
-5. `日結`：經理日結和結算控制
+## 查單和店內服務
 
-## 主要畫面
+- [訂單總覽](./orders-overview.md)
+- [線上訂單](./online-orders.md)
+- [訂位](./reservations.md)
+- [庫存](./inventory.md)
 
-- `登入`
-- `點餐`
-- `線上訂單`
-- `訂單總覽`
-- `庫存`
-- `訂單`（未完成 / 已完成）
-- `結賬`
-- `裝置`
-- `報表`
-- `更多工具`
-- `設定`
-- `資訊`
+## 設備和店舖管理
 
-## 如何使用本手冊
+- [裝置](./devices.md)
+- [報表](./reports.md)
+- [更多工具](./more-tools.md)
+- [設定](./settings.md)
+- [資訊](./info.md)
 
-- 需要逐班處理：**當班作業**
-- 需要了解單一畫面 / 模組：**畫面指南**
-- 需要查一個明確功能：**功能指南**
+[查找操作步驟](../functions/overview.md) · [功能對照表](../reference/function-feature-map.md)

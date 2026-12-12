@@ -3,71 +3,42 @@ sidebar_position: 2
 title: Daily Operations SOP
 ---
 
-import Tabs from '@theme/Tabs';
-import TabItem from '@theme/TabItem';
+import PosScreen from '@site/src/components/PosScreen';
 
-:::info[Who this is for]
-Cashiers and shift managers running daily store operations.
-:::
+For cashiers and shift managers. Use this checklist on a register that has already been [activated](../getting-started/first-time-initialization.md). New staff can follow the [first sale example](../getting-started/quick-start-15-mins.md).
 
-## Before you start
+## Open the shift
 
-- Terminal is online
-- Staff accounts are available
-- Printer is ready
+1. Check the shop name and business date. If either is wrong, stop and ask the manager to check the [shop schedule](../hq/store-settings/workday-schedule.md) and terminal assignment.
+2. [Clock in if required and sign in](./start-shift.md) with your own PIN.
+3. Check [device alerts](./devices.md). Run a test print and confirm which printer produced the slip. Check the payment terminal you plan to use.
+4. Open `Ordering`. Check the expected tables or order type and one familiar item and price. Report missing items before taking orders.
 
-## SOP checklists
+**Ready for service** means staff can find the right menu and use the required equipment. You do not need to make a live sale to test the register.
 
-<Tabs>
-  <TabItem value="opening" label="Opening">
-1. Sign in and `Clock In` (if enabled).
-2. Open `Devices` and run `Test Print`.
-3. Confirm shop name and business date/time.
-4. Open `Ordering` and verify table screen loads.
-5. Open checkout once and verify payment methods are available.
-  </TabItem>
-  <TabItem value="during-shift" label="During shift">
-1. Send orders promptly after item confirmation.
-2. Re-check device status after printer/network alerts.
-3. Use split payment modes only when customer requests.
-4. Add remarks when policy requires audit trail.
-5. Assign one owner to resolve each payment incident.
-  </TabItem>
-  <TabItem value="handover" label="Handover">
-1. Stop creating new orders on handover terminal.
-2. Complete or clearly hand over in-progress checkouts.
-3. Confirm pending void/return items are manager-approved.
-4. Hand over unresolved incidents with transaction IDs.
-  </TabItem>
-  <TabItem value="closing" label="Closing">
-1. Resolve active orders and pending payments.
-2. Confirm no cashier is stuck in checkout processing.
-3. Complete pay in/out entries.
-4. Ensure manager is ready for day-end.
-5. Run day-end and confirm completion.
-  </TabItem>
-</Tabs>
+<PosScreen file="client/cl-52-devices-alert-badges.png" width={1160} height={940} caption="A red badge flags a device that needs attention. Open the marked tab before service." />
 
-## What good operations look like
+## During service
 
-- No blocked printer/payment issues at shift start
-- Clear ownership for any incident
-- No unresolved checkout at day-end
+- [Take an order](./sales-flow.md) and read back special requests before sending it.
+- [Track a pickup](./online-orders.md) or [check a reservation](./reservations.md) by matching the reference and time.
+- [Update availability](./inventory.md) when an item runs out. Check whether the item is unavailable or just limited before changing it.
+- [Take payment](./checkout-and-payments.md). If the result is unclear, assign one person to [check the payment](./payment-errors-and-retry.md). Tell the other cashiers to hold that order.
 
-## If something goes wrong
+## Hand over without closing the day
 
-:::warning[Payment status is unclear]
-Stop repeated retries and escalate immediately to manager.
-:::
+1. Stop starting new transactions on this register. Wait for any payment in progress.
+2. Open `Orders Overview` → `Open` with the incoming cashier. Match each open order to a table or pickup and name the person taking it over.
 
-:::warning[Device remains unavailable]
-Run basic checks once, then escalate instead of repeated attempts.
-:::
+   <PosScreen file="client/cl-26-orders-overview-tabs-list.png" width={1150} height={540} caption="Match the table, transaction number and total before handing over an open order." />
 
-## When to ask manager/admin
+3. Point out pending approvals, printer problems and any payments still being checked. Record the next action and who owns it.
+4. Once the register is clear of active checkouts, [sign out](../getting-started/access-and-navigation.md). The next cashier signs in with their own PIN.
 
-- `POS Code` or critical settings must be changed
-- Refund/void requires approval
-- Day-end warning/validation blocks closure
+**Example handover** — A02, transaction 1042, 18:10, amount 42. Terminal approved, POS result unclear. Sam is checking the payment. Do not collect again.
 
-Reference: `client/end-of-day`, `reference/troubleshooting`
+## Close the business day
+
+**Manager only.** Reconcile payments, [cash movements](../functions/pay-in-pay-out.md) and [reports](./reports.md) for the same business date. Resolve discrepancies before [running day-end](./end-of-day.md). If service continues under the next shift, stop at handover.
+
+[Find a problem by symptom](../reference/troubleshooting.md) · [POS screen guide](./overview.md)

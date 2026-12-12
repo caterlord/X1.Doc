@@ -29,6 +29,8 @@ You will see:
 
 ## Steps
 
+<PosScreen file="getting-started/gs-10-login-quick-language-switch.png" width={1050} height={745} caption="Check the shop name at the top right before entering your PIN." />
+
 <Tabs>
   <TabItem value="quick-language-switch" label="Quick language switch (if shown)">
 1. Tap the round language button (`EN` / `繁` / `简`) on login screen.
@@ -44,19 +46,19 @@ You will see:
 1. Tap roster button on login screen.
 2. Tap `Clock In` at shift start, or `Clock Out` at shift end.
 3. Continue sign in as normal.
+
+![Login with roster flyout](/img/manual/en/getting-started/gs-07-login-roster-flyout.png)
+
   </TabItem>
   <TabItem value="sign-out" label="Sign out">
 1. Go to table/order screen.
 2. Tap top-right red sign-out button.
 3. Confirm you return to login screen.
+
+<PosScreen file="getting-started/gs-12-register-navigation.png" width={1190} height={940} caption="Find the modules on the left. The red button at the top right signs you out." />
+
   </TabItem>
 </Tabs>
-
-## What you should see
-
-<PosScreen file="getting-started/gs-10-login-quick-language-switch.png" width={1050} height={745} caption="Use the language button at the upper right before entering your PIN." />
-
-![Login with roster flyout](/img/manual/en/getting-started/gs-07-login-roster-flyout.png)
 
 ## If something goes wrong
 

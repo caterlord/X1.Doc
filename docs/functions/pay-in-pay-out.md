@@ -19,6 +19,9 @@ Cashiers and shift managers who record cash drawer movements during service.
 ## Steps
 
 1. Tap `More Tools`.
+
+   <PosScreen file="client/cl-23-manager-tools-page.png" width={1120} height={650} caption="Choose the tool for your task. The cards available depend on the register setup." />
+
 2. Tap `Pay In / Pay Out`.
 
    <PosScreen file="functions/fn-pay-in-out-dialog.png" width={990} height={710} caption="Review the drawer history before recording cash in or out." />
@@ -35,8 +38,6 @@ Cashiers and shift managers who record cash drawer movements during service.
 
 - A new record appears in the `Pay In / Pay Out` list with updated `Reason`, `Amount`, `User`, and `Time`.
 - A pay-in/pay-out slip prints if slip printing is enabled in your store.
-
-![More Tools page](/img/manual/en/client/cl-23-manager-tools-page.png)
 
 ## If something goes wrong
 

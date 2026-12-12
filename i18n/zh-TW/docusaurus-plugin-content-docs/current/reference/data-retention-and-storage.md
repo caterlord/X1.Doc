@@ -3,6 +3,8 @@ sidebar_position: 3
 title: 資料保留與儲存
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[適用對象]
 店舖經理、業主，以及需要了解 POS 資料保留時間的支援聯絡人。
 :::
@@ -31,6 +33,8 @@ title: 資料保留與儲存
 | 本機 POS 資料庫（訂單／設定／裝置資料） | 沒有一般的年齡式自動清除 | 資料會保留，直到業務操作移除、同步清掉相關佇列，或裝置／店舖資料被重設 | 終端機退役時，請依公司流程歸檔或重設資料 |
 | 雲端支援上傳檔案（手冊日誌上傳、當機報表上傳） | 保留時間取決於雲端政策 | 本使用者手冊未定義固定的雲端自動刪除時間 | 請與管理員／IT 確認公司政策 |
 
+<PosScreen file="client/cl-50-settings-operation-clearing-local-transaction-retention.png" width={1240} height={565} caption="檢查這台收銀機保留記錄的天數。增加天數無法還原已刪除的記錄。" />
+
 ## 重要行為
 
 :::warning[清理是由操作觸發的支援日誌流程]
@@ -40,6 +44,8 @@ title: 資料保留與儲存
 :::tip[實務建議]
 對忙碌店舖，建議每週或每月在 `Info` > `Export Logs` 檢查一次：把支援需要的檔案上傳後，移除不再需要的舊檔案。
 :::
+
+<PosScreen file="client/cl-38-info-log-file-selection-export-upload-remove.png" width={520} height={470} caption="匯出或刪除前，先核對記錄檔的日期。" />
 
 ## 建議的店舖政策
 

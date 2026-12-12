@@ -3,96 +3,43 @@ sidebar_position: 7
 title: End of Day
 ---
 
-import Tabs from '@theme/Tabs';
-import TabItem from '@theme/TabItem';
+import PosScreen from '@site/src/components/PosScreen';
 
 :::danger[Manager only]
-Day-end is irreversible and must be run by manager role.
+Day-end is irreversible. For a change of cashier, use the [shift handover](../client/daily-operations.md). Leave the business day open if any payment is uncertain.
 :::
 
-:::info[Who this is for]
-Shift manager closing business day and store owner supervising end-of-day controls.
-:::
+## Before you close
 
-## Before you start
+1. Open `Orders Overview` → `Open`. Check each order with the cashier. Resolve outstanding orders and [uncertain payments](./payment-errors-and-retry.md) before closing.
+2. Check [cash paid in and out](../functions/pay-in-pay-out.md). Compare the drawer count with the opening float plus cash collected and paid in, less cash refunds and payouts. Investigate differences before proceeding.
+3. Compare electronic payments with the provider totals for the same period. Record any differences and check the individual transactions.
+4. Check the [printer](../functions/manage-printers.md) and `Settings` → `Report` → `Daily Report Sections`. Use `Show advanced sections` if needed.
 
-- Resolve all active orders/checkouts
-- Confirm pending payments are finalized
-- Complete required pay in/out records
-- Verify business date/time is correct
-- Confirm `Settings` -> `Report` has the day-end sections your store wants to print
+<PosScreen file="client/cl-49-settings-report-day-end-sections.png" width={1240} height={565} caption="Check the report sections you need before closing the day." />
 
-## Steps
+## Close the correct business day
 
-1. Open `More Tools`.
-2. Tap `Day-end`.
+Open `More Tools` → `Day-end`.
 
-<Tabs>
-  <TabItem value="current-day" label="Day-end current">
-1. Tap `Day-end current`.
-2. Read warning and tap `OK`.
-3. Wait for completion.
-  </TabItem>
-  <TabItem value="selected-day" label="Day-end selected day">
-1. Select target date.
-2. Tap `Day-end selected day`.
-3. Read warning and tap `OK`.
-4. Wait for completion.
-  </TabItem>
-</Tabs>
+<PosScreen file="client/cl-23-manager-tools-page.png" width={1120} height={650} caption="Choose the tool for your task. The cards available depend on the register setup." />
 
-:::tip[Selected-day behavior]
-`Day-end selected day` now closes and writes turnover using the date you selected.  
-If that date was already processed, POS blocks running day-end again for the same date.
-:::
+- `Day-end current` closes the pending business period shown. Check its start and end times against the [shop schedule](../hq/store-settings/workday-schedule.md). A shop closing after midnight may still be finishing yesterday’s business.
+- `Day-end selected day` closes the specific business date you select. Use it only when you have verified which date is outstanding. The turnover is recorded for that date.
 
-:::note[Printed report content]
-The printed day-end report follows `Settings` -> `Report` -> `Daily Report Sections`.
-If a section is missing from the printout, check that setting before you run day-end again on a later business day.
-:::
+<PosScreen file="client/cl-24-day-end-dialog.png" width={980} height={660} caption="Check the pending period on the left before using the date picker on the right." />
 
-:::note[Local history cleanup after day-end]
-After a successful day-end, POS may also clean older closed workday transaction history from this device based on `Settings` -> `General` -> `Clearing` -> `Local Transaction Retention (Days)`.
-Open workdays and unclosed orders are not removed by this cleanup.
-:::
+<PosScreen file="client/cl-25-day-end-warning.png" width={920} height={400} caption="This is the last chance to cancel. Confirm only after checking the business period." />
 
-## What you should see
+Read the warning. If the period is correct and all checks are complete, confirm once. Wait for `Day-end completed`. POS signs you out after a successful close.
 
-![More Tools page](/img/manual/en/client/cl-23-manager-tools-page.png)
+## Check the result
 
-![Day-end dialog](/img/manual/en/client/cl-24-day-end-dialog.png)
-![Day-end irreversible warning](/img/manual/en/client/cl-25-day-end-warning.png)
+Sign back in to check `Reports` → `Sales Report` for the same business period. Compare the date and totals with the closing records. Keep the report with the cash count and terminal totals.
 
-## If something goes wrong
+- **An open order blocks closing.** Find the order in [Orders Overview](./orders-overview.md). Check with the cashier before making changes. Do not void a genuine sale to clear the warning.
+- **No pending day or already processed.** Check the original report and the schedule. POS blocks duplicate day-end. Do not choose another date to bypass the message.
+- **Nothing printed.** Check the [print queue](../functions/manage-printers.md). To print the sales report, open [Reports](./reports.md) and use `Print`. Never repeat day-end for a printout. Adjust missing report sections before the next close.
+- **The date or totals look wrong, or completion is uncertain.** Stop and give the administrator the shop, register, business period, exact message and expected and actual totals.
 
-:::warning[No pending business day / validation blocked]
-Re-check business date and unresolved transactions, then retry once.
-:::
-
-:::warning[`Day-end has already been processed for the selected day`]
-This date is already closed. Select another date, or verify the existing report instead of re-running day-end.
-:::
-
-:::note[Warning prompt appears]
-This is expected behavior. Day-end is a high-risk irreversible action.
-:::
-
-:::warning[Printed report is missing sections]
-Open `Settings` -> `Report` and review `Daily Report Sections` plus any `Advanced Sections` toggles, then use the updated setup for the next business day.
-:::
-
-## Do and don't
-
-:::tip[Do]
-Confirm order/payment closure before day-end and keep one manager owner for the process.
-:::
-
-:::danger[Don't]
-Do not run day-end while any payment outcome is still unclear.
-:::
-
-## When to ask admin
-
-- Business date appears incorrect
-- Day-end remains blocked after manager retry
-- Day-end result is inconsistent with reports
+After closing, older local history may be removed according to `Settings` → `Operation` → `Clearing`. This [cleanup](../reference/data-retention-and-storage.md) excludes open workdays and unclosed orders.

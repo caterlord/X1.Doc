@@ -3,6 +3,8 @@ sidebar_position: 3
 title: Navigation and Modules
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 ## Left Sidebar Modules
 
 Staff terminals use these sidebar modules:
@@ -17,7 +19,7 @@ Staff terminals use these sidebar modules:
 - `Settings`
 - `Info`
 
-![Left sidebar modules](/img/manual/en/getting-started/gs-08-left-sidebar-modules.png)
+<PosScreen file="getting-started/gs-12-register-navigation.png" width={1190} height={940} caption="Find the modules on the left. The red button at the top right signs you out." />
 
 ## Main Operator Areas
 
@@ -41,4 +43,4 @@ Footer counters show:
 - `Available`
 - `Occupied`
 
-![Table page overview](/img/manual/en/getting-started/gs-09-table-page-overview.png)
+<PosScreen file="client/cl-37-ordering-table-view-toggle-floorplan-tablelist.png" width={1080} height={580} caption="Use the round map button in the bottom right to switch table views." />

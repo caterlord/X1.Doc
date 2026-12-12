@@ -37,6 +37,9 @@ import TabItem from '@theme/TabItem';
   </TabItem>
   <TabItem value="deposit" label="預付">
 顯示與訂金相關的交易。
+
+<PosScreen file="client/cl-59-orders-deposit.png" width={1190} height={370} caption="核對已付訂金 20 和訂單總額 42。" />
+
   </TabItem>
   <TabItem value="search" label="搜尋">
 可在搜尋視窗中按支援欄位搜尋。

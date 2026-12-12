@@ -3,6 +3,8 @@ sidebar_position: 4
 title: 角色与权限
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 ## POS X1 中的终端角色
 
 已配置的终端角色包括：
@@ -44,6 +46,8 @@ POS 操作权限在 HQ 的 `POS Settings` -> `POS Users` -> `User Groups` 管理
 
 如果服务期间出现这些提示，请停止并找经理或已授权员工，不要随意重试其他员工代码。
 
+<PosScreen file="getting-started/gs-11-second-approval.png" width={640} height={780} caption="需要第二人授权时，请由授权员工亲自输入自己的代码。" />
+
 ## 功能显示说明
 
 有些操作只有在配置启用后才会出现：
@@ -57,7 +61,7 @@ POS 操作权限在 HQ 的 `POS Settings` -> `POS Users` -> `User Groups` 管理
 
 ## 需要立即交由经理处理的情况
 
-- 重试后付款结果仍然不明确
+- 如付款结果不明，请停止操作。切勿重试、改用其他付款方式或另开新单。请经理[核对付款](../client/payment-errors-and-retry.md)。
 - 作废/退货被阻止或受政策限制
 - 必须修改 `POS Code` 或设备设置
 - 日结无法正常进行

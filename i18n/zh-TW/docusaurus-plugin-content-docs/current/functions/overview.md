@@ -3,15 +3,37 @@ sidebar_position: 1
 title: 功能指南總覽
 ---
 
-:::info[本節用途]
-情境頁面最適合訓練。當您只需要快速完成一個精確操作時，功能頁面最合適。
-:::
+請按目前的工作選擇指南。如遇到問題，可[按症狀查找解決方法](../reference/troubleshooting.md)。
 
-本節適合一頁只講一個任務，例如：
+## 開單和修改訂單
 
-- 點餐功能（折扣、服務費、轉枱、外賣訂單聯絡資料、訂單類型切換、分拆／合併、會員登入、Octopus Settlement）
-- 結帳與已完成訂單功能（付款、作廢／退回、重開、重印）
-- 裝置功能（印表機管理、付款／輸入／X1 設定）
-- 更多工具功能（代收／代支、日結）
+- [登入](./sign-in.md)
+- [會員登入](./member-login.md)
+- [轉枱](./change-table.md)
+- [訂單聯絡資料](./order-contact.md)
+- [轉為堂食或轉為外賣](./to-dine-in-to-takeaway.md)
+- [套用折扣](./apply-discount.md)
+- [套用服務費](./apply-service-charge.md)
+- [分拆 / 合併交易](./split-merge-transaction.md)
 
-如果您想看完整索引，請使用 [功能與特性索引](../reference/function-feature-map)。
+## 收款和更正交易
+
+- [付款](./take-payment.md)
+- [重印收據](./reprint-receipt.md)
+- [作廢與退回](./void-vs-return.md)
+- [重開訂單](./reopen-order.md)
+
+## 管理設備
+
+- [管理印表機](./manage-printers.md)
+- [設定付款設備](./configure-payment-devices.md)
+- [設定輸入設備](./configure-input-devices.md)
+- [設定 X1 Products](./configure-x1-products.md)
+
+## 對帳和日結
+
+- [代收 / 代支](./pay-in-pay-out.md)
+- [八達通結算](./octopus-settlement.md)
+- [日結](./day-end.md)
+
+[瀏覽 POS 畫面](../client/overview.md) · [功能對照表](../reference/function-feature-map.md)

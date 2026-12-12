@@ -37,6 +37,9 @@ Shows completed transactions for return/reprint/reopen workflows.
   </TabItem>
   <TabItem value="deposit" label="Deposit">
 Shows deposit-related transactions.
+
+<PosScreen file="client/cl-59-orders-deposit.png" width={1190} height={370} caption="Check the recorded deposit of 20 against the order total of 42." />
+
   </TabItem>
   <TabItem value="search" label="Search">
 Lets you search by supported fields from the search dialog.

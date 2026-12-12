@@ -3,6 +3,8 @@ sidebar_position: 3
 title: Data Retention and Storage
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 :::info[Who this is for]
 Store managers, owners, and support contacts who need to know how long POS data is typically kept.
 :::
@@ -28,9 +30,11 @@ Use this page when you need to answer:
 | Export/upload log list files (including startup diagnostics logs) | About 30 days for normal logs, about 10 days for uploaded-copy area | Cleanup runs when opening the log file selection flow | Open `Info` > `Export Logs` regularly and remove unneeded files |
 | Customer display media cache | No fixed auto-expiry | Replaced by newer files or removed manually | Clear old files during device maintenance if storage is tight |
 | Receipt logo cache | No fixed age-based expiry | Refreshes when settings/configuration change | No routine action unless branding changes or storage is constrained |
-| Local closed-workday transaction history on this device | 1 to 90 days, based on `Settings` -> `General` -> `Clearing` -> `Local Transaction Retention (Days)` | Older closed workdays are removed from this device after day-end or scheduled cleanup once they are outside the retention window | Set the retention window to match how much recent local history your store needs. Increasing the value later does not restore already-removed local history |
+| Local closed-workday transaction history on this device | 1 to 90 days, based on `Settings` -> `Operation` -> `Clearing` -> `Local Transaction Retention (Days)` | Older closed workdays are removed from this device after day-end or scheduled cleanup once they are outside the retention window | Set the retention window to match how much recent local history your store needs. Increasing the value later does not restore already-removed local history |
 | Local current-workday, config, and device data | No general age-based auto purge | Data remains until business actions remove it, sync clears related queues, or device/shop data is reset | Follow business archive/reset process when decommissioning terminals |
 | Cloud support uploads (manual log uploads, crash-report uploads) | Retention depends on cloud policy | This user manual does not define a fixed cloud auto-delete timeline | Confirm your company policy with admin/IT |
+
+<PosScreen file="client/cl-50-settings-operation-clearing-local-transaction-retention.png" width={1240} height={565} caption="Check the number of days kept on this register. Increasing it cannot restore deleted history." />
 
 ## Important behavior to know
 
@@ -46,6 +50,8 @@ Some cleanup runs only when specific support actions are used (for example openi
 For busy stores, review logs weekly or monthly in `Info` > `Export Logs`: upload files needed by support, then remove old unneeded files.
 :::
 
+<PosScreen file="client/cl-38-info-log-file-selection-export-upload-remove.png" width={520} height={470} caption="Check the dates of the log files before selecting any for export or removal." />
+
 ## Suggested store policy (recommended)
 
 1. Keep recent logs available for support investigations.
@@ -55,5 +61,5 @@ For busy stores, review logs weekly or monthly in `Info` > `Export Logs`: upload
 
 ## Related pages
 
-- [Info](../client/info)
-- [Troubleshooting](./troubleshooting)
+- [Info](../client/info.md)
+- [Troubleshooting](./troubleshooting.md)

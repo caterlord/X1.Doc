@@ -38,7 +38,7 @@ Cashiers taking orders before payment.
 </Tabs>
 
 :::note[Takeaway contact details]
-If you need the customer name or phone number on takeaway printouts, use `Order Contact` from the function menu. See [Function guide](../functions/order-contact).
+If you need the customer name or phone number on takeaway printouts, use `Order Contact` from the function menu. See [Function guide](../functions/order-contact.md).
 :::
 
 ## What you should see
@@ -51,6 +51,8 @@ If you need the customer name or phone number on takeaway printouts, use `Order 
 - If the item has linked modifier groups and HQ has `Auto-show modifier groups on POS` on for that item, the modifier selection opens immediately after you add the item
 - If the item has linked meal-set groups, the meal-set selection opens so staff can choose the required combo items
 - On takeaway orders, saved customer contact details appear under the order header
+
+![Order action buttons: Send / Link ODO / Checkout](/img/manual/en/client/cl-11-order-send-close-checkout.png)
 
 ## Table screen view toggle
 
@@ -89,19 +91,15 @@ Tap the three-dot function button to access:
 
 Use these detailed guides:
 
-- `Apply Discount`: [Function guide](../functions/apply-discount)
-- `Apply Service Charge`: [Function guide](../functions/apply-service-charge)
-- `Change Table`: [Function guide](../functions/change-table)
-- `Order Contact`: [Function guide](../functions/order-contact)
-- `To Dine-In` / `To Takeaway`: [Function guide](../functions/to-dine-in-to-takeaway)
-- `Split / Merge Txn`: [Function guide](../functions/split-merge-transaction)
-- `Member Login`: [Function guide](../functions/member-login)
-- `Pay In / Pay Out`: [Function guide](../functions/pay-in-pay-out)
-- `Octopus Settlement`: [Function guide](../functions/octopus-settlement)
-
-![Apply Discount dialog](/img/manual/en/client/cl-09-apply-discount-dialog.png)
-![Apply Service Charge dialog](/img/manual/en/client/cl-10-apply-service-charge-dialog.png)
-![Order action buttons: Send / Link ODO / Checkout](/img/manual/en/client/cl-11-order-send-close-checkout.png)
+- `Apply Discount`: [Function guide](../functions/apply-discount.md)
+- `Apply Service Charge`: [Function guide](../functions/apply-service-charge.md)
+- `Change Table`: [Function guide](../functions/change-table.md)
+- `Order Contact`: [Function guide](../functions/order-contact.md)
+- `To Dine-In` / `To Takeaway`: [Function guide](../functions/to-dine-in-to-takeaway.md)
+- `Split / Merge Txn`: [Function guide](../functions/split-merge-transaction.md)
+- `Member Login`: [Function guide](../functions/member-login.md)
+- `Pay In / Pay Out`: [Function guide](../functions/pay-in-pay-out.md)
+- `Octopus Settlement`: [Function guide](../functions/octopus-settlement.md)
 
 ## Add an order remark
 
@@ -136,3 +134,5 @@ Select the item row and check whether modifiers can be adjusted manually. If the
 - Void/return requires manager policy approval
 - Discount/service-charge options are missing but should be available
 - Order behavior does not match store rules
+
+Next, [find an existing order](./orders-overview.md) or [take payment](./checkout-and-payments.md).

@@ -3,69 +3,22 @@ sidebar_position: 6
 title: 日結
 ---
 
-import Tabs from '@theme/Tabs';
-import TabItem from '@theme/TabItem';
+import PosScreen from '@site/src/components/PosScreen';
 
 :::danger[僅限經理]
-日結是不可逆的，且只能由經理角色執行。
+日結無法撤銷。更換收銀員時，請按[交班清單](../client/daily-operations.md)交接。只要有一筆付款結果不明，請暫停日結。
 :::
 
-## 開始前
+1. 完成[日結前檢查](../client/end-of-day.md)，核對未結訂單、現金、電子付款和報表設定。
+2. 開啟 `更多工具` → `日結`。選擇操作前先核對營業時段。
 
-- 所有進行中的訂單都已處理完畢
-- 沒有付款停留在不確定狀態
-- `Settings` -> `Report` 已設定成列印店舖需要的日結區塊
+<PosScreen file="client/cl-24-day-end-dialog.png" width={980} height={660} caption="先核對左方待結時段，再決定是否需要使用右方的日期選擇器。" />
 
-## 步驟
+- `當前日結` 會結算畫面顯示的待結營業時段。請按[店舖營業時間](../hq/store-settings/workday-schedule.md)核對開始和結束時間。凌晨打烊時，可能仍屬前一個營業日。
+- `選定日期日結` 會結算所選營業日。只在確認哪一天尚未日結後才選用，營業額會記入該日。
 
-1. 開啟 `More Tools`。
-2. 點選 `Day-end`。
+<PosScreen file="client/cl-25-day-end-warning.png" width={920} height={400} caption="這是最後取消機會。核對營業時段後才確認。" />
 
-<Tabs>
-  <TabItem value="current-day" label="目前日結">
-1. 點選 `Day-end current`。
-2. 確認警告提示。
-3. 等待完成。
-  </TabItem>
-  <TabItem value="selected-day" label="指定日期日結">
-1. 選擇目標日期。
-2. 點選 `Day-end selected day`。
-3. 確認警告提示。
-4. 等待完成。
-  </TabItem>
-</Tabs>
+閱讀警告。確認時段正確且已完成所有檢查，才確認一次。等候畫面顯示 `日結完成`。日結成功後，POS 會自動登出。
 
-:::tip[指定日期行為]
-報表現在會正確使用所選營業日期。
-如果該日期已經日結過，應用程式會阻止重複處理。
-:::
-
-:::note[列印報表內容]
-列印出的日結報表會依照 `Settings` -> `Report` -> `Daily Report Sections`。
-如果列印單缺少某個區塊，請在下一個營業日結束前先檢查該設定。
-:::
-
-## 你應該看到什麼
-
-![日結 dialog](/img/manual/en/client/cl-24-day-end-dialog.png)
-![日結 irreversible 警告](/img/manual/en/client/cl-25-day-end-warning.png)
-
-## 如發生問題
-
-:::warning[無法繼續]
-在重試前，先重新檢查營業日期與未完成交易。
-:::
-
-:::warning[`Day-end has already been processed for the selected day`]
-請選擇其他日期，或檢查該日期的既有日結報表。
-:::
-
-:::warning[列印報表缺少區塊]
-檢查 `Settings` -> `Report`，特別是 `Daily Report Sections` 與 `Show advanced sections`，然後在下一次日結使用修正後的設定。
-:::
-
-## 何時要找管理員
-
-- 營業日期看起來不正確
-- 經理檢查後仍然被阻止日結
-- 指定日期的日結結果與預期營收不一致
+核對該營業時段的報表。如已日結、列印失敗或金額不符，請先[核對結果](../client/end-of-day.md)。切勿為了補印而結算其他日期。

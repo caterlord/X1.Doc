@@ -3,35 +3,31 @@ sidebar_position: 1
 title: Client 總覽
 ---
 
-## Client 應用程式涵蓋範圍
+請按目前的工作選擇指南。如遇到問題，可[按症狀查找解決方法](../reference/troubleshooting.md)。
 
-Client 應用程式負責店舖端作業，從登入到日結都在這裡完成。
+## 當班流程
 
-## 核心流程區塊
+- [日常作業 SOP](./daily-operations.md)
+- [開班](./start-shift.md)
+- [銷售流程](./sales-flow.md)
+- [結帳與付款](./checkout-and-payments.md)
+- [付款錯誤與重試](./payment-errors-and-retry.md)
+- [退貨與作廢](./refunds-and-voids.md)
+- [日結](./end-of-day.md)
 
-1. `開班`：登入、出勤、裝置檢查
-2. `Sales Flow`：桌台／訂單、品項、加購項目、傳送／關閉
-3. `Checkout and Payments`：金額、分單、訂金、按品項分單付款
-4. `Refunds and Voids`：處理中作廢與已完成訂單退回
-5. `End of Day`：經理日結與結算控制
+## 查單和店內服務
 
-## 主要畫面
+- [訂單總覽](./orders-overview.md)
+- [線上訂單](./online-orders.md)
+- [訂位](./reservations.md)
+- [庫存](./inventory.md)
 
-- `登入`
-- `Ordering`
-- `Online Orders`
-- `Orders Overview`
-- `Inventory`
-- `訂單`
-- `結帳`
-- `裝置`
-- `Reports`
-- `More Tools`
-- `設定`
-- `Info`
+## 設備和店舖管理
 
-## 如何使用本手冊
+- [裝置](./devices.md)
+- [報表](./reports.md)
+- [更多工具](./more-tools.md)
+- [設定](./settings.md)
+- [資訊](./info.md)
 
-- 想照班次一步一步做：先看 `開班`、`Sales Flow`、`Checkout and Payments`
-- 想理解某個畫面：看對應的畫面指南
-- 想完成單一功能：直接開啟 `functions/` 裡的功能說明
+[查找操作步驟](../functions/overview.md) · [功能對照表](../reference/function-feature-map.md)

@@ -33,6 +33,20 @@ The POS guides use the app’s English, Traditional Chinese and Simplified Chine
 - The label setup guide pairs the paper dimensions and preview with the TSPL driver settings. Verify alignment on physical stock when testing a printer.
 - Local transaction retention is in Operation under Clearing.
 
+### POS sidebar coverage
+
+The 47 POS pages share the same coverage across all five manual locales. The 42 instructional pages include screenshots. Keep the introduction, screen and function indexes, feature map and terminology text-only for quick lookup.
+
+- Walk through register setup beside each wizard step. Follow A02 from ordering through payment and closed-sale lookup in Quick Start.
+- Show the second staff approval prompt in the permissions guide and More Tools. Use the device badges and open orders for shift handover.
+- Use `cl-58-adjustments-menu.png` for discounts and service charges and `cl-59-orders-deposit.png` for deposit lookup.
+- Keep each payment mode, deposit lookup, void and return example inside its own tab. The split example has a total of 42, a first payment of 20 and 22 outstanding.
+- Check the completed-sale controls before showing the confirmation dialog. Review the day-end period and warning in sequence.
+- Keep troubleshooting examples inside the relevant symptom. Use the clearing and log selection views to explain local storage.
+- Use enabled sample items for ordinary sales. A line through an item indicates a deleted item.
+
+No POS task is waiting for its first capture. Some older setup wizard, roster, printer, order action and customer display examples use shared English images. Localize those when refreshing the corresponding flows.
+
 ## Pending HQ screenshots
 
 | Filename (relative to `static/img/hq/`) | Document placement | What to capture |

@@ -3,55 +3,53 @@ sidebar_position: 1
 title: Quick Start (15 mins)
 ---
 
-Use this page for onboarding a new cashier quickly on one terminal.
+import PosScreen from '@site/src/components/PosScreen';
 
-## 0 to 3 mins: Terminal Ready
+For a cashier using an activated register. Have your PIN and a manager available for approvals. Allow extra time for [first-time setup](./first-time-initialization.md).
 
-1. Power on device and confirm internet is stable.
-2. Complete initialization if setup wizard appears.
-3. If prompted, complete first order-data sync.
+**Follow the example on paper or in a training environment.** On a live register, use a real customer order. Sending items can start kitchen work and taking payment can charge a customer.
 
-Reference: `getting-started/first-time-initialization`
+## 1. Check the register
 
-## 3 to 6 mins: Sign In and Device Check
+1. Check the shop name on the login screen. Stop if it is wrong.
 
-1. Enter PIN and tap `SIGN IN`.
-2. If required, tap roster button and `Clock In`.
-3. Open `Devices` and confirm printer status is healthy.
-4. Run one `Test Print`.
+   <PosScreen file="getting-started/gs-10-login-quick-language-switch.png" width={1050} height={745} caption="Check the shop name at the top right before entering your PIN." />
 
-Reference: `getting-started/access-and-navigation`, `client/start-shift`
+2. If your shop tracks attendance, open the roster and tap `Clock In`. Follow the approval prompt, enter your staff code and check your name and time.
+3. Enter your own PIN and tap `SIGN IN`.
+4. Open `Devices` → `Printer`. Run `Test Print` on the printer you will use.
 
-## 6 to 10 mins: Take First Order
+**Ready when** the correct printer produces a readable slip. If nothing prints, [check the queue and connection](../functions/manage-printers.md). If you need help signing in, [check access](./access-and-navigation.md).
 
-1. Open `Ordering`.
-2. Select `Dine-In` or `Takeaway`, then select table/order.
-3. Add item(s), adjust quantity if needed.
-4. Use function menu only when required.
-5. Tap `Send` or go straight to `Checkout`.
+## 2. Take an order
 
-Reference: `client/sales-flow`
+Imagine a guest at A02 orders one drink priced at 42 with no ice.
 
-## 10 to 13 mins: Collect Payment
+1. Open `Ordering`. Choose `Dine-In` and A02. For a pickup order choose `Takeaway`. If the register opens an order automatically, check its type and number before adding anything.
+2. Choose the drink. Select the ice option if offered, then finish any required choices.
+3. Check the item, quantity, special request and total with the guest. If the price differs, check the item and extras before asking a manager.
+4. Tap `Send` if the kitchen should prepare the order now. For immediate payment, open `Checkout`. To collect later, [find the original order](../client/orders-overview.md) before checkout.
 
-1. In checkout, stay on `Amount` for normal payment.
-2. Select payment method.
-3. Enter amount and tap `Pay`.
-4. Confirm transaction is completed.
+[See the ordering screens](../client/sales-flow.md) · [Correct a table](../functions/change-table.md)
 
-Reference: `client/checkout-and-payments`
+<PosScreen file="client/cl-41-order-item-name-language-mapping.png" width={1120} height={655} caption="On A02, check the drink and the no-ice remark on the left before checkout." />
 
-## 13 to 15 mins: Basic Recovery and Escalation
+## 3. Collect payment once
 
-1. If payment fails, retry once only after checking status.
-2. Do not force close app during gateway processing.
-3. Escalate to manager for void/return/day-end or settings changes.
+1. Confirm the final amount on screen, including any adjustments. In this example the total is 42.
+2. Stay on `Amount` for one payer. Select the agreed payment method, using `More` if needed.
+3. Enter the amount received. For an exact payment in this example, enter 42.
+4. Tap `Pay` once. Follow any terminal prompts and wait for POS to finish.
+5. Check that the order is complete and no balance remains. Match the receipt number and total to the sale.
 
-Reference: `client/payment-errors-and-retry`, `getting-started/roles-and-permissions`
+**No receipt?** If the sale is complete, [reprint the receipt](../functions/reprint-receipt.md). If the result is unclear, [check the payment](../client/payment-errors-and-retry.md) before accepting money again.
 
-## Ready-to-Operate Checklist
+<PosScreen file="getting-started/gs-13-first-payment.png" width={940} height={710} caption="For A02 the total is 42. Select the method on the right and check the amount before tapping the green button." />
 
-- Login works with your PIN
-- Printer test print is successful
-- You can open table/order screen
-- You can complete one checkout flow
+## 4. Check that you can find the sale
+
+Open `Orders Overview` → `Closed`. Match the transaction number, time and total. If you cannot find it, use `Search` and check the date range. A missing row alone does not prove a failed payment.
+
+<PosScreen file="getting-started/gs-14-first-sale-closed.png" width={1190} height={370} caption="Find A02 and transaction T1002 in the closed list. The total should match the 42 collected." />
+
+Next, review [split payments and deposits](../client/checkout-and-payments.md) or use the [shift checklist](../client/daily-operations.md).

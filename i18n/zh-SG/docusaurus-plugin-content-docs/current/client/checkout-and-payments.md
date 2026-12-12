@@ -21,6 +21,13 @@ import TabItem from '@theme/TabItem';
 
 ## 选择正确的付款模式
 
+以总额 42 的订单为例，先询问客人如何付款。
+
+- 一人付 42 → `金额`。
+- 两人分别付 20 和 22 → `按金额分单`。收到第一笔款项后，先确认 `未付` 显示 22，再收下一笔。
+- 各自支付自己的餐点 → `按项目分单`。先确认共用餐点由谁支付。
+- 客人预付款项 → `订金`。先核对余额，再确认是否已付清。
+
 <Tabs>
   <TabItem value="amount" label="Amount（单笔／一般）">
 1. 保持在 `金额`。
@@ -29,24 +36,36 @@ import TabItem from '@theme/TabItem';
 4. 如果 `付款方式` 有很多选项，点按 `上一页` 或 `下一页` 翻页。
 5. 输入金额，然后点按 `付款`。
 6. 确认付款行显示正确。
+
+<PosScreen file="client/cl-13-checkout-payment-methods-more.png" width={940} height={710} caption="核对总额，在右侧选择付款方式。金额旁的铅笔可填写付款备注。" />
+
   </TabItem>
   <TabItem value="split-amount" label="Split By Amount">
 1. 点按 `按金额分单`。
 2. 输入第一笔部分付款与方式。
 3. 继续输入剩余付款，直到 `未付` 变成零。
 4. 点按 `付款`。
+
+<PosScreen file="client/cl-14-checkout-split-by-amount.png" width={940} height={710} caption="确认第一笔付款为 20，尚欠 22，再加入下一笔付款。" />
+
   </TabItem>
   <TabItem value="deposit" label="Deposit">
 1. 点按 `Deposit`。
 2. 选择方式与金额。
 3. 如果需要，填入 `订金备注`。
 4. 点按 `付款`。
+
+<PosScreen file="client/cl-15-checkout-deposit-tab.png" width={940} height={710} caption="预收款项时使用订金分页。如有需要，可在左下方加入备注。" />
+
   </TabItem>
   <TabItem value="split-item" label="Split By Item">
 1. 点按 `按项目分单`。
 2. 用 `>` 或 `全部` 移动物品。
 3. 点按 `下一页`。
 4. 为每张分拆订单完成付款。
+
+<PosScreen file="client/cl-16-checkout-split-by-item.png" width={940} height={710} caption="选择左侧餐点，用箭头移动。继续前先核对右侧清单。" />
+
   </TabItem>
 </Tabs>
 
@@ -66,13 +85,8 @@ import TabItem from '@theme/TabItem';
 4. 对于 `Deposit`，请在点按 `付款` 前先输入 `订金备注`。
 5. 完成结账前，确认备注已经保存。
 
-<PosScreen file="client/cl-13-checkout-payment-methods-more.png" width={940} height={710} caption="点按“更多”查看其他付款方式。点按已付金额旁的铅笔可输入付款备注。" />
-
 ## 你应该会看到
 
-![Checkout Split By Amount](/img/manual/en/client/cl-14-checkout-split-by-amount.png)
-![Checkout Deposit tab](/img/manual/en/client/cl-15-checkout-deposit-tab.png)
-![Checkout Split By Item](/img/manual/en/client/cl-16-checkout-split-by-item.png)
 - 当你在结账时更改折扣或其他项目，`四舍五入` 与总额会同步更新
 - `已付` 汇总区会显示编辑按钮，可输入 `付款备注`
 
@@ -83,7 +97,9 @@ import TabItem from '@theme/TabItem';
 :::
 
 :::tip[付款失败]
-只有在状态明确为失败／已取消时才重试一次。如果还是失败，就依门市政策更换方式。
+如付款结果不明，请停止操作。切勿重试、改用其他付款方式或另开新单。请经理[核对付款](../client/payment-errors-and-retry.md)。
+
+只有在付款失败或已取消、确认没有扣款，而且店铺允许时，才可重试一次。
 :::
 
 :::note[离开结账后桌台仍锁定]

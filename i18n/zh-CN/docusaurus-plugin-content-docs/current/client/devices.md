@@ -90,7 +90,6 @@ import TabItem from '@theme/TabItem';
 - 打印失败任务、HQ 管理打印机或需要设置设备的标记
 - 用于维护的操作（例如打印机测试 / 信息）
 
-![设备打印机选项卡](/img/manual/en/client/cl-01-devices-printer-tab.png)
 ![打印机信息状态对话框](/img/manual/en/client/cl-02-devices-printer-info-status.png)
 ![测试打印结果](/img/manual/en/client/cl-03-devices-test-print-result.png)
 

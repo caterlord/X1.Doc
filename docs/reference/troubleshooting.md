@@ -16,7 +16,7 @@ Use the symptom index first, then open only the matching issue card below.
 | Cannot sign in | Retry PIN once, check internet | [Login fails](#login-fails) |
 | Printer/device not ready | Check status, run `Test Print` | [Printer or device not ready](#printer-or-device-not-ready) |
 | `POS Code is required` | Fill `POS Code` in `Settings` | [POS code required](#pos-code-required) |
-| Payment fails or is unclear | Retry once only if clearly failed | [Payment cannot complete](#payment-cannot-complete) |
+| Payment fails or is unclear | Check whether the customer was charged | [Payment cannot complete](#payment-cannot-complete) |
 | Cannot modify completed payment | Check third-party/payment lock rules | [Modify payment is blocked](#modify-payment-is-blocked) |
 | Cannot split/merge/void | Send pending items, clear edits | [Split, merge, or void is blocked](#split-merge-or-void-is-blocked) |
 | Day-end cannot proceed | Re-check business date and pending transactions | [Day-end cannot proceed](#day-end-cannot-proceed) |
@@ -24,14 +24,14 @@ Use the symptom index first, then open only the matching issue card below.
 ## Global Triage Rules
 
 :::warning[Stop repeated retries]
-For payment and financial actions, do not retry repeatedly when result is unclear. Retry once, then escalate.
+If the result is unclear, stop. Do not retry, switch methods or start a new order. Ask a manager to [check the payment](../client/payment-errors-and-retry.md).
 :::
 
 :::note[Always capture evidence before escalation]
 Keep transaction number, terminal POS code, timestamp, and the exact on-screen message.
 :::
 
-For log handling and retention expectations, see [Data Retention and Storage](./data-retention-and-storage).
+For log handling and retention expectations, see [Data Retention and Storage](./data-retention-and-storage.md).
 
 ## Issues by Symptom
 
@@ -70,6 +70,8 @@ Escalate to manager/admin when:
 2. Printer remains offline after local checks.
 3. Spooler jobs keep returning to `Error` after automatic or manual retry.
 
+<PosScreen file="functions/fn-printer-spooler-needs-attention-actions.png" width={1080} height={730} caption="Check which print job needs attention before retrying it." />
+
 </details>
 
 ### POS code required
@@ -98,15 +100,18 @@ Escalate to manager/admin when:
 <details>
   <summary>Open steps</summary>
 
-1. Confirm selected payment method is valid for this order.
-2. If discount rules require a method (for example Octopus-linked), use that method.
-3. Retry once only if status is clearly failed/cancelled.
-4. If still failing, switch method based on store policy.
+1. Compare the POS payment line with the terminal result. If processing continues, wait.
+2. For a completed sale with a missing receipt, [reprint it](../functions/reprint-receipt.md).
+3. Retry once only if the attempt failed or was cancelled, you have confirmed no charge and shop policy allows it. Use Octopus for an Octopus-linked discount.
+
+If the result is unclear, stop. Do not retry, switch methods or start a new order. Ask a manager to [check the payment](../client/payment-errors-and-retry.md).
 
 Escalate to manager/admin when:
 
 1. Payment outcome is unclear (duplicate risk).
 2. Payment flow appears stuck.
+
+<PosScreen file="client/cl-17-payment-failed-dialog.png" width={910} height={410} caption="Even after a failure message, check for a charge before retrying." />
 
 </details>
 
@@ -123,6 +128,8 @@ Escalate to manager/admin when:
 
 1. Financial impact requires approval.
 2. Both modify and return paths are blocked.
+
+<PosScreen file="client/cl-22-modify-payment-3rdparty-warning.png" width={930} height={350} caption="This message limits changes to the payment method name." />
 
 </details>
 
@@ -147,17 +154,17 @@ Escalate to manager/admin when:
 <details>
   <summary>Open steps</summary>
 
-1. Re-check business date/time.
-2. Confirm no active/pending transactions remain.
-3. Retry with manager account.
-4. If you see `Day-end has already been processed for the selected day`, do not retry the same date.
-5. Select another date, or review the existing report for that date.
+1. Ask the manager to check the business period and any open orders or uncertain payments.
+2. If there is no pending day or the date already closed, check the existing report. Do not close a different date to get a printout.
+3. Follow the [manager’s closing checks](../client/end-of-day.md) before proceeding.
 
 Escalate to admin when:
 
 1. Business date appears incorrect.
 2. Day-end validation remains blocked.
 3. Selected-date turnover/report output is inconsistent after successful day-end.
+
+<PosScreen file="client/cl-24-day-end-dialog.png" width={980} height={660} caption="Check the pending period on the left before using the date picker on the right." />
 
 </details>
 

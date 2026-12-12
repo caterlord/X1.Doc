@@ -5,9 +5,6 @@ title: 开班
 
 import PosScreen from '@site/src/components/PosScreen';
 
-import Tabs from '@theme/Tabs';
-import TabItem from '@theme/TabItem';
-
 :::info[适用对象]
 收银员和班次经理，在接第一单前准备终端。
 :::
@@ -20,24 +17,11 @@ import TabItem from '@theme/TabItem';
 
 ## 步骤
 
-1. 输入 PIN，然后点击 `登录`。
-2. 在左侧菜单打开 `设备`。
-3. 进入 `打印机` 选项卡。
-4. 在当前启用的打印机上点击 `测试打印`。
-5. 确认没有出现 `需要收银机代码` 警告。
-6. 返回 `点餐`。
-
-<Tabs>
-  <TabItem value="with-roster" label="有考勤">
-1. 在登录画面点击 `考勤`。
-2. 点击 `上班打卡`。
-3. 继续正常登录。
-  </TabItem>
-  <TabItem value="without-roster" label="无考勤">
-1. 如果没有显示 `考勤`，直接继续正常登录。
-2. 不需要额外操作。
-  </TabItem>
-</Tabs>
+1. 如店铺使用考勤功能，在登录画面打开考勤，点击 `上班打卡`。如有提示，请主管授权，再输入自己的员工代码，核对姓名和时间。未使用考勤的店铺可跳过此步骤。
+2. 输入自己的 PIN，点击 `登录`，确认店铺正确。
+3. 打开 `设备` → `打印机`，选择收据打印机，点击 `测试打印`。
+4. 到正确的柜台查看是否出纸，确认文字清晰。如已发送但没有出纸，请[检查打印队列和连接](../functions/manage-printers.md)。
+5. 打开 `点餐`，核对订单类型和菜单，再[接第一张订单](./sales-flow.md)。
 
 ## 你应该会看到
 
@@ -45,9 +29,8 @@ import TabItem from '@theme/TabItem';
 - 出现 `测试打印` 成功消息
 - `点餐` 页面正常载入桌台/订单画面
 
-![设备打印机选项卡](/img/manual/en/client/cl-01-devices-printer-tab.png)
-![添加打印机对话框](/img/manual/en/client/miss_3_device_printer_add.png)
-![打印机添加成功](/img/manual/en/client/miss_4_device_printer_add_completed.png)
+<PosScreen file="functions/fn-printer-status-badges.png" width={1040} height={425} caption="按名称找到收据打印机，查看状态并使用同一行的按钮。" />
+
 ![打印机信息状态对话框](/img/manual/en/client/cl-02-devices-printer-info-status.png)
 ![测试打印结果](/img/manual/en/client/cl-03-devices-test-print-result.png)
 

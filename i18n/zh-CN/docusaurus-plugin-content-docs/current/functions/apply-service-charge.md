@@ -3,6 +3,8 @@ sidebar_position: 8
 title: 应用服务费
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -18,6 +20,8 @@ import TabItem from '@theme/TabItem';
 
 ## 步骤
 
+<PosScreen file="client/cl-58-adjustments-menu.png" width={1000} height={590} caption="开启三点击单。第三和第四个按钮可套用或取消服务费。" />
+
 <Tabs>
   <TabItem value="apply-service-charge" label="应用服务费">
 1. 在 `点餐` 中打开目标订单。
@@ -26,14 +30,16 @@ import TabItem from '@theme/TabItem';
 4. 如果 `应用服务费` 在另一页，点按 `上一页` 或 `下一页`。
 5. 选择服务费选项。
 6. 确认服务费。
+
+<PosScreen file="client/cl-10-apply-service-charge-dialog.png" width={690} height={535} caption="选择服务费前先核对比率。可用的比率由店铺设置。" />
+
   </TabItem>
   <TabItem value="cancel-service-charge" label="取消服务费">
 1. 在 `点餐` 中打开目标订单。
 2. 点按功能按钮。
 3. 在 `选择功能` 中点按 `取消服务费`。
 4. 如果 `取消服务费` 在另一页，点按 `上一页` 或 `下一页`。
-5. 选择你要移除的服务费。
-6. 确认取消。
+5. 核对服务费已移除，总额已更新。
   </TabItem>
 </Tabs>
 
@@ -41,8 +47,6 @@ import TabItem from '@theme/TabItem';
 
 - 点按 `应用服务费` 后，订单会显示服务费行，且总额会上升。
 - 点按 `取消服务费` 后，服务费行会移除，总额会恢复。
-
-![为该订单选择服务费](/img/manual/en/client/cl-10-apply-service-charge-dialog.png)
 
 ## 如果出现问题
 

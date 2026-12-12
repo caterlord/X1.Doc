@@ -3,6 +3,8 @@ sidebar_position: 7
 title: 应用折扣
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -18,6 +20,8 @@ import TabItem from '@theme/TabItem';
 
 ## 步骤
 
+<PosScreen file="client/cl-58-adjustments-menu.png" width={1000} height={590} caption="开启三点击单。前两个按钮可套用或取消折扣。" />
+
 <Tabs>
   <TabItem value="apply-discount" label="应用折扣">
 1. 在 `点餐` 中打开目标订单。
@@ -26,6 +30,9 @@ import TabItem from '@theme/TabItem';
 4. 如果 `应用折扣` 在另一页，点按 `上一页` 或 `下一页`。
 5. 从列表中选择折扣。
 6. 确认折扣。
+
+<PosScreen file="client/cl-09-apply-discount-dialog.png" width={690} height={535} caption="选择客人适用的折扣。各店铺的优惠可能不同。" />
+
   </TabItem>
   <TabItem value="cancel-discount" label="取消折扣">
 1. 在 `点餐` 中打开目标订单。
@@ -41,8 +48,6 @@ import TabItem from '@theme/TabItem';
 
 - 点按 `应用折扣` 后，订单会显示折扣行，且总额会降低。
 - 点按 `取消折扣` 后，折扣行会移除，总额会恢复。
-
-![为该订单选择折扣](/img/manual/en/client/cl-09-apply-discount-dialog.png)
 
 ## 如果出现问题
 

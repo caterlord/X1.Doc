@@ -3,6 +3,8 @@ sidebar_position: 8
 title: 套用服務費
 ---
 
+import PosScreen from '@site/src/components/PosScreen';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -18,6 +20,8 @@ import TabItem from '@theme/TabItem';
 
 ## 步驟
 
+<PosScreen file="client/cl-58-adjustments-menu.png" width={1000} height={590} caption="開啟三點選單。第三和第四個按鈕可套用或取消服務費。" />
+
 <Tabs>
   <TabItem value="apply-service-charge" label="套用服務費">
 1. 在 `Ordering` 開啟目標訂單。
@@ -26,14 +30,16 @@ import TabItem from '@theme/TabItem';
 4. 如果 `Apply Service Charge` 在其他頁，按 `Previous` 或 `Next`。
 5. 選擇服務費選項。
 6. 確認套用服務費。
+
+<PosScreen file="client/cl-10-apply-service-charge-dialog.png" width={690} height={535} caption="選擇服務費前先核對比率。可用的比率由店舖設定。" />
+
   </TabItem>
   <TabItem value="cancel-service-charge" label="取消服務費">
 1. 在 `Ordering` 開啟目標訂單。
 2. 按功能按鈕。
 3. 在 `Select Function` 中按 `Cancel Service Charge`。
 4. 如果 `Cancel Service Charge` 在其他頁，按 `Previous` 或 `Next`。
-5. 選擇要移除的服務費。
-6. 確認取消。
+5. 核對服務費已移除，總額已更新。
   </TabItem>
 </Tabs>
 
@@ -41,8 +47,6 @@ import TabItem from '@theme/TabItem';
 
 - 套用 `Apply Service Charge` 後，訂單會出現服務費行，總額會提高。
 - 取消 `Cancel Service Charge` 後，服務費行會移除，總額會回復。
-
-![Apply Service Charge dialog: choose a service charge for this order](/img/manual/en/client/cl-10-apply-service-charge-dialog.png)
 
 ## 如果出現問題
 
