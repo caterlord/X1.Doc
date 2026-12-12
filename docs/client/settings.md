@@ -21,6 +21,28 @@ Managers/admin-level users maintaining terminal configuration.
 
 Use `Settings` to maintain terminal behavior, service mode, language/POS code, day-end clearing controls, printing, integrations, and operation rules.
 
+## Adjust the ordering layout
+
+Use this on a staff terminal to make long item names easier to read or fit more items on each page. The layout applies only to the current terminal and POS code. It does not change the menu or other registers.
+
+1. Open `Settings` → `General`.
+2. Tap `Customize` beside `Ordering layout`.
+
+<PosScreen file="client/cl-56-ordering-layout.png" width={1440} height={780} caption="The status beside Customize shows Automatic when the terminal fits buttons to the available space." />
+
+3. Select `Categories`, `Items` or `Modifiers`. The blue outline marks the section you are adjusting. The preview cannot add items to an order.
+4. Move `Button width` toward `Wide` for longer names or `Narrow` for more columns.
+5. Move `Button height` toward `Short` for more rows or `Tall` for larger buttons.
+6. Drag a blue divider to give one section more space. For example, drag the lower divider up to make room for more modifiers.
+
+<PosScreen file="client/cl-57-ordering-layout-editor.png" width={1440} height={780} caption="Each slider step changes the grid by one column or row. Here the Items section fits six buttons across and four rows." />
+
+7. Check the POS code on the save button.
+8. Tap the button for this terminal, for example `Save for POS01`. The status changes to `Customized`. This saves the layout separately from other settings.
+9. Open `Ordering` and check that staff can read and tap the buttons comfortably.
+
+Use `Undo` to reverse one adjustment or `Cancel` to keep the saved layout. To restore automatic sizing, tap `Reset to auto` and save for this terminal. If you cannot open `Settings`, ask a manager with settings access.
+
 ## Language configuration
 
 Use the language section in `General` to manage:

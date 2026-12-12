@@ -28,6 +28,7 @@ Use these subfolders:
 
 The POS guides use the app’s English, Traditional Chinese and Simplified Chinese views with sample data. `PosScreen` selects `en`, `zh-TW` for Taiwan and Hong Kong, or `zh-CN` for mainland China and Singapore. Update all three files together. Use the same filename across languages.
 
+- `cl-56-ordering-layout.png` and `cl-57-ordering-layout-editor.png` show the automatic status and the item grid with six columns and four rows. Use POS01 and sample menu data.
 - Reuse the two function menu pages, checkout amount screen, table selector, destination order and printer badges across related guides.
 - The label setup guide pairs the paper dimensions and preview with the TSPL driver settings. Verify alignment on physical stock when testing a printer.
 - Local transaction retention is in Operation under Clearing.
