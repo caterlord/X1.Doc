@@ -71,7 +71,7 @@ Some older setup wizard, roster, printer, order action and customer display exam
 ## Captured HQ walkthroughs
 
 - The booking guides use 35 localized screenshots under `static/img/hq/store-settings/bookings/<locale>/` showing the board, history, settings, reports, sharing, closures and POS connection, and Floor access. The data is fictional. Capture the same pages with each language selected when the workflow changes.
-- Front-of-house staff can compare the two X1 Floor screens in `static/img/manual/en/client/booking-pos-{offline,recovered}.png`. All five guides use the English labels in the Floor app.
+- The X1 Floor screenshots in `static/img/manual/en/client/` show table selection (`booking-select.png`), seating confirmation (`booking-seat.png`), a move between tables (`booking-move.png`) and the two bill states (`booking-pos-{offline,recovered}.png`). All five guides use the English labels in the Floor app.
 
 - The Logs guide uses localized captures under `static/img/hq/logs/<locale>/` for the Logs overview, HQ Logs filters and results, and menu item change details with sample data.
 - The Batch Edit workbook guide uses localized captures under `static/img/hq/menu-catalog/batch-workbook/<locale>/` for the download scope, the edited worksheet in Microsoft Excel, the pending batch queue, a cell-level validation error, and the mixed-change review.

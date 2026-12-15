@@ -21,6 +21,14 @@ title: 在 X1 Floor 安排訂位入座
 4. 在 `Confirm seating` 核對客人及桌號，然後按一次 `Seat party`。
 5. 確認餐桌已顯示該組客人。如客人在等候名單，請在 `Waitlist` 選擇客人及餐桌，再按 `Confirm seating`。
 
+![標示可供兩位客人入座的餐桌](/img/manual/en/client/booking-select.png)
+
+*平面圖上方會顯示客人姓名和人數。請選擇座位足夠的亮框餐桌。*
+
+![確認兩位客人入座 T4](/img/manual/en/client/booking-seat.png)
+
+*按 `Seat party` 前，核對客人姓名、人數和桌號。*
+
 ## 完成後應看到什麼
 
 | 情況 | 處理方法 |
@@ -51,6 +59,10 @@ title: 在 X1 Floor 安排訂位入座
 1. 如分店允許轉桌，按 `Move table` 並選擇空桌。
 2. 核對新舊桌號，按 `Confirm table move`。
 3. 等候確認。如已連結帳單，請在 POS 核對帳單是否已移至新桌。未收到確認前，請經理檢查兩桌，避免重複轉單。
+
+![確認從 T4 換到 T6](/img/manual/en/client/booking-move.png)
+
+*按 `Confirm table move` 前，核對原桌號和新桌號。*
 
 ## 什麼時候應找經理
 

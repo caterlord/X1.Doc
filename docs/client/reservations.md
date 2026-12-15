@@ -21,6 +21,14 @@ Hosts seating a party and cashiers checking the bill. Use the steps that match t
 4. In `Confirm seating`, check the guest and table, then select `Seat party` once.
 5. Check that the party appears at the selected table. For a waiting party, use `Waitlist`, select the party and table, then choose `Confirm seating`.
 
+![Available tables highlighted for a party of two](/img/manual/en/client/booking-select.png)
+
+*Choose a highlighted table that fits the party. The map shows the guest and party size above the tables.*
+
+![Confirm seating for two at T4](/img/manual/en/client/booking-seat.png)
+
+*Check the guest, party size and table number before selecting `Seat party`.*
+
 ## What you should see
 
 | Situation | What to do |
@@ -51,6 +59,10 @@ Seating and opening a bill have separate results. For an unlinked booking, use `
 1. If the shop allows moves, select `Move table` and choose a free table.
 2. Check both table numbers and select `Confirm table move`.
 3. Wait for confirmation. When a bill is linked, check that it reached the new table in POS. If there is no confirmation, ask the manager to check both tables before moving the bill again.
+
+![Confirm a move from T4 to T6](/img/manual/en/client/booking-move.png)
+
+*Verify the original table and destination before selecting `Confirm table move`.*
 
 ## When to ask the manager
 
