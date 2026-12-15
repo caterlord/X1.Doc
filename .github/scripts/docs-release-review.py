@@ -37,6 +37,7 @@ def manual_findings(notes):
     roots = [Path("docs"), *sorted(Path("i18n").glob("*/docusaurus-plugin-content-docs/current"))]
     for root in roots:
         for path in sorted(root.rglob("*.md*")):
+            # The Version Notes step checks release history separately from stale guidance.
             if path.suffix not in {".md", ".mdx"} or "release-notes" in path.relative_to(root).parts:
                 continue
             content = path.read_text(encoding="utf-8")
@@ -88,6 +89,7 @@ def main():
     print("""
 - Check the release notes and source changes for customer-facing workflows and labels. Exclude X1 Control Plane and internal-only changes.
 - Identify pages to add, update, or remove across all five locales. Review permissions, screenshots, and links for affected workflows.
+- Add a dated Version Notes entry in all five languages, even when the steps stay the same. Follow the [release checklist](https://github.com/caterlord/X1.Doc/blob/main/AGENTS.md#release-update-checklist-must-follow).
 - Fold version-specific instructions into the normal steps when they become the release baseline. Keep release history in Version Notes.
 - Record the pages that need changes or confirm that the manual already covers the release.""")
 

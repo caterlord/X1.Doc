@@ -102,12 +102,28 @@ GitHub Actions validates the documentation build on pull requests and on updates
 
 ### Review the manual after a product release
 
-A published stable GitHub Release runs **Docs release review** in the repository that published it. The workflow builds all five manual locales and adds a review to the Actions run summary. Open the summary to find the release notes, the comparison with the preceding stable release, and manual pages that may need checking.
+A stable GitHub Release in a connected repository starts **Docs release review**. The workflow builds the manual from `main` and fails if any language lacks a dated [Version Notes](./docs/release-notes/version-notes.md) entry for that product and release. Open the Actions summary for links to all five files, the source release, the previous release comparison and guides to check.
 
-Use the [release update checklist](./AGENTS.md#release-update-checklist-must-follow) to verify customer-facing changes and decide which pages to add, update, or remove. Keep any private release evidence in the source repository and use the normal documentation pull request process for public changes.
+1. Confirm the public date and channel. Follow the [release checklist](./AGENTS.md#release-update-checklist-must-follow) and update the guides and Version Notes in [one documentation PR](./CONTRIBUTING.md#version-notes-on-pull-requests). Keep private evidence in the source repository. The workflow has read-only access.
+2. Under the appropriate month, add a dated heading and a short explanation in every language. Keep the product next to its version. For example, use `### 2026-12-14 · POS v1.9.3 on Google Play` or `### 2026-12-12 · X1 HQ plugin v0.9.2`. The Chinese plugin labels are `X1 HQ 外掛程式` and `X1 HQ 插件`.
+3. For an unversioned rollout, use a heading such as `### 2026-11-21 · X1 HQ release` or `### 2026-11-21 · X1 HQ 更新`. Use `guide update` for a documentation change on its own. A version mentioned only in the body cannot satisfy a release check.
+4. After the PR merges, rerun **Docs release review** from the source repository's Actions tab with the stable `release-tag`. Verify that all five languages show the same date.
 
-For a release you need to review again, run **Docs release review** from the source repository’s Actions tab with the published stable release tag. An app-store or production rollout uses this hook when its release process publishes the matching stable GitHub Release.
+### Rollouts without a GitHub Release
+
+An app store or production deployment can go live without sending a GitHub Release event. Once public availability is confirmed, run [Docs release review](https://github.com/caterlord/X1.Doc/actions/workflows/docs-release-review.yml) on `main` with only `public-release` set. Supply a public product and version, or the release date for an unversioned product. For example, either of these commands checks an existing release.
+
+```sh
+gh workflow run docs-release-review.yml -R caterlord/X1.Doc --ref main -f public-release=pos@1.9.3
+gh workflow run docs-release-review.yml -R caterlord/X1.Doc --ref main -f public-release=hq@2026-11-21
+```
+
+The supported product IDs are `pos`, `hq`, `plugin`, `assistant`, `site` and `docs`. Use only public values. You can check the working copy before opening the PR with `PUBLIC_RELEASE=pos@1.9.3 python3 .github/scripts/version_notes.py release`.
+
+### Connect a release workflow
+
+A deployment workflow can call `caterlord/X1.Doc/.github/workflows/docs-release-review.yml@main` with `public-release` after a successful public rollout. Grant `contents: read`. Use exactly one of `public-release` and `release-tag`.
 
 If your publishing workflow uses GitHub Actions’ built-in `GITHUB_TOKEN` to publish the release, have that workflow dispatch **Docs release review** with the same tag. GitHub suppresses new release-triggered workflow runs for events created with that token. [GitHub token behavior](https://docs.github.com/en/actions/concepts/security/github_token#when-github_token-triggers-workflow-runs)
 
-To register another X1 repository, copy an existing caller workflow or subscribe to the `published` activity of the `release` event and call `caterlord/X1.Doc/.github/workflows/docs-release-review.yml@main`. Pass the release’s `tag_name` as `release-tag` and grant `contents: read`. GitHub must be able to find the caller workflow at the release tag.
+For stable GitHub Releases, subscribe to the `published` activity of the `release` event, exclude drafts and prereleases, and pass `tag_name` as `release-tag`. Include the caller workflow in the released revision. When adding a product, register its public heading labels and caller mapping in [the checker](./.github/scripts/version_notes.py) and run `python3 -B -m unittest discover -s .github/scripts`.

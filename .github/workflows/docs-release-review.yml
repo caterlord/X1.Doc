@@ -7,12 +7,15 @@ on:
     inputs:
       release-tag:
         description: Published stable release tag to review
-        required: true
+        type: string
+      public-release:
+        description: For a rollout without a GitHub Release, use a public ID such as pos@1.9.3 or hq@2026-11-21
         type: string
   workflow_call:
     inputs:
       release-tag:
-        required: true
+        type: string
+      public-release:
         type: string
 
 permissions:
@@ -25,6 +28,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - name: Check out the current manual
+        id: checkout
         uses: actions/checkout@v6.0.3
         with:
           repository: caterlord/X1.Doc
@@ -32,6 +36,8 @@ jobs:
           persist-credentials: false
 
       - name: Prepare the documentation review
+        id: review
+        if: inputs.public-release == ''
         env:
           GH_TOKEN: ${{ github.token }}
           RELEASE_TAG: ${{ inputs.release-tag || github.event.release.tag_name }}
@@ -51,3 +57,10 @@ jobs:
 
       - name: Build all manual locales
         run: npm run build
+
+      - name: Check Version Notes in all five locales
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.review.outcome != 'failure' }}
+        env:
+          RELEASE_TAG: ${{ inputs.release-tag || github.event.release.tag_name }}
+          PUBLIC_RELEASE: ${{ inputs.public-release }}
+        run: python3 .github/scripts/version_notes.py release >> "$GITHUB_STEP_SUMMARY"
