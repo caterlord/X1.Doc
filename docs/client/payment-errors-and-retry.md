@@ -19,6 +19,10 @@ For cashiers and managers. Keep the register and payment terminal available. Ask
 
 <PosScreen file="client/cl-17-payment-failed-dialog.png" width={910} height={410} caption="This Octopus payment failed. Check whether the customer was charged before continuing." />
 
+For **KPay**, POS checks the original payment when you tap `Stop waiting`. The customer may still have been charged. If a settled bill shows `KPay reconciliation required`, ask a manager to check the original transaction in KPay and resolve any duplicate charge before selecting `Complete reconciliation`.
+
+{/* Screenshot pending: cl-kpay-reconciliation.png */}
+
 ## Choose the next action
 
 - **Approved and the POS sale is complete.** Check the total in [Orders Overview](./orders-overview.md). If only the paper is missing, [reprint the receipt](../functions/reprint-receipt.md).

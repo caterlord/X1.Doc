@@ -71,7 +71,7 @@ Includes `Terminal` mode plus order/payment behavior toggles, table controls, se
 Includes `Number` controls such as `Rounding Method`, `Decimal Places`, and `Round For Cash Only`.
   </TabItem>
   <TabItem value="printing" label="Printing">
-Includes `Mapping`, `Setting`, and `Template` tabs for printer routing and print output behavior.
+Use `Mapping`, `Setting` and `Template` to control printer routing and output. If `Print Alerts` appears under `Setting`, `Receive print alerts on this POS` lets this register show print problems from other registers.
   </TabItem>
   <TabItem value="platforms" label="Third Party Platform + ODO">
 Includes enabled third-party integrations and ODO controls such as `Channel Mapping`.

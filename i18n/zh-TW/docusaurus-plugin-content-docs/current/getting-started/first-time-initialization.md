@@ -14,7 +14,7 @@ import TabItem from '@theme/TabItem';
 ## 開始前
 
 - 穩定的網路連線
-- HQ 登入資料（`Email address or UserName` 與 `Password`）
+- HQ 登入資料，或從[我的訂閱](../hq/marketplace/my-subscriptions.md)取得的裝置配對碼
 - HQ 中已正確指派品牌與店舖
 - 已為選定的產品類型啟用訂閱
 - 在選擇其他語言前，系統預設為 `English`
@@ -24,6 +24,8 @@ import TabItem from '@theme/TabItem';
 1. 在 `選擇語言` 選擇 `English`、`繁體中文` 或 `简体中文`，然後點選 `下一頁`。
 
    ![Step 1 - 選擇 語言](/img/manual/en/getting-started/miss_0_select_language.png)
+
+   **使用配對碼時**，如畫面顯示 `使用配對碼配對`，請點選此選項，並按照[平板配對指南](../hq/marketplace/my-subscriptions.md)操作。配對碼會指定品牌和店舖，配對後請繼續第 4 步。
 
 2. 在 `登入 HQ` 輸入登入資料，然後點選 `下一頁`。
 
@@ -68,6 +70,8 @@ import TabItem from '@theme/TabItem';
 
 ## 後續設定
 
+新的 Android 收銀機必須完成首次同步，員工才能登入。如果下載中斷，請重新連線至網路，然後再點選 `同步` 以繼續設定。如有提示，請選擇要下載過去幾天的訂單資料。
+
 <Tabs>
   <TabItem value="no-sync" label="未出現同步提示">
 1. 終端機會回到一般登入流程。
@@ -75,8 +79,8 @@ import TabItem from '@theme/TabItem';
   </TabItem>
   <TabItem value="sync-required" label="出現同步提示">
 1. 選擇同步天數（`1`、`3`、`5` 或 `7`）。
-2. 點選 `Sync`。
-3. 完成後，點選綠色完成按鈕繼續。
+2. 點選 `同步`。
+3. 點選 `完成。點擊登入`。
 
 ![訂單 資料 同步 提示](/img/manual/en/getting-started/miss_2_sales_data_sync.png)
 ![訂單 資料 同步 完成](/img/manual/en/getting-started/miss_1_sales_data_sync_complete.png)

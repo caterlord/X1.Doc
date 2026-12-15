@@ -72,8 +72,8 @@ import TabItem from '@theme/TabItem';
   <TabItem value="system" label="系統">
 包含 `Number` 控制，例如 `Rounding Method`、`Decimal Places` 與 `僅現金四捨五入`。
   </TabItem>
-  <TabItem value="printing" label="Printing">
-包含 `Mapping`、`Setting` 與 `Template` 分頁，用來控制印表機路由與列印輸出行為。
+  <TabItem value="printing" label="列印">
+使用 `對應`、`設定` 及 `模板` 指定印表機和列印內容。如 `設定` 分頁有 `列印提醒`，啟用 `在此 POS 接收列印提醒` 後，這部收銀機會顯示其他收銀機的列印問題。
   </TabItem>
   <TabItem value="platforms" label="Third Party Platform + ODO">
 包含已啟用的第三方整合與 ODO 控制，例如 `Channel Mapping`。
