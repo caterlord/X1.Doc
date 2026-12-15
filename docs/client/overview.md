@@ -19,7 +19,7 @@ Choose a guide for the task in front of you. If something is blocking service, [
 
 - [Orders Overview](./orders-overview.md)
 - [Online Orders](./online-orders.md)
-- [Reservations](./reservations.md)
+- [Seating a booking in X1 Floor](./reservations.md)
 - [Inventory](./inventory.md)
 
 ## Check equipment and manage the shop

@@ -19,7 +19,7 @@ title: Client 总览
 
 - [订单总览](./orders-overview.md)
 - [在线订单](./online-orders.md)
-- [订位](./reservations.md)
+- [在 X1 Floor 安排订位入座](./reservations.md)
 - [库存](./inventory.md)
 
 ## 设备和店铺管理

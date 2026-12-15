@@ -21,7 +21,7 @@ import PosScreen from '@site/src/components/PosScreen';
 ## 营业期间
 
 - [接受订单](./sales-flow.md)，送单前向顾客覆述特别要求。
-- 核对编号和时间，再[跟进取餐订单](./online-orders.md)或[查看订位](./reservations.md)。
+- 按编号[跟进取餐订单](./online-orders.md)，或核对客人和时间后[在 X1 Floor 安排订位入座](./reservations.md)。
 - 商品用完时[更新供应状态](./inventory.md)。先确认是全部售罄还是只剩少量。
 - [收取款项](./checkout-and-payments.md)。如结果不明，指定一人[核对付款](./payment-errors-and-retry.md)，并通知其他收银员暂停处理该订单。
 

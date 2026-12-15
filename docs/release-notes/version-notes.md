@@ -8,6 +8,10 @@ Check your [installed POS version](../client/info.md) before following a guide. 
 
 ## December 2026
 
+### 2026-12-15 · Booking guide update
+
+Use the [HQ guide](../hq/store-settings/reservations.md) to check seat counts, local times and closed days before sharing the booking link. The [X1 Floor guide](../client/reservations.md) explains how to check an existing POS bill before retrying a request. Follow the connection steps only if your shop has these options.
+
 ### 2026-12-14 · POS v1.9.3 on Google Play and in the browser sandbox
 
 - **Ordering layout.** Buttons fit the available space automatically. To make long names easier to read, adjust the button size and space for categories, items and modifiers in [Settings](../client/settings.md). The layout is saved and backed up for that register only.
