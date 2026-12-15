@@ -19,7 +19,7 @@ title: 收銀端總覽
 
 - [訂單總覽](./orders-overview.md)
 - [線上訂單](./online-orders.md)
-- [訂位](./reservations.md)
+- [在 X1 Floor 安排訂位入座](./reservations.md)
 - [庫存](./inventory.md)
 
 ## 設備和店舖管理

@@ -56,10 +56,6 @@ Some older setup wizard, roster, printer, order action and customer display exam
 |---|---|---|
 | `workspace-invitation-role.png` | `docs/hq/organization.md` and all translations | After deployment, capture the full HQ Workspace Administration invitation dialog with the Role dropdown open showing Member and Admin. Component previews are for QA only. |
 | `organization/copy-settings-*.png` | `docs/hq/organization.md` and all translations | After the HQ rollout, capture the settings-copy step with a same-brand source shop selected and the Online storefront, Online ordering rules, and Shop settings groups visible. Use a demo workspace in each supported locale. |
-| `store-settings/reservations_board.png` | `docs/hq/store-settings/reservations.md` | HQ `Bookings` -> `Booking Board` with shop and date selectors, counters, and at least one row showing the quick actions |
-| `store-settings/reservations_settings.png` | `docs/hq/store-settings/reservations.md` | HQ `Bookings` -> `Booking Settings` showing the public booking controls, the `Time zone`, `First slot time`, `Last slot time`, and `Slot interval (minutes)` fields, and the policy text |
-| `store-settings/reservations_detail_history.png` | `docs/hq/store-settings/reservations.md` | HQ `Booking details` dialog showing the state action buttons and the `Status history` timeline with at least one `POS:` entry and one `Guest` entry |
-| `store-settings/reservations_reports.png` | `docs/hq/store-settings/reservations.md` | HQ `Bookings` -> `Booking Reports` showing the range presets, stat cards (`Total bookings`, `Total covers`, `No-show rate`, `Cancellation rate`), and the `Daily breakdown` table |
 | `menu-catalog/modifiers-used-by-items.png` | `docs/hq/menu-catalog/modifiers.md` | Expanded modifier group with `Used by Items` selected and linked item rows visible |
 | `menu-catalog/meal-sets-used-by-items.png` | `docs/hq/menu-catalog/meal-sets.md` | Expanded meal-set group with `Used by Items` selected and linked parent items visible |
 | `menu-catalog/promotions-rule-editor-save-actions.png` | `docs/hq/menu-catalog/promotions.md` | Promotion rule editor with `Choose save action` open, showing `Save and continue` and `Save and close` |
@@ -73,6 +69,9 @@ Some older setup wizard, roster, printer, order action and customer display exam
 | `pos-settings/takeaway_service_charge_settings.png` | `docs/hq/pos-settings/tax-and-surcharge.md` | Tax & Surcharge → Surcharge, showing Takeaway orders in Edit mode with the checkbox, Cancel and Confirm and save. Capture after deployment; component QA images are not full product screenshots. |
 
 ## Captured HQ walkthroughs
+
+- The booking guides use 35 localized screenshots under `static/img/hq/store-settings/bookings/<locale>/` showing the board, history, settings, reports, sharing, closures and POS connection, and Floor access. The data is fictional. Capture the same pages with each language selected when the workflow changes.
+- The X1 Floor screenshots in `static/img/manual/en/client/` show table selection (`booking-select.png`), seating confirmation (`booking-seat.png`), a move between tables (`booking-move.png`) and the two bill states (`booking-pos-{offline,recovered}.png`). All five guides use the English labels in the Floor app.
 
 - The Logs guide uses localized captures under `static/img/hq/logs/<locale>/` for the Logs overview, HQ Logs filters and results, and menu item change details with sample data.
 - The Batch Edit workbook guide uses localized captures under `static/img/hq/menu-catalog/batch-workbook/<locale>/` for the download scope, the edited worksheet in Microsoft Excel, the pending batch queue, a cell-level validation error, and the mixed-change review.

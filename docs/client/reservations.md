@@ -1,124 +1,77 @@
 ---
-title: Reservations
+title: Seating a booking in X1 Floor
 ---
 
-import PosScreen from '@site/src/components/PosScreen';
-
 :::info[Who this is for]
-Managers and authorized front-of-house staff handling table bookings on the POS.
+Hosts seating a party and cashiers checking the bill. Use the steps that match the options enabled for your shop.
 :::
 
 ## Before you start
 
-- You are signed in with permission to open manager tools.
-- The terminal is using the correct shop.
-- Native booking has been enabled for the shop in HQ.
-- The booking was created in HQ or from the public booking page.
+- Manage reservations in [HQ Bookings](../hq/store-settings/reservations.md) or X1 Floor. Use POS for table orders and payment.
+- Sign in to X1 Floor with the email approved for this shop. Check the shop, service date, name, time and party size.
+- Ask the shift manager whether `Connect to X1 POS` is on. If it is off, staff handle bills directly in POS.
+- If a bill is already open, check it with the cashier before requesting one.
 
-## What this screen is for
+## Seat a reservation
 
-`Reservations` shows the table bookings for the current shop, one day at a time.
+1. Open the booking in `The Book`. For a pending request, verify capacity before you select `Confirm`.
+2. When the guest arrives, select `Seat`. If you already marked the guest `Arrived`, select `Seat party`.
+3. Select an available table with enough seats.
+4. In `Confirm seating`, check the guest and table, then select `Seat party` once.
+5. Check that the party appears at the selected table. For a waiting party, use `Waitlist`, select the party and table, then choose `Confirm seating`.
 
-Use it to:
+![Available tables highlighted for a party of two](/img/manual/en/client/booking-select.png)
 
-- see how many bookings are due on the selected day
-- check each booking's guest name, party size, table, and state
-- mark a guest as `Arrived`
-- move a guest to `Seated` with `Seat`
-- mark a booking as `No-show`
-- cancel a booking with `Cancel`
-- pull the latest bookings from the cloud with `Refresh`
+*Choose a highlighted table that fits the party. The map shows the guest and party size above the tables.*
 
-<PosScreen file="client/cl-53-reservations-board.png" width={1240} height={595} caption="Check the booking time and party size. Available actions depend on the booking status." />
+![Confirm seating for two at T4](/img/manual/en/client/booking-seat.png)
 
-## Main views
-
-The top counters show:
-
-- `Total`
-- `Pending`
-- `Arrived`
-- `Seated`
-
-The reservation list shows:
-
-- `Time`
-- `Guest`
-- `Party`
-- `Table`
-- `State`
-- `Actions`
-
-Use the date arrows next to the date at the top of the screen to view another day.
-
-While the board loads, a loading indicator appears. If the selected day has no bookings, the board shows `No reservations for this day.`
-
-### Booking states
-
-- `Pending`: the booking was requested and is waiting for staff confirmation.
-- `Confirmed`: staff accepted the booking.
-- `Arrived`: the guest has reached the shop.
-- `Seated`: the guest is at the table.
-- `Cancelled`: the booking was called off by HQ staff, POS staff, or the guest.
-- `Rejected`: HQ staff declined the booking request.
-- `No-show`: the guest did not arrive.
-
-`Seated`, `Cancelled`, `Rejected`, and `No-show` are final states. A booking in a final state cannot be changed again.
-
-### Action buttons
-
-Each row shows only the actions that are still valid for the booking's current state. `No-show` and `Cancel` appear only while the booking can still change (`Pending`, `Confirmed`, or `Arrived`). Bookings in a final state show no action buttons.
-
-:::note[Browser demo mode]
-In the browser demo POS, booking status changes are turned off and the status buttons cannot be used. The board shows `Booking status changes are unavailable in browser demo mode.`
-:::
-
-## Steps
-
-1. Tap `More Tools`.
-2. Tap `Reservations`.
-3. Tap `Refresh` to pull the latest bookings from the cloud.
-4. Check the counters at the top of the screen.
-5. Use the date arrows if you need another day.
-6. Find the guest by `Time` or `Guest`.
-7. Tap `Arrived` when the guest reaches the shop.
-8. Tap `Seat` when the guest is seated.
-9. Tap `No-show` only when the manager confirms the guest should be marked as missed.
-10. Tap `Cancel` only when the booking should not go ahead, for example when the guest calls to cancel.
+*Check the guest, party size and table number before selecting `Seat party`.*
 
 ## What you should see
 
-The booking state changes right after you tap an action.
+| Situation | What to do |
+|---|---|
+| No POS connection or joined tables | Check that the party is seated in Floor. Check the table in `Table Order` on POS and open a bill there if needed. |
+| `Waiting for POS…` | Leave the request in place. Ask the cashier to check the table before opening or moving a bill. |
+| `POS linked` | Check the table and party against the existing bill in POS. Continue taking orders on that bill. |
 
-The change syncs back to HQ automatically:
-
-- When the terminal is online, HQ normally shows the new state within a minute.
-- When the terminal is offline, the change is queued and uploads as soon as the connection returns.
-
-The same state should be visible on the HQ `Bookings` board. Changes made in HQ, or cancellations made by the guest online, appear on the POS after the next sync or when you tap `Refresh`.
+Seating and opening a bill have separate results. For an unlinked booking, use `Request POS bill` only when available and after the cashier confirms there is no open bill or earlier request for this party.
 
 ## If something goes wrong
 
-:::warning[`Reservations` is missing]
-The feature may not be enabled for this shop or your POS user group may not have access. Ask a manager/admin to review HQ setup.
-:::
+1. When you see `POS not synced`, leave the party seated. Check the register, connection, shop and table with the cashier.
+2. If `Check POS status` appears, use it to look up the original request.
+3. If no bill exists and `Check & retry` is available, retry from the **same** request. Check for `POS linked` before continuing.
+4. If a bill already exists, stop. Ask the manager to reconcile it before any other bill is opened.
 
-:::warning[The booking is missing]
-Tap `Refresh` and confirm the booking belongs to the same shop and date. If it was created from the public booking page, it may still be waiting for HQ approval.
-:::
+![A seated party with an offline register](/img/manual/en/client/booking-pos-offline.png)
 
-:::warning[The action fails]
-Check the network connection first. If the POS shows `This reservation can no longer be changed to the selected state.`, the booking was already moved to a final state in HQ or by the guest. Tap `Refresh` to load the current state.
-:::
+*The table stays occupied while the cashier checks the register.*
 
-## When to ask manager/admin
+![The booking after POS confirms the link](/img/manual/en/client/booking-pos-recovered.png)
 
-- You need to mark a booking as `No-show` or `Cancel` it.
-- The guest says the booking details are wrong.
-- The booking should be moved to another date, time, table, or shop.
-- A booking appears on HQ but not on the POS after `Refresh`.
+*Check the table again after POS confirms the request.*
+
+## Move a seated party
+
+1. If the shop allows moves, select `Move table` and choose a free table.
+2. Check both table numbers and select `Confirm table move`.
+3. Wait for confirmation. When a bill is linked, check that it reached the new table in POS. If there is no confirmation, ask the manager to check both tables before moving the bill again.
+
+![Confirm a move from T4 to T6](/img/manual/en/client/booking-move.png)
+
+*Verify the original table and destination before selecting `Confirm table move`.*
+
+## When to ask the manager
+
+- For `POS needs review` or `Earlier POS request needs attention`, ask the manager to compare the actual bill and booking. Do not send another request.
+- **Manager only.** Use `Mark reviewed` only after checking the bill and the booking. This records your review and keeps the current assignments. If `Dismiss request` is available, use it only after confirming that the request did not open a bill and the team has stopped retrying.
+- Ask the manager if the venue is missing, access is denied or the table count is wrong.
 
 ## Related guides
 
-- [More Tools](./more-tools)
-- [HQ Reservations](../hq/store-settings/reservations)
+- [Booking rules and X1 Floor access](../hq/store-settings/reservations.md)
+- [Change Table in POS](../functions/change-table.md)
+- [POS overview](./overview.md)

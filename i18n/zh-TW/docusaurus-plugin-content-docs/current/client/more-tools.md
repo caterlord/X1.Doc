@@ -27,7 +27,6 @@ import PosScreen from '@site/src/components/PosScreen';
 - `Open Drawer`
 - `Day-end`
 - `Pay In / Pay Out`
-- `訂位`（如果已啟用原生訂位）
 - `Reset Table Counters`（僅限快速點餐模式）
 - `Pickup Controller`（如果已啟用）
 - `Queue Controller`（如果已啟用）
@@ -56,6 +55,6 @@ import PosScreen from '@site/src/components/PosScreen';
 ## 相關指南
 
 - [日結](./end-of-day)
-- [訂位](./reservations)
+- [在 X1 Floor 安排訂位入座](./reservations)
 - [功能：代收 / 代支](../functions/pay-in-pay-out)
 - [功能：日結](../functions/day-end)

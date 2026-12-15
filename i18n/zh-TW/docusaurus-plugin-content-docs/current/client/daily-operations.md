@@ -21,7 +21,7 @@ import PosScreen from '@site/src/components/PosScreen';
 ## 營業期間
 
 - [接受訂單](./sales-flow.md)，送單前向顧客覆述特別要求。
-- 核對編號和時間，再[跟進取餐訂單](./online-orders.md)或[查看訂位](./reservations.md)。
+- 按編號[跟進取餐訂單](./online-orders.md)，或核對客人和時間後[在 X1 Floor 安排訂位入座](./reservations.md)。
 - 商品用完時[更新供應狀態](./inventory.md)。先確認是全部售罄還是只剩少量。
 - [收取款項](./checkout-and-payments.md)。如結果不明，指定一人[核對付款](./payment-errors-and-retry.md)，並通知其他收銀員暫停處理該訂單。
 

@@ -28,7 +28,6 @@ import PosScreen from '@site/src/components/PosScreen';
 - `开钱箱`
 - `日结`
 - `代收 / 代支`
-- `订位`（如已启用原生订位）
 - `重置桌台计数`（仅快速点餐模式）
 - `取餐控制台`（如已启用）
 - `排队控制台`（如已启用）
@@ -62,6 +61,6 @@ import PosScreen from '@site/src/components/PosScreen';
 ## 相关指南
 
 - [日结](./end-of-day)
-- [订位](./reservations)
+- [在 X1 Floor 安排订位入座](./reservations)
 - [功能：代收 / 代支](../functions/pay-in-pay-out)
 - [功能：日结](../functions/day-end)

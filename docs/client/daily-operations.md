@@ -21,7 +21,7 @@ For cashiers and shift managers. Use this checklist on a register that has alrea
 ## During service
 
 - [Take an order](./sales-flow.md) and read back special requests before sending it.
-- [Track a pickup](./online-orders.md) or [check a reservation](./reservations.md) by matching the reference and time.
+- [Track a pickup](./online-orders.md) by reference or [seat a reservation in X1 Floor](./reservations.md) after checking the party and time.
 - [Update availability](./inventory.md) when an item runs out. Check whether the item is unavailable or just limited before changing it.
 - [Take payment](./checkout-and-payments.md). If the result is unclear, assign one person to [check the payment](./payment-errors-and-retry.md). Tell the other cashiers to hold that order.
 
