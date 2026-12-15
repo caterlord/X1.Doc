@@ -69,6 +69,10 @@ Check that the display shows the controller's pickup queue. If the controller do
 
 <PosScreen file="functions/fn-x1-pickup-display-dialog.png" width={1056} height={840} caption="Choose whether this POS controls the display or pairs with another controller." />
 
+When this register hosts the display, open `Pickup` in the sidebar to manage the queue. If you mark a ticket collected by mistake, tap `Undo`. If the prompt has closed, find the ticket in `History` and tap `Restore`. Check that it returns to the queue. The controller keeps closed tickets for two days by default. Managers can choose 1–10 days in `Pickup Controller` → `Settings` → `History`.
+
+{/* Screenshot pending: fn-pickup-history-restore.png */}
+
   </TabItem>
   <TabItem value="express-checkout" label="Express Checkout Kiosk">
 Opens kiosk pairing dialog (`Express Checkout Kiosks`) to pair/remove kiosks and review connected/disconnected status.

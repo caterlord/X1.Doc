@@ -74,7 +74,7 @@ import TabItem from '@theme/TabItem';
 包含 `数字` 里的控制项，例如 `四舍五入方式`、`小数位数` 和 `仅现金四舍五入`。
   </TabItem>
   <TabItem value="printing" label="打印">
-包含 `映射`、`设置` 和 `模板` 选项卡，用于打印机路由和打印输出行为。
+使用 `映射`、`设置` 和 `模板` 指定打印机和打印内容。如果 `设置` 选项卡中有 `打印提醒`，启用 `在此 POS 接收打印提醒` 后，这台收银机会显示其他收银机的打印问题。
   </TabItem>
   <TabItem value="platforms" label="第三方平台 + ODO">
 包含已启用的第三方整合，以及像 `渠道映射` 这样的 ODO 控制项。

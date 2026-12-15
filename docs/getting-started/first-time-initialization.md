@@ -14,7 +14,7 @@ Store manager or setup owner preparing a terminal for first use.
 ## Before you start
 
 - Stable internet connection
-- HQ login (`Email address or UserName` and `Password`)
+- HQ sign-in details or a device pairing code from [My Subscriptions](../hq/marketplace/my-subscriptions.md)
 - Correct brand/shop assignment in HQ
 - Active subscription for the selected product type
 - Language defaults to `English` until you choose another language
@@ -24,6 +24,8 @@ Store manager or setup owner preparing a terminal for first use.
 1. On `Select language`, choose `English`, `繁體中文`, or `简体中文`, then tap `Next`.
 
    ![Step 1 - Select language](/img/manual/en/getting-started/miss_0_select_language.png)
+
+   **Using a pairing code?** Choose `Pair with a code` if available and follow the [tablet pairing guide](../hq/marketplace/my-subscriptions.md). The code selects the brand and shop. Continue at step 4.
 
 2. On `Login with HQ`, enter credentials and tap `Next`.
 
@@ -68,6 +70,8 @@ Your selected setup language is applied immediately during the wizard, including
 
 ## After setup
 
+A new Android register must finish its first sync before staff can sign in. If the download stops, reconnect to the internet and tap `Sync` again to resume setup. If prompted, choose how many days of past orders to download.
+
 <Tabs>
   <TabItem value="no-sync" label="No sync prompt">
 1. Terminal returns to normal login flow.
@@ -76,7 +80,7 @@ Your selected setup language is applied immediately during the wizard, including
   <TabItem value="sync-required" label="Sync prompt appears">
 1. Select sync days (`1`, `3`, `5`, or `7`).
 2. Tap `Sync`.
-3. After completion, tap the green completion button to continue.
+3. Tap `Completed. Click to login`.
 
 ![Order data sync prompt](/img/manual/en/getting-started/miss_2_sales_data_sync.png)
 ![Order data sync complete](/img/manual/en/getting-started/miss_1_sales_data_sync_complete.png)

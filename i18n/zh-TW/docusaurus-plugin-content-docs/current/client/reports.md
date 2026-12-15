@@ -19,7 +19,7 @@ import PosScreen from '@site/src/components/PosScreen';
 
 ## 儀表板報表
 
-v1.8.0 儀表板將摘要卡、圖表和詳細資料表放在一起，讓您不用只查看長篇列印清單，也能檢視報表。
+先查看摘要卡和圖表了解趨勢，再查看下方的明細表核對數字。
 
 `Sales Dashboard` 可顯示以下摘要卡：`GROSS SALES`、`NET SALES`、`TOTAL DISCOUNT`、`SERVICE CHARGE`、`DINE-IN SALES`、`TAKEAWAY SALES`、`TRANSACTIONS`、`AVG TICKET SIZE` 和 `CASHIERS ACTIVE`。
 

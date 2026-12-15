@@ -69,6 +69,10 @@ import TabItem from '@theme/TabItem';
 
 <PosScreen file="functions/fn-x1-pickup-display-dialog.png" width={1056} height={840} caption="選擇由本機控制顯示器，或與其他控制器配對。" />
 
+如這部收銀機負責控制顯示器，可在側欄開啟 `取餐` 管理佇列。如誤將取餐單標記為已取餐，請點選 `復原`。如提示已消失，請在 `歷史` 找出該單並點選 `還原`，確認該單重新出現在佇列。已結束的取餐單預設保留兩天。經理可在 `取餐控制台` → `設定` → `歷史` 選擇保留 1 至 10 天。
+
+{/* Screenshot pending: fn-pickup-history-restore.png */}
+
   </TabItem>
   <TabItem value="express-checkout" label="快速結帳自助機">
 會開啟自助機配對對話框（`Express Checkout Kiosks`），用來配對或移除自助機，並檢查已連線／未連線狀態。

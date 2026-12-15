@@ -22,6 +22,8 @@ Use these subfolders:
 
 | Filename (relative to `static/img/manual/en/`) | Document placement | What to capture |
 |---|---|---|
+| `client/cl-kpay-reconciliation.png` | Payment Errors and Retry in all locales | Show a sample settled bill with `KPay reconciliation required` and `Complete reconciliation`. Omit customer and payment identifiers. |
+| `functions/fn-pickup-history-restore.png` | Configure X1 Products, Pickup Display tab in all locales | Show the pickup history on the controller with a sample collected ticket and the `Restore` action. |
 | `hq/online-ordering/oo_regional_payment_providers.png` (under `static/img/`) | HQ Online Ordering General Settings and all translations | Online payment catalog and KPay, Global Payments EFT Pay, Aigens and QFPay settings with sample data. Show KPay service-provider mode, environment, wallet fields and the distinction between Octopus and Octopus App. |
 
 ## Captured POS walkthroughs
@@ -46,7 +48,7 @@ The 47 POS pages share the same coverage across all five manual locales. The 42 
 - Keep troubleshooting examples inside the relevant symptom. Use the clearing and log selection views to explain local storage.
 - Use enabled sample items for ordinary sales. A line through an item indicates a deleted item.
 
-No POS task is waiting for its first capture. Some older setup wizard, roster, printer, order action and customer display examples use shared English images. Localize those when refreshing the corresponding flows.
+Some older setup wizard, roster, printer, order action and customer display examples use shared English images. Localize those when refreshing the corresponding flows.
 
 ## Pending HQ screenshots
 

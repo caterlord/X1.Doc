@@ -19,7 +19,7 @@ Use `Reports` to select a report type, choose date/context, view results, and pr
 
 ## Dashboard reports
 
-The v1.8.0 dashboards combine summary cards, charts, and detail tables so you can review a report without reading only a long printed list.
+Use the summary cards and charts to spot a trend, then check the figures in the detail table below.
 
 The `Sales Dashboard` can show these summary cards:
 

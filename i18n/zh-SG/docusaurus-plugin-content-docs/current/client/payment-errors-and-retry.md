@@ -19,6 +19,10 @@ import PosScreen from '@site/src/components/PosScreen';
 
 <PosScreen file="client/cl-17-payment-failed-dialog.png" width={910} height={410} caption="八达通付款失败。继续前先核对顾客是否已被扣款。" />
 
+使用 **KPay** 时，点按 `停止等待` 后，POS 会核查原付款结果。顾客仍可能已被扣款。如已结账的账单显示 `KPay 待对账`，请经理先在 KPay 核对原交易，处理任何重复扣款后再点按 `完成对账`。
+
+{/* Screenshot pending: cl-kpay-reconciliation.png */}
+
 ## 根据结果处理
 
 - **终端已批准，POS 交易已完成。** 在[订单总览](./orders-overview.md)核对总额。如只欠纸本收据，可[重印收据](../functions/reprint-receipt.md)。
