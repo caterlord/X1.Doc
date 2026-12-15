@@ -15,6 +15,7 @@ Build and maintain the online user manual for **POS X1** using Docusaurus.
 - `docs/client/`: cashier and store operations in POS app (current priority)
 - `docs/hq/`: admin and back-office workflows (WIP)
 - `docs/reference/`: glossary, troubleshooting, FAQ-style pages
+- `docs/release-notes/version-notes.md`: public releases and guide updates
 
 ## Languages
 - `en` (default)
@@ -46,22 +47,23 @@ Build and maintain the online user manual for **POS X1** using Docusaurus.
 ### Version-Note Lifecycle Rule (Must Follow)
 - Temporary version callouts in operational pages (for example `v1.6.6+`) are allowed only for newly introduced behavior.
 - On later releases, if that behavior is now normal baseline, remove the version-specific label and merge the content into standard instructions.
-- Keep release history in `docs/reference/version-notes.md`, not in long-lived operational callouts.
+- Keep release history in `docs/release-notes/version-notes.md`.
 - Only keep version-scoped notes inside operational pages when multiple active app versions are intentionally supported at the same time.
 
 ### Baseline Merge Rule For New Releases (Must Follow)
 - On every new app release, review operational pages for old version-specific info boxes/callouts.
 - If the noted behavior is now standard in the latest release baseline, remove the version label and merge that guidance into the normal page steps/content.
 - Do not keep outdated version labels in long-lived operational instructions.
-- Keep release history and version timing details only in `docs/reference/version-notes.md`.
+- Keep release history and version timing details only in `docs/release-notes/version-notes.md`.
 
 ### Release Update Checklist (Must Follow)
-1. Review release notes and source diff for user-visible changes only.
-2. Update operational pages to latest baseline behavior.
+1. Confirm the public release date, product, channel and version against release evidence. Exclude internal changes, beta builds and submissions awaiting approval.
+2. Review the release notes and source diff for user-visible changes. Update the affected operational pages.
 3. Convert older version-tagged info boxes into normal instructions when no longer new.
-4. Keep date/version history only in `docs/reference/version-notes.md`.
+4. Add or expand the dated entry in `docs/release-notes/version-notes.md` and all four translations in the same PR. Explain the change even if the operating steps stayed the same. Follow the [heading examples](./README.md#review-the-manual-after-a-product-release). Label guide-only work as a guide update.
 5. Search for stale version tags (`vX.Y.Z`, `vX.Y+`) and remove from operational docs unless explicitly needed for mixed-version operations.
 6. If screenshots are newly required, update `SCREENSHOT_PREP_LIST_EN.md` in the same change.
+7. Check **Docs release review** after publication. For a rollout without a stable GitHub Release, supply the public version or date using [the rollout instructions](./README.md#rollouts-without-a-github-release). After a fix merges, rerun the review and verify all five locales.
 
 ## User-First Writing Standard (Must Follow)
 

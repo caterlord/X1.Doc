@@ -2,6 +2,7 @@ name: Docs CI
 
 on:
   pull_request:
+    types: [opened, synchronize, reopened, edited]
     paths:
       - "docs/**"
       - "src/**"
@@ -12,10 +13,13 @@ on:
       - "sidebars.ts"
       - "package.json"
       - "package-lock.json"
-      - ".github/scripts/docs-release-review.py"
+      - ".github/scripts/**"
       - ".github/workflows/docs-ci.yml"
       - ".github/workflows/docs-release-review.yml"
       - ".github/workflows/azure-static-web-apps-pos-x1-docs.yml"
+
+permissions:
+  contents: read
 
 jobs:
   build:
@@ -24,6 +28,16 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v6.0.3
+        with:
+          # Include the base parent of the PR merge commit for the manual diff.
+          fetch-depth: 2
+          persist-credentials: false
+
+      - name: Test the release checks
+        run: python3 -B -m unittest discover -s .github/scripts
+
+      - name: Check Version Notes for manual changes
+        run: python3 -B .github/scripts/version_notes.py pr
 
       - name: Setup Node
         uses: actions/setup-node@v6.4.0
