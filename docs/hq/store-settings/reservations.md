@@ -131,7 +131,7 @@ Check `Status history` for the time and author of each change. An online cancell
 **Brand administrator**
 
 1. Open `Bookings` → `Booking Settings` and select the `Shop`.
-2. Check `Online availability`. If no tables qualify, open `Review tables and seat counts`. Set the actual seat count on an enabled dine-in table before publishing.
+2. Check `Online availability`. If no tables qualify, open `Review tables and seat counts`. Set the actual seat count on an enabled dine-in table before publishing. If staff use X1 Floor, compare the visible table count with the eligible count. Check `Show on floorplan` on each table staff need for seating. A hidden table can still contribute to online availability.
 3. Under `Days closed for online bookings`, select weekly closures in `Closed every week on` and exceptions in `Additional closed dates`.
 4. Select `Save closed days`. Check existing bookings for those dates separately. A Saturday closure also stops arrivals just after midnight on Saturday, even if service began on Friday.
 5. Set `Require manual approval` and enter a unique `Public booking slug`. With approval on, staff must check pending requests.
