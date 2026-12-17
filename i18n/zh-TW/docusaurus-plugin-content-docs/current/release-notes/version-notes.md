@@ -8,6 +8,10 @@ toc_max_heading_level: 2
 
 ## 2026 年 12 月
 
+### 2026-12-17 · X1 HQ 外掛程式 v0.9.3
+
+[在 ChatGPT 桌面版設定 X1 HQ](../mcp/connect-ai-assistant.md#chatgpt-desktop) 時，可一次確認查看銷售額、幣別和品項資料所需的四項權限。如原本能選擇分店卻無法查看報表，可[在桌面版重新授權](../mcp/troubleshooting.md#chatgpt-desktop)，不必輸入指令。
+
 ### 2026-12-15 · 訂位指南更新
 
 分享訂位連結前，請按 [HQ 指南](../hq/store-settings/reservations.md) 核對座位數、當地時間和休息日。[X1 Floor 指南](../client/reservations.md) 說明重試開單要求前如何核對已有的 POS 帳單。只有已提供連線選項的分店才需跟隨連線步驟。

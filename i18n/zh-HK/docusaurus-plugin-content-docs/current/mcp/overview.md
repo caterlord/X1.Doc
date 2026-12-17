@@ -13,7 +13,7 @@ title: X1 MCP 概覽
 
 - 確認你的 X1 帳戶有權查看或更改目標品牌及店舖。
 - 確認你的 AI 工具支援透過 HTTPS 連接遠端 MCP 伺服器。
-- 使用官方 X1 MCP 伺服器網址：`https://mcp.posx1.ai/mcp`。
+- 使用 ChatGPT 桌面版時，請從 `X1 Plugins` 安裝 [X1 HQ](./connect-ai-assistant.md#chatgpt-desktop)。其他工具請參閱相應的[連接指南](./connect-ai-assistant.md)。
 - 將即時菜單價格、網上落單、裝置設定及店舖設定視為高風險更改。
 
 ## 本章用途

@@ -11,20 +11,33 @@ Admins who need to fix MCP connection, sign-in, permission, preview, commit, or 
 
 ## Before you start
 
-- Confirm the AI client is using `https://mcp.posx1.ai/mcp`.
+- Check which [connection method](./connect-ai-assistant.md) your app uses. The Desktop plugin provides its own server address.
 - Confirm you can sign in with the correct X1 account.
 - Confirm you know the target brand and shop.
 - Avoid approving write actions while troubleshooting.
 
 ## The assistant cannot connect
 
-1. Confirm the server URL is exactly `https://mcp.posx1.ai/mcp`.
+1. For manual connections, check the server address in the [setup guide](./connect-ai-assistant.md). Leave the Desktop plugin’s address unchanged.
 2. Confirm the client supports remote MCP servers over HTTPS.
 3. Reconnect the MCP server in the AI client.
 4. Sign in again if the client asks for authorization.
 5. Try a read-only prompt: "List the brands and shops I can access."
 
 Opening `https://mcp.posx1.ai/mcp` in a browser may show a method error. That does not by itself mean the server is down, because MCP clients use the endpoint differently from a browser page.
+
+## ChatGPT Desktop
+
+**You can select a shop but sales reports fail.** An older sign-in can lack permission to read reports, shop currency or menu details. You might see `insufficient_scope`.
+
+1. Update [X1 HQ](./connect-ai-assistant.md#chatgpt-desktop) in `Plugins` and complete any X1 sign-in prompt.
+2. Open `Settings` → `MCP servers` and find `x1-hq`.
+3. Choose `Authenticate` if available. Review the four read permissions before you approve.
+4. Start a new chat with `X1 HQ` and ask for the shop’s sales again.
+
+If someone added a second server named `x1-hq` manually, it can override the plugin. Ask the person who set it up to check it before making changes. If HQ denies access to the shop or its reports, ask your HQ admin to check your role.
+
+{/* Screenshot pending: mcp-chatgpt-desktop-sign-in.png */}
 
 ## Sign-in or authorization fails
 

@@ -92,6 +92,10 @@ Some older setup wizard, roster, printer, order action and customer display exam
 
 Insights overview refresh: capture `Load leading item` before loading its optional summary, then the populated summary after selection.
 
+- `mcp-chatgpt-desktop-plugin.png` — Show X1 HQ in X1 Plugins on the ChatGPT Desktop Plugins screen. Crop other plugins and workspace details. Used by the connection guide in all five languages.
+- `mcp-chatgpt-desktop-permissions.png` — Show the X1 sign-in request for the four reporting reads. Exclude the browser address bar, account information and any shop data.
+- `mcp-chatgpt-desktop-sign-in.png` — Show the x1-hq entry and Authenticate action in Desktop MCP servers for the troubleshooting guide. Use a test account and crop all unrelated connections.
+
 - `mcp-gemini-connect.png` — Capture the Gemini custom connector form with the public Gemini URL and both credential fields blank. Crop personal account details. Used by the Connect an AI Assistant page in all locales.
 - `mcp-gemini-x1-consent.png` — Capture the X1-branded Gemini consent screen showing requested permissions, the Language menu, and the Continue to X1 sign-in button.
 - `mcp-gemini-save-app.png` — Capture Gemini’s Save your custom app dialog with X1 HQ in the name field. Crop account information and chat history.

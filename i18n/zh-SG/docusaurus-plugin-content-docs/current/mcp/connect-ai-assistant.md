@@ -13,8 +13,26 @@ title: 连接 AI 助理
 
 - 使用支持远程 HTTPS MCP 服务器的 AI 客户端。
 - 准备有正确品牌和门店权限的 X1 账号。
-- Gemini 使用 `https://mcp.posx1.ai/gemini/mcp`。其他客户端使用 `https://mcp.posx1.ai/mcp`。
+- ChatGPT 桌面版插件自带连接设置。如需手动设置，Gemini 请使用 `https://mcp.posx1.ai/gemini/mcp`，其他客户端请使用 `https://mcp.posx1.ai/mcp`。
 - 不要使用 `https://mcp.posx1.ai/mcp/openapi.json`。X1 MCP 是远程 MCP 服务器，不是 Custom GPT Actions OpenAPI 端点。
+
+## ChatGPT Desktop
+
+使用 `X1 HQ` 插件查看销售额。你可以在 ChatGPT 桌面版完成设置，无需输入命令或创建自定义连接器。
+
+1. 在 ChatGPT 桌面版打开 `Plugins`。
+2. 查找 `X1 Plugins`。如果列表中没有此插件市场，请使用 `https://github.com/caterlord/X1.AgentPlugins` 添加市场，或请工作区管理员协助。
+3. 从 `X1 Plugins` 安装或更新 `X1 HQ`。
+4. 按提示登录 X1。
+5. 核对读取工作区设置、报表、店铺设定和菜单的四项权限。报表会从店铺设定读取货币，并从菜单识别分类和菜单项。确认同意后再授权。
+6. 打开新对话，选择 `X1 HQ`。
+7. 提供工作区和店铺名称，然后问“请列出这家店铺今天的净销售额、交易次数和畅销菜单项。”
+8. 使用报表数据前，请核对店铺、日期和货币。
+
+这些权限只允许你在 [HQ 权限范围](./overview.md)内查看数据，不能更改数据或处理订位。如果可以选择店铺却无法查看报表，请[检查已保存的登录授权](./troubleshooting.md#chatgpt-desktop)。
+
+{/* Screenshot pending: mcp-chatgpt-desktop-plugin.png */}
+{/* Screenshot pending: mcp-chatgpt-desktop-permissions.png */}
 
 ## 从 Gemini 连接
 
@@ -36,7 +54,7 @@ title: 连接 AI 助理
 {/* Screenshot pending: mcp-gemini-x1-consent.png */}
 {/* Screenshot pending: mcp-gemini-save-app.png */}
 
-## 从 ChatGPT 连接
+## 在 ChatGPT 中连接自定义应用
 
 ChatGPT 的标签可能因工作区而不同。部分工作区显示 `Apps & Connectors`，部分显示 `Connectors`。
 
@@ -52,7 +70,7 @@ ChatGPT 的标签可能因工作区而不同。部分工作区显示 `Apps & Con
 10. 完成 X1 登录或授权页面。
 11. 确认连接成功后，ChatGPT 显示 X1 工具。
 
-## 在 ChatGPT 试用
+### 在 ChatGPT 中试用自定义应用
 
 1. 打开新对话。
 2. 选择消息输入框旁边的 `+` 按钮。
@@ -94,7 +112,7 @@ https://mcp.posx1.ai/mcp
 
 ## 如出现问题
 
-- Gemini 使用 `https://mcp.posx1.ai/gemini/mcp`。其他客户端使用 `https://mcp.posx1.ai/mcp`。
+- 如果桌面版插件显示 `insufficient_scope`，请[重新登录 X1 并授权](./troubleshooting.md#chatgpt-desktop)。
 - 确认 AI 客户端支持远程 MCP 服务器。
 - 如授权失败，请登出后重新登录。
 - 尝试更改前，先要求助理列出可访问品牌和门店。

@@ -13,7 +13,7 @@ Owners, back-office admins, setup staff, and managers who want an AI assistant t
 
 - Confirm your X1 account has permission to view or change the target brand and shop.
 - Confirm your AI client supports remote MCP servers over HTTPS.
-- Use the official X1 MCP server URL: `https://mcp.posx1.ai/mcp`.
+- In ChatGPT Desktop, install [X1 HQ](./connect-ai-assistant.md#chatgpt-desktop) from `X1 Plugins`. For other clients, follow the [connection guide](./connect-ai-assistant.md) for your app.
 - Treat live menu prices, online ordering, device settings, and store settings as high-risk changes.
 
 ## What this section is for

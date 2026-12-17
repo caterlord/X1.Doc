@@ -8,6 +8,10 @@ toc_max_heading_level: 2
 
 ## 2026 年 12 月
 
+### 2026-12-17 · X1 HQ 插件 v0.9.3
+
+[在 ChatGPT 桌面版设置 X1 HQ](../mcp/connect-ai-assistant.md#chatgpt-desktop) 时，可以一次核对查看销售额、币种和菜单项详情所需的四项权限。如果原来可以选择门店却无法查看报表，请[在桌面版重新授权](../mcp/troubleshooting.md#chatgpt-desktop)，无需输入命令。
+
 ### 2026-12-15 · 订位指南更新
 
 分享订位链接前，请按 [HQ 指南](../hq/store-settings/reservations.md) 核对座位数、当地时间和休息日。[X1 Floor 指南](../client/reservations.md) 说明重试开单请求前如何核对已有的 POS 账单。只有已提供连接选项的门店才需按照连接步骤操作。
