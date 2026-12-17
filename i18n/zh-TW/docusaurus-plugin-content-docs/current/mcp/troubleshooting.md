@@ -11,20 +11,33 @@ title: MCP 疑難排解
 
 ## 開始之前
 
-- 確認 AI 工具使用 `https://mcp.posx1.ai/mcp`。
+- 確認工具使用的[連接方式](./connect-ai-assistant.md)。桌面版外掛程式已提供伺服器網址。
 - 確認你可以用正確 X1 帳戶登入。
 - 確認你知道目標品牌及店鋪。
 - 疑難排解期間避免批准寫入動作。
 
 ## 助理無法連接
 
-1. 確認伺服器網址完全是 `https://mcp.posx1.ai/mcp`。
+1. 如使用手動連接，請按[設定指南](./connect-ai-assistant.md)確認伺服器網址。請保留桌面版外掛程式提供的網址。
 2. 確認工具支援遠端 HTTPS MCP 伺服器。
 3. 在 AI 工具中重新連接 MCP 伺服器。
 4. 如工具要求授權，請重新登入。
 5. 嘗試只讀提示：「列出我可存取的品牌及店鋪。」
 
 在瀏覽器開啟 `https://mcp.posx1.ai/mcp` 可能會顯示 method error。這不一定代表伺服器故障，因為 MCP 工具使用端點的方式與瀏覽器頁面不同。
+
+## ChatGPT Desktop
+
+**可以選擇分店，卻無法查看銷售報表。** 舊有的登入授權可能缺少查看報表、分店幣別或菜單資料的權限，畫面可能顯示 `insufficient_scope`。
+
+1. 在 `Plugins` 更新 [X1 HQ](./connect-ai-assistant.md#chatgpt-desktop)，並按提示登入 X1。
+2. 開啟 `Settings` → `MCP servers`，找到 `x1-hq`。
+3. 如果看到 `Authenticate`，請選擇該項目。確認四項查看權限後才授權。
+4. 開啟新對話，選擇 `X1 HQ`，再查詢分店銷售額。
+
+如有人曾手動加入同名的 `x1-hq` 伺服器，系統可能會優先使用該設定。更改前請先找當初設定的人員確認。如 HQ 拒絕存取分店或報表，請 HQ 管理員檢查你的角色權限。
+
+{/* Screenshot pending: mcp-chatgpt-desktop-sign-in.png */}
 
 ## 登入或授權失敗
 

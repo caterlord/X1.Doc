@@ -11,7 +11,7 @@ title: 安全使用 MCP
 
 ## 开始之前
 
-- 确认助理已连接官方 X1 MCP 服务器：`https://mcp.posx1.ai/mcp`。
+- 核对客户端的[连接方式](./connect-ai-assistant.md)。在 ChatGPT 桌面版中，请使用 `X1 Plugins` 的 `X1 HQ`，并保留插件提供的服务器地址。
 - 要求更改前，确认已选品牌、门店和渠道。
 - 先使用只读请求。
 - 不要在对话中粘贴密码、付款凭证、API key 或私人顾客信息。

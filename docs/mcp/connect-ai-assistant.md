@@ -13,8 +13,26 @@ Admins who are setting up ChatGPT, Cursor, Claude, or another MCP-capable AI cli
 
 - Use an AI client that supports remote MCP servers over HTTPS.
 - Have an X1 account with the correct brand and shop permissions.
-- For Gemini, use `https://mcp.posx1.ai/gemini/mcp`. For other clients, use `https://mcp.posx1.ai/mcp`.
+- The ChatGPT Desktop plugin supplies its own connection. For a manual setup, use `https://mcp.posx1.ai/gemini/mcp` in Gemini or `https://mcp.posx1.ai/mcp` in other clients.
 - Do not use `https://mcp.posx1.ai/mcp/openapi.json`. X1 MCP is a remote MCP server, not a Custom GPT Actions OpenAPI endpoint.
+
+## ChatGPT Desktop
+
+Use the `X1 HQ` plugin to check sales. You can complete setup in Desktop without a terminal or a custom connector.
+
+1. Open `Plugins` in ChatGPT Desktop.
+2. Find `X1 Plugins`. If it is missing, add `https://github.com/caterlord/X1.AgentPlugins` as a marketplace or ask your workspace admin to add it.
+3. Install or update `X1 HQ` from `X1 Plugins`.
+4. Sign in to X1 when prompted.
+5. Review the requests to read workspace settings, reports, shop settings and menus. Shop settings provide the currency. Menus identify categories and items. Approve only if you agree.
+6. Start a new chat with `X1 HQ`.
+7. Ask “Show today’s net sales, transaction count and top items for my shop.” Include your workspace and shop names.
+8. Check the shop, date and currency before using the figures.
+
+These permissions let you read reports within your [HQ access](./overview.md). They do not allow changes or bookings. If you can select a shop but cannot run a report, [check the saved sign-in](./troubleshooting.md#chatgpt-desktop).
+
+{/* Screenshot pending: mcp-chatgpt-desktop-plugin.png */}
+{/* Screenshot pending: mcp-chatgpt-desktop-permissions.png */}
 
 ## Connect from Gemini
 
@@ -36,7 +54,7 @@ To try a preview, name your shop, item and proposed price. Ask for the preview I
 {/* Screenshot pending: mcp-gemini-x1-consent.png */}
 {/* Screenshot pending: mcp-gemini-save-app.png */}
 
-## Connect from ChatGPT
+## Connect a custom app in ChatGPT
 
 ChatGPT labels may vary by workspace. Some workspaces show `Apps & Connectors`; others show `Connectors`.
 
@@ -52,7 +70,7 @@ ChatGPT labels may vary by workspace. Some workspaces show `Apps & Connectors`; 
 10. Complete the X1 sign-in or authorization screen.
 11. Confirm ChatGPT shows the X1 tools after the connection succeeds.
 
-## Try it in ChatGPT
+### Try the custom app in ChatGPT
 
 1. Open a new chat.
 2. Select the `+` button near the message box.
@@ -94,7 +112,7 @@ After connection, the assistant should be able to:
 
 ## If something goes wrong
 
-- For Gemini, use `https://mcp.posx1.ai/gemini/mcp`. For other clients, use `https://mcp.posx1.ai/mcp`.
+- If the Desktop plugin shows `insufficient_scope`, [renew the X1 sign-in](./troubleshooting.md#chatgpt-desktop).
 - Confirm your AI client supports remote MCP servers.
 - Sign out and sign in again if authorization fails.
 - Ask the assistant to list accessible brands and shops before attempting changes.

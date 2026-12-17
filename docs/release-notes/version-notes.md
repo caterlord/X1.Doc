@@ -8,6 +8,10 @@ Check your [installed POS version](../client/info.md) before following a guide. 
 
 ## December 2026
 
+### 2026-12-17 · X1 HQ plugin v0.9.3
+
+[Set up X1 HQ in ChatGPT Desktop](../mcp/connect-ai-assistant.md#chatgpt-desktop) to request the four read permissions for sales, currency and item details together. If an older sign-in lets you select a shop but blocks the report, [renew access in Desktop](../mcp/troubleshooting.md#chatgpt-desktop). No terminal setup is needed.
+
 ### 2026-12-15 · Booking guide update
 
 Use the [HQ guide](../hq/store-settings/reservations.md) to check seat counts, local times and closed days before sharing the booking link. The [X1 Floor guide](../client/reservations.md) explains how to check an existing POS bill before retrying a request. Follow the connection steps only if your shop has these options.
