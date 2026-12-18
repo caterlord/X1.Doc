@@ -34,6 +34,7 @@ title: 门店设置总览
 - [设备设置](../integrations/device-settings.md)：登记店内硬件和终端机相关设置。
 - [系统参数](./system-parameters.md)：管理进阶门店行为和技术设置。
 - [桌位与区域](./tables-and-floorplan.md)：定义区域、桌位和桌位地图。
+- [Apple Wallet 排队卡](./queue-wallet.md) 可显示标志、各队列颜色及等候须知。
 - [订位管理](./reservations.md)：管理餐桌订位规则、公开订位、每日订位看板和前场 `X1 Floor 权限`。
 
 ## 常见工作

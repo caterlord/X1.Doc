@@ -8,6 +8,10 @@ toc_max_heading_level: 2
 
 ## 2026 年 12 月
 
+### 2026-12-18 · X1 HQ 更新
+
+现在可以[为每间店铺设计 Apple Wallet 排队卡](../hq/store-settings/queue-wallet.md)。选择标志及配色，预览等候和叫号状态，并在 `卡片详情` 填写等候须知和联系方式。
+
 ### 2026-12-17 · X1 HQ 插件 v0.9.3
 
 [在 ChatGPT 桌面版设置 X1 HQ](../mcp/connect-ai-assistant.md#chatgpt-desktop) 时，可以一次核对查看销售额、货币和菜单项详情所需的四项权限。如果原来可以选择店铺却无法查看报表，请[在桌面版重新授权](../mcp/troubleshooting.md#chatgpt-desktop)，无需输入命令。

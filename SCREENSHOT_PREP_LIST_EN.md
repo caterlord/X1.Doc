@@ -70,6 +70,8 @@ Some older setup wizard, roster, printer, order action and customer display exam
 
 ## Captured HQ walkthroughs
 
+- The Apple Wallet queue card guide uses 15 localized HQ captures under `static/img/hq/store-settings/queue-wallet/<locale>/`. Refresh the shop selector, card front and Pass Details together. Use fictional shop data and the preview code only.
+
 - The booking guides use 35 localized screenshots under `static/img/hq/store-settings/bookings/<locale>/` showing the board, history, settings, reports, sharing, closures and POS connection, and Floor access. The data is fictional. Capture the same pages with each language selected when the workflow changes.
 - The X1 Floor screenshots in `static/img/manual/en/client/` show table selection (`booking-select.png`), seating confirmation (`booking-seat.png`), a move between tables (`booking-move.png`) and the two bill states (`booking-pos-{offline,recovered}.png`). All five guides use the English labels in the Floor app.
 

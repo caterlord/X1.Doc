@@ -8,6 +8,10 @@ Check your [installed POS version](../client/info.md) before following a guide. 
 
 ## December 2026
 
+### 2026-12-18 · X1 HQ release
+
+You can now [design a queue card for each shop](../hq/store-settings/queue-wallet.md). Preview a waiting ticket and a called ticket, choose a logo and colors, and put guest instructions and contact details in `Pass Details`.
+
 ### 2026-12-17 · X1 HQ plugin v0.9.3
 
 [Set up X1 HQ in ChatGPT Desktop](../mcp/connect-ai-assistant.md#chatgpt-desktop) to request the four read permissions for sales, currency and item details together. If an older sign-in lets you select a shop but blocks the report, [renew access in Desktop](../mcp/troubleshooting.md#chatgpt-desktop). No terminal setup is needed.

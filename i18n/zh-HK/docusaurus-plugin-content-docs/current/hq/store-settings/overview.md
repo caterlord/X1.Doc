@@ -34,6 +34,7 @@ title: 店舖設定總覽
 - [裝置設定](../integrations/device-settings.md)：登記店舖硬件與終端機相關設定。
 - [系統參數](./system-parameters.md)：管理進階店舖行為與技術設定。
 - [檯位與區域](./tables-and-floorplan.md)：定義區域、檯位與檯位平面圖。
+- [Apple Wallet 排隊卡](./queue-wallet.md) 可顯示商標、各隊列顏色及等候須知。
 - [訂位管理](./reservations.md)：管理餐桌訂位規則、公開訂位、每日訂位看板及前場 `X1 Floor 權限`。
 
 ## 常見任務
