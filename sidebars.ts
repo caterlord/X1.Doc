@@ -134,6 +134,7 @@ const sidebars: SidebarsConfig = {
             'hq/integrations/device-settings',
             'hq/store-settings/system-parameters',
             'hq/store-settings/tables-and-floorplan',
+            'hq/store-settings/queue-wallet',
             'hq/store-settings/reservations',
           ],
         },

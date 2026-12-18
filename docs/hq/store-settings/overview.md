@@ -34,6 +34,7 @@ Start with the page that matches the operational problem:
 - [Device Settings](../integrations/device-settings.md): register store hardware and terminal-related setup.
 - [System Parameters](./system-parameters.md): manage advanced shop behavior and technical configuration.
 - [Tables & Floorplan](./tables-and-floorplan.md): define sections, tables, and the table map.
+- [Apple Wallet queue card](./queue-wallet.md) — add the shop logo, check queue colors and tell guests where to wait.
 - [Reservations](./reservations.md): manage table booking rules, public booking, the daily booking board, and front-of-house `X1 Floor` access.
 
 ## Common tasks
