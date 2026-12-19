@@ -48,15 +48,12 @@ const docsRouteBasePath = normalizeDocsRouteBasePath(
   resolveEnv('DOCS_ROUTE_BASE_PATH', '/'),
 );
 const docsPathPrefix = docsRouteBasePath === '/' ? '' : `/${docsRouteBasePath}`;
-const algoliaAppId = resolveEnv('DOCSEARCH_APP_ID', '88K552D32K');
-const algoliaApiKey = resolveEnv(
-  'DOCSEARCH_API_KEY',
-  '1a1aaa88f21aea54a0609c4e9536cfd3',
-);
-const algoliaIndexName = resolveEnv(
-  'DOCSEARCH_INDEX_NAME',
-  'X1 Documentations',
-);
+// Search runs on the index built into the site. Algolia DocSearch replaces it
+// only when all three DOCSEARCH_* variables are set at build time, so a build
+// never points at a search application that no longer exists.
+const algoliaAppId = resolveOptionalEnv('DOCSEARCH_APP_ID');
+const algoliaApiKey = resolveOptionalEnv('DOCSEARCH_API_KEY');
+const algoliaIndexName = resolveOptionalEnv('DOCSEARCH_INDEX_NAME');
 const algoliaAskAiAssistantId = resolveOptionalEnv(
   'DOCSEARCH_ASK_AI_ASSISTANT_ID',
 );
