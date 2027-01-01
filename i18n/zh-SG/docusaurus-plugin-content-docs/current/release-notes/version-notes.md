@@ -8,6 +8,10 @@ toc_max_heading_level: 2
 
 ## 2026 年 12 月
 
+### 2026-12-31 · X1 HQ 更新
+
+[菜单项目](../hq/menu-catalog/menu-items.md)和[批量编辑](../hq/menu-catalog/batch-edit-menu-items.md)不再显示 `堂食订单`、`外带订单` 和 `外送订单`。这三个选项目前不会改变 POS 或线上点餐显示的商品，所以暂时隐藏。已保存的设置会保留。[工作簿字段参考](../hq/menu-catalog/batch-edit-workbook-fields.md)也已移除这三列。
+
 ### 2026-12-18 · X1 HQ 更新
 
 现在可以[为每间店铺设计 Apple Wallet 排队卡](../hq/store-settings/queue-wallet.md)。选择标志及配色，预览等候和叫号状态，并在 `卡片详情` 填写等候须知和联系方式。

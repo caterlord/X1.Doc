@@ -8,6 +8,10 @@ Check your [installed POS version](../client/info.md) before following a guide. 
 
 ## December 2026
 
+### 2026-12-31 · X1 HQ release
+
+[Menu Items](../hq/menu-catalog/menu-items.md) and [Batch Edit](../hq/menu-catalog/batch-edit-menu-items.md) no longer show `Dine-in orders`, `Takeaway orders` and `Delivery orders`. These options do not yet change which items the POS or online ordering offers, so they are hidden for now. Saved values are kept. The [workbook field list](../hq/menu-catalog/batch-edit-workbook-fields.md) no longer includes the three columns.
+
 ### 2026-12-18 · X1 HQ release
 
 You can now [design a queue card for each shop](../hq/store-settings/queue-wallet.md). Preview a waiting ticket and a called ticket, choose a logo and colors, and put guest instructions and contact details in `Pass Details`.
