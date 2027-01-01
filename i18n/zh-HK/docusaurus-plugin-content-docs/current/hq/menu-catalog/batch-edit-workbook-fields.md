@@ -38,7 +38,6 @@ title: 批次編輯活頁簿欄位參考
 | `POS 顯示名稱（備用） [posAlternateName]`, `公開顯示名稱 [publicName]`, `公開顯示名稱（備用） [publicAlternateName]`, `POS 列印名稱 [printedName]` | 在相應欄輸入 POS 第二名稱、公開顯示名稱、第二公開名稱或 POS 打印名稱。各欄最多 100 個字元，或輸入 `[CLEAR]`。 |
 | `員工備註 [description]` | 輸入最多 4,000 個字元的員工備註，或使用 `[CLEAR]`。 |
 | `收據／發票商品 [showOnReceipt]`, `收據／發票價格 [showPriceOnReceipt]` | 分別用 `TRUE` 或 `FALSE` 設定收據是否顯示項目及價格。 |
-| `堂食訂單 [dineIn]`, `外賣訂單 [takeaway]`, `外送訂單 [delivery]` | 在品牌中支援的訂單類型輸入 `TRUE`，要關閉的類型輸入 `FALSE`。 |
 | `廚房清單 [kitchenChecklist]`, `必須組合 [comboRequired]` | 用 `TRUE` 或 `FALSE` 設定廚房清單及套餐要求。套用後在受影響的 POS 流程核對。 |
 | `份量 [servingSize]`, `製作秒數 [productionSeconds]` | 份量可用非負數，最多兩位小數。製作秒數使用非負整數。兩欄均可用 `[CLEAR]` 清除。 |
 | `手動價格 [manualPrice]`, `手動名稱 [manualName]` | 用 `TRUE` 或 `FALSE` 設定手動輸入價格或名稱。套用後確認 POS 提示。 |

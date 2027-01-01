@@ -38,7 +38,6 @@ One row changes the item across the whole brand. Use this worksheet for a name, 
 | `POS Display Name (Alt) [posAlternateName]`, `Public Display Name [publicName]`, `Public Display Name (Alt) [publicAlternateName]`, `POS Printed Name [printedName]` | Enter the alternate POS name, public display name, alternate public name, or POS printed name in its own column. Each accepts up to 100 characters or `[CLEAR]`. |
 | `Staff Note [description]` | Enter an internal staff note of up to 4,000 characters or use `[CLEAR]`. |
 | `Item on receipt/invoice [showOnReceipt]`, `Price on receipt/invoice [showPriceOnReceipt]` | Set each receipt visibility option separately with `TRUE` or `FALSE`. |
-| `Dine-in orders [dineIn]`, `Takeaway orders [takeaway]`, `Delivery orders [delivery]` | Set `TRUE` for each supported order type and `FALSE` for each order type you want to turn off across the brand. |
 | `Kitchen checklist [kitchenChecklist]`, `Combo Required [comboRequired]` | Use `TRUE` or `FALSE` for the kitchen checklist and combo requirement. Check these settings on the affected POS workflow. |
 | `Serving Size [servingSize]`, `Production Seconds [productionSeconds]` | Enter a nonnegative serving size with up to two decimals or a nonnegative whole number of production seconds. Either can be removed with `[CLEAR]`. |
 | `Manual Price [manualPrice]`, `Manual Name [manualName]` | Use `TRUE` or `FALSE` for manual price or manual name entry. Verify the POS prompt after applying. |
