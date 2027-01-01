@@ -38,7 +38,6 @@ title: 批量编辑工作簿字段参考
 | `POS 显示名称（备用） [posAlternateName]`, `公开显示名称 [publicName]`, `公开显示名称（备用） [publicAlternateName]`, `POS 打印名称 [printedName]` | 在相应列输入 POS 备用名称、公开显示名称、备用公开名称或 POS 打印名称。每列最多 100 个字符，或输入 `[CLEAR]`。 |
 | `员工备注 [description]` | 输入最多 4,000 个字符的员工备注，或使用 `[CLEAR]`。 |
 | `收据/发票商品 [showOnReceipt]`, `收据/发票价格 [showPriceOnReceipt]` | 分别用 `TRUE` 或 `FALSE` 设置小票是否显示项目和价格。 |
-| `堂食订单 [dineIn]`, `外带订单 [takeaway]`, `外送订单 [delivery]` | 在品牌中支持的订单类型输入 `TRUE`，要关闭的类型输入 `FALSE`。 |
 | `厨房清单 [kitchenChecklist]`, `必须组合 [comboRequired]` | 用 `TRUE` 或 `FALSE` 设置厨房清单和套餐要求。应用后在受影响的 POS 流程中核对。 |
 | `份量 [servingSize]`, `制作秒数 [productionSeconds]` | 份量可用非负数，最多两位小数。制作秒数使用非负整数。两列均可用 `[CLEAR]` 清除。 |
 | `手动价格 [manualPrice]`, `手动名称 [manualName]` | 用 `TRUE` 或 `FALSE` 设置手动输入价格或名称。应用后确认 POS 提示。 |
